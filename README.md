@@ -1,6 +1,5 @@
 [![Build Status](https://github.com/ffaker/ffaker/workflows/Test/badge.svg)](https://github.com/ffaker/ffaker/actions?query=workflow%3ATest)
 [![Code Climate](https://codeclimate.com/github/EmmanuelOga/ffaker/badges/gpa.svg)](https://codeclimate.com/github/EmmanuelOga/ffaker)
-[![Reviewed by Hound](https://img.shields.io/badge/Reviewed_by-Hound-8E64B0.svg)](https://houndci.com)
 # ffaker
 
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/ffaker/ffaker?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
@@ -94,6 +93,24 @@ You can prevent exceeding the limit by clearing the record of used values (e.g. 
 ```ruby
 FFaker::Name.unique.clear # clears the used values for FFaker::Name
 FFaker::UniqueUtils.clear # clears the used values for all generators
+```
+
+## Conditional values
+
+You can filter generated values using the `retry_until` method with a block. `ffaker` will retry the generation
+until the block condition is satisfied.
+
+Example:
+```ruby
+FFaker::Name.retry_until { |str| str.size > 2 }.first_name # returns a first name longer than 2 characters
+```
+
+If a matching value cannot be generated within the retry limit,
+a `FFaker::RetryUtils::RetryLimitExceeded` error will be raised.
+
+You can pass a custom retry limit using the `limit:` keyword argument:
+```ruby
+FFaker::Name.retry_until(limit: 100) { |str| str.include?(' ') }.name
 ```
 
 ## TODO

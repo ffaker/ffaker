@@ -51,7 +51,25 @@ class TestUUID < Test::Unit::TestCase
     assert_variant(uuid, 0b10)
   end
 
+  # When every random draw returns its maximum, all non-fixed bits must be set.
+  def test_random_fields_reach_their_maximum
+    with_max_rand do
+      assert_equal('ffffffff-ffff-4fff-bfff-ffffffffffff', @tester.uuidv4)
+      assert_equal('ffffffff-ffff-6fff-bfff-ffffffffffff', @tester.uuidv6)
+      assert_equal('ffffffff-ffff-7fff-bfff-ffffffffffff', @tester.uuidv7)
+      assert_equal('ffffffff-ffff-8fff-bfff-ffffffffffff', @tester.uuidv8)
+    end
+  end
+
   private
+
+  def with_max_rand
+    original = FFaker::Random.method(:rand)
+    FFaker::Random.define_singleton_method(:rand) { |max = nil| max ? max - 1 : original.call }
+    yield
+  ensure
+    FFaker::Random.define_singleton_method(:rand, original)
+  end
 
   # Matches structure of all UUID versions.
   def assert_format(uuid)

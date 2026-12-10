@@ -114,7 +114,7 @@ module FFaker
     def time_zone(st_abbr = nil)
       return TIME_ZONE[st_abbr] if st_abbr
 
-      TIME_ZONE.values.sample
+      fetch_sample(TIME_ZONE.values)
     end
   end
 end

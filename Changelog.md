@@ -1,7 +1,23 @@
 ## development
 
   - Add your change HERE
-  - Add ruby 4.0 to CI & Drop support ruby 3.1 [@marocchino]
+
+## 2.26.0
+  - *BREAKING CHANGE*: Drop support for ruby 3.2 (EOL) [@marocchino]
+  - *BREAKING CHANGE*: Add ruby 4.0 to CI & Drop support ruby 3.1 [@marocchino]
+  - `fetch_sample` takes `count:` as a keyword argument and no longer mutates the options hash [@marocchino]
+  - Fix `PhoneNumberCH`, `Name.html_safe_last_name` and `AddressAU.time_zone` ignoring `FFaker::Random.seed` [@marocchino]
+  - Fix `UUID` random fields never using their maximum value [@marocchino]
+  - Fix REFERENCE.md listing `retry_until` and unique-retry errors as examples [@marocchino]
+  - Add `retry_until` helper to retry generation until a condition is met [@marocchino]
+  - Raise `NameError` instead of `Errno::ENOENT` for unknown constants [@marocchino]
+  - Fix `AddressGR.street_address` including an array literal in its output [@marocchino]
+  - Require `cgi/escape` in `Image` to avoid the Ruby 4.0 `cgi` removal warning [@wtn]
+  - Require `cgi/escape` in `Book` instead of `cgi` [@okuramasafumi]
+  - Add `FFaker::Markdown` module [@marocchino]
+  - Fix `AddressUK.postcode` to generate valid UK postcodes [@marocchino]
+  - Add `spaces: false` option to `PhoneNumberFR` phone number methods [@marocchino]
+  - Add `AddressVN` for Vietnamese addresses [@HoangMinhBK]
   - Add Device module [@MarcoAntonioMartins]
   - Reduce gem size by excluding test files [@yuri-zubov]
   - Add PhoneNumberGB for British phone numbers [@sampart]

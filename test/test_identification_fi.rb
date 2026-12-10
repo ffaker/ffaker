@@ -17,11 +17,11 @@ class TestFakerIdentificationFI < Test::Unit::TestCase
   def test_identity_number
     general_regex = /^(0[1-9]|[1-2]\d|3[01])(0[1-9]|1[0-2])(\d\d)([-+A-FU-Y])(\d\d\d)([0-9A-FHJ-NPR-Y])$/
     assert_match(general_regex, @tester.identity_number)
-    random_far_past_date = rand(Date.civil(1700)..Date.civil(1800))
+    random_far_past_date = rand(Date.civil(1700)..Date.civil(1798, 12, 31))
     assert_raises ArgumentError do
       @tester.identity_number(birthday: random_far_past_date)
     end
-    random_far_future_date = rand(Date.civil(2100)..Date.civil(2200))
+    random_far_future_date = rand(Date.civil(2101)..Date.civil(2200))
     assert_raises ArgumentError do
       @tester.identity_number(birthday: random_far_future_date)
     end
