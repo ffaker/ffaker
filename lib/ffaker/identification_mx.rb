@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates Mexican identification numbers.
   module IdentificationMX
     extend ModuleUtils
     extend self

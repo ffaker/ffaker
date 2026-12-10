@@ -8,6 +8,11 @@ module FFaker
     extend ModuleUtils
     extend self
 
+    # A last name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NamePH.last_name #=> "Elefante"
     def last_name
       case rand(0..1)
       when 0 then fetch_sample(AUTOCHTHONOUS_SURNAMES)
@@ -15,6 +20,11 @@ module FFaker
       end
     end
 
+    # A first name and a last name, sometimes with a prefix.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NamePH.name #=> "Staci Baal"
     def name
       case rand(0..8)
       when 0 then "#{prefix} #{first_name} #{last_name}"

@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates Taiwanese identification numbers.
   module IdentificationTW
     extend ModuleUtils
     extend self

@@ -17,20 +17,42 @@ module FFaker
       address
     end
 
+    # A street name followed by a building number.
+    #
+    # @param include_secondary [Boolean] Whether to append an apartment number.
+    # @return [String]
+    # @example
+    #   FFaker::AddressPL.street_address       #=> "al. Europejska 176"
+    #   FFaker::AddressPL.street_address(true) #=> "skwer Armstronga 58 m. 88"
     def street_address(include_secondary = false)
       address = "#{street_name} #{building_number}"
       address = "#{address}#{secondary_number}" if include_secondary
       address
     end
 
+    # A street, avenue or square name with its prefix.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::AddressPL.street_name #=> "ul. Mikołowska"
     def street_name
       fetch_sample([street, square])
     end
 
+    # A street or avenue name with its prefix.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::AddressPL.street #=> "ul. Morenowa"
     def street
       "#{street_prefix} #{fetch_sample(STREET)}"
     end
 
+    # A square name with its prefix.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::AddressPL.square #=> "pasaż Bolesława Wstydliwego"
     def square
       "#{square_prefix} #{fetch_sample(SQUARE)}"
     end
@@ -43,14 +65,29 @@ module FFaker
     alias state voivodeship
     alias province voivodeship
 
+    # A voivodeship (province) abbreviation.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::AddressPL.voivodeship_abbr #=> "LU"
     def voivodeship_abbr
       fetch_sample(VOIVODESHIP_ABBR)
     end
 
+    # The capital city of a voivodeship.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::AddressPL.voivodeship_capital_city #=> "Lublin"
     def voivodeship_capital_city
       fetch_sample(VOIVODESHIP_CAPITAL_CITY)
     end
 
+    # A city name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::AddressPL.city #=> "Mogielnica"
     def city
       fetch_sample(CITY)
     end
@@ -66,16 +103,31 @@ module FFaker
       end
     end
 
+    # A postal code in the form "12-345".
+    #
+    # @return [String]
+    # @example
+    #   FFaker::AddressPL.zip_code #=> "06-554"
     def zip_code
       FFaker.numerify('##-###')
     end
 
     alias postal_code zip_code
 
+    # A street prefix, such as "ul." or "al.".
+    #
+    # @return [String]
+    # @example
+    #   FFaker::AddressPL.street_prefix #=> "al."
     def street_prefix
       fetch_sample(STREET_PREFIXES)
     end
 
+    # A square prefix, such as "pl." or "skwer".
+    #
+    # @return [String]
+    # @example
+    #   FFaker::AddressPL.square_prefix #=> "zaułek"
     def square_prefix
       fetch_sample(SQUARE_PREFIXES)
     end

@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates Indian identification numbers.
   module IdentificationIN
     extend ModuleUtils
     extend self

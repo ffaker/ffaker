@@ -3,6 +3,7 @@
 require 'date'
 
 module FFaker
+  # Generates South Korean resident registration numbers.
   module IdentificationKR
     extend ModuleUtils
     extend self

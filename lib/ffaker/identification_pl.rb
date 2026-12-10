@@ -3,6 +3,7 @@
 require 'date'
 
 module FFaker
+  # Generates Polish identification numbers.
   module IdentificationPL
     extend ModuleUtils
     extend self

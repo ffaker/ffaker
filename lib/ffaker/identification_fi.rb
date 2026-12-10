@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates Finnish personal identity codes.
   module IdentificationFI
     extend ModuleUtils
     extend self
@@ -13,6 +14,15 @@ module FFaker
     FAKE_FEMALE_INDIVIDUAL_NUMBERS = (900..998).step(2).to_a.freeze
     FAKE_MALE_INDIVIDUAL_NUMBERS = (901..999).step(2).to_a.freeze
 
+    # A Finnish personal identity code (henkilötunnus) with a valid check character.
+    #
+    # @param gender [String] "male" or "female".
+    # @param birthday [Date] Date of birth.
+    # @param fake [Boolean] Whether to use the 900-999 individual number range, which is reserved for test data.
+    # @return [String]
+    # @example
+    #   FFaker::IdentificationFI.identity_number #=> "161191-926J"
+    #   FFaker::IdentificationFI.identity_number(gender: 'female', birthday: Date.new(1990, 5, 17)) #=> "170590-906E"
     def identity_number(gender: FFaker::Gender.binary, birthday: FFaker::Date.birthday, fake: true)
       day = fetch_formatted_day(birthday)
       month = fetch_formatted_month(birthday)

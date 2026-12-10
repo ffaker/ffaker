@@ -1,7 +1,9 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates vehicle makes, models, trims, VINs and other attributes.
   module Vehicle
+    # Builds vehicle identification numbers with a valid check digit.
     module VIN
       extend ModuleUtils
       extend self
@@ -77,60 +79,131 @@ module FFaker
     TRANSMISSIONS_ABBR = %w[AT MT AM CVT].freeze
     CYLINDERS = %w[2 5 6 8].freeze
 
+    # A base paint color.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Vehicle.base_color #=> "mediumspringgreen"
     def base_color
       FFaker::Color.name
     end
 
+    # A drivetrain abbreviation, such as "FWD".
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Vehicle.drivetrain #=> "AWD"
     def drivetrain
       fetch_sample(DRIVETRAINS)
     end
 
+    # A manufacturer name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Vehicle.make #=> "Ram"
     def make
       fetch_sample(MAKES_LIST)
     end
 
+    # A marketing paint color name: prefixes followed by a base color.
+    #
+    # @param count [Integer] Number of prefixes.
+    # @return [String]
+    # @example
+    #   FFaker::Vehicle.manufacturer_color #=> "weak vibrant steelblue"
     def manufacturer_color(count = 2)
       # Take two prefixes because it's more fun than one
       (fetch_sample(COLOR_PREFIXES, count: count) + [base_color]).join(' ')
     end
     alias mfg_color manufacturer_color
 
+    # A model name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Vehicle.model #=> "RAV4"
     def model
       fetch_sample(MODELS_LIST)
     end
 
+    # A trim level.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Vehicle.trim #=> "LS"
     def trim
       fetch_sample(TRIMS_LIST)
     end
 
+    # A 17-character vehicle identification number with a valid check digit.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Vehicle.vin #=> "KUVABHVR78Y837340"
     def vin
       VIN.vin
     end
 
+    # A model year.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Vehicle.year #=> "1986"
     def year
       fetch_sample(YEARS)
     end
 
+    # A transmission type.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Vehicle.transmission #=> "Automatic"
     def transmission
       fetch_sample(TRANSMISSIONS_LIST)
     end
 
+    # A transmission type abbreviation.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Vehicle.transmission_abbr #=> "AT"
     def transmission_abbr
       fetch_sample(TRANSMISSIONS_ABBR)
     end
 
+    # A number of engine cylinders.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Vehicle.engine_cylinders #=> "5"
     def engine_cylinders
       fetch_sample(CYLINDERS)
     end
 
+    # An engine displacement in liters.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Vehicle.engine_displacement #=> "7.5"
     def engine_displacement
       fetch_sample(DISPLACEMENTS_LIST)
     end
 
+    # A fuel type.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Vehicle.fuel_type #=> "Hydrogen Fuel Cell (FCV)"
     def fuel_type
       fetch_sample(FUEL_TYPES_LIST)
     end
 
+    # An interior upholstery material.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Vehicle.interior_upholstery #=> "PVC"
     def interior_upholstery
       fetch_sample(UPHOLSTERY_LIST)
     end

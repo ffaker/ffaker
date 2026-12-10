@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates Italian company names.
   module CompanyIT
     extend ModuleUtils
     extend self
@@ -8,6 +9,11 @@ module FFaker
     PREFIXES = ['Studio Legale', 'Studio Tecnico', 'Laboratorio'].freeze
     SUFFIXES = %w[S.p.a. s.r.l. s.n.c. Avvocati Architetti Ingegneri].freeze
 
+    # A company name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::CompanyIT.name #=> "Studio Legale Rossi"
     def name
       case rand(0..2)
       when 0 then "#{NameIT.last_name} #{suffix}"
@@ -16,10 +22,20 @@ module FFaker
       end
     end
 
+    # A company suffix.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::CompanyIT.suffix #=> "s.r.l."
     def suffix
       fetch_sample(SUFFIXES)
     end
 
+    # A company prefix, such as "Studio" or "Laboratorio".
+    #
+    # @return [String]
+    # @example
+    #   FFaker::CompanyIT.prefix #=> "Laboratorio"
     def prefix
       fetch_sample(PREFIXES)
     end

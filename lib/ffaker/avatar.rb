@@ -1,12 +1,25 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates robot avatar image URLs from robohash.org.
   module Avatar
     extend ModuleUtils
     extend self
 
     SUPPORTED_FORMATS = %w[png jpg bmp].freeze
 
+    # A robohash.org avatar URL.
+    #
+    # @param args [Array] Deprecated positional form of the keyword arguments.
+    # @param slug [String, nil] Text the robot is generated from. When nil, random words are used.
+    # @param size [String] Image size, as "WIDTHxHEIGHT".
+    # @param format [String] Image format: "png", "jpg" or "bmp".
+    # @param bgset [Integer, String, nil] Background set, 1 or 2. When nil, the background is transparent.
+    # @return [String]
+    # @raise [ArgumentError] if size, format or bgset is invalid.
+    # @example
+    #   FFaker::Avatar.image #=> "https://robohash.org/reprehenderitsuntassumenda.png?size=300x300"
+    #   FFaker::Avatar.image(slug: 'my-slug', size: '50x50', format: 'jpg') #=> "https://robohash.org/my-slug.jpg?si..."
     def image(*args, slug: nil, size: '300x300', format: 'png', bgset: nil)
       if args.any?
         warn "Positional arguments for Avatar##{__method__} are deprecated. Please use keyword arguments."

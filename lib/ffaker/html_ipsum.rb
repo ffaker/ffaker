@@ -7,10 +7,26 @@ module FFaker
     extend ModuleUtils
     extend self
 
+    # An HTML link.
+    #
+    # @param word_count [Integer] Number of words in the link text and title.
+    # @return [String]
+    # @example
+    #   FFaker::HTMLIpsum.a #=> "<a href=\"#blanditiis\" title=\"Laboriosam possimus\">Distinctio amet</a>"
     def a(word_count = 2)
       "<a href=\"##{word}\" title=\"#{words(word_count).capitalize}\">#{words(word_count).capitalize}</a>"
     end
 
+    # An HTML paragraph.
+    #
+    # @param count [Integer] Number of sentences, or of paragraphs when include_breaks is set.
+    # @param options [Hash] Options.
+    # @option options [Boolean] :fancy Use {#fancy_string} for the content, with markup.
+    # @option options [Boolean] :include_breaks Join paragraphs with <br> tags.
+    # @return [String]
+    # @example
+    #   FFaker::HTMLIpsum.p                 #=> "<p>Libero iure iste inventore voluptate impedit explicabo similique..."
+    #   FFaker::HTMLIpsum.p(1, fancy: true) #=> "<p><a href=\"#non\" title=\"Expedita et\">Earum labore</a></p>"
     def p(count = 3, options = {})
       fancy, include_breaks = options.values_at(:fancy, :include_breaks)
       return content_tag_for(:p, fancy_string(count, include_breaks)) if fancy
@@ -18,35 +34,82 @@ module FFaker
       content_tag_for(:p, include_breaks ? paragraphs(count) : paragraph(count))
     end
 
+    # An HTML definition list.
+    #
+    # @param definitions [Integer] Number of terms.
+    # @return [String]
+    # @example
+    #   FFaker::HTMLIpsum.dl #=> "<dl><dt>Suscipit</dt><dd>Quidem quas aspernatur veniam cupiditate repellendus qui ..."
     def dl(definitions = 2)
       content_tag_for(:dl, repeat(definitions) { definition })
     end
 
+    # An HTML unordered list of short sentences.
+    #
+    # @param items [Integer] Number of list items.
+    # @return [String]
+    # @example
+    #   FFaker::HTMLIpsum.ul_short #=> "<ul><li>Earum ratione excepturi eius.</li><li>Itaque ad delectus corrupti pe..."
     def ul_short(items = 3)
       list_tag_for(:ul, items) { sentence(2) }
     end
 
+    # An HTML unordered list of paragraphs.
+    #
+    # @param items [Integer] Number of list items.
+    # @return [String]
+    # @example
+    #   FFaker::HTMLIpsum.ul_long #=> "<ul><li>Perferendis placeat rerum cum suscipit quos iste. Eius vitae ratione ..."
     def ul_long(items = 3)
       list_tag_for(:ul, items) { paragraph(2) }
     end
 
+    # An HTML ordered list of short sentences.
+    #
+    # @param items [Integer] Number of list items.
+    # @return [String]
+    # @example
+    #   FFaker::HTMLIpsum.ol_short #=> "<ol><li>Consequatur eum eos facilis incidunt vitae.</li><li>Hic ab ut repell..."
     def ol_short(items = 3)
       list_tag_for(:ol, items) { sentence(2) }
     end
 
+    # An HTML ordered list of paragraphs.
+    #
+    # @param items [Integer] Number of list items.
+    # @return [String]
+    # @example
+    #   FFaker::HTMLIpsum.ol_long #=> "<ol><li>Sint aliquam iusto totam occaecati quisquam ab. Dicta ipsum adipisci ..."
     def ol_long(items = 3)
       list_tag_for(:ol, items) { paragraph(2) }
     end
 
+    # An HTML unordered list of links.
+    #
+    # @param items [Integer] Number of list items.
+    # @return [String]
+    # @example
+    #   FFaker::HTMLIpsum.ul_links #=> "<ul><li><a href=\"#quia\" title=\"Hic\">Velit</a></li><li><a href=\"#corpori..."
     def ul_links(items = 3)
       list_tag_for(:ul, items) { a(1) }
     end
 
+    # An HTML table with a four-column header.
+    #
+    # @param rows [Integer] Number of body rows.
+    # @return [String]
+    # @example
+    #   FFaker::HTMLIpsum.table #=> "<table><thead><tr><th>Vitae</th><th>Omnis</th><th>Maxime</th><th>Eius</th></tr>..."
     def table(rows = 3)
       head = content_tag_for(:thead, content_tag_for(:tr, repeat(4) { content_tag_for(:th, word.capitalize) }))
       content_tag_for(:table, head + content_tag_for(:tbody, repeat(rows) { table_row }))
     end
 
+    # A full HTML body with headings, paragraphs, lists, a table and code.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::HTMLIpsum.body #=> "<h1>Quo distinctio</h1><table><thead><tr><th>Ut</th><th>Impedit</th><th>Magni</t..."
     def body
       [
         content_tag_for(:h1, words(2).capitalize),
@@ -59,6 +122,13 @@ module FFaker
       ].join
     end
 
+    # Text mixing plain sentences with <strong>, <em>, <code> and <a> fragments.
+    #
+    # @param count [Integer] Number of fragments.
+    # @param include_breaks [Boolean] Whether to join fragments with <br> tags instead of spaces.
+    # @return [String]
+    # @example
+    #   FFaker::HTMLIpsum.fancy_string #=> "<strong>Numquam excepturi</strong> <code>placeat libero</code> <ins>exer..."
     def fancy_string(count = 3, include_breaks = false)
       fragments = k(fancy_fragments + FFaker::Lorem.paragraphs(count - 1))
       fetch_sample(fragments, count: count).join(include_breaks ? '<br>' : ' ')

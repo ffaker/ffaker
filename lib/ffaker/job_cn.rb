@@ -1,10 +1,16 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates job titles in Chinese.
   module JobCN
     extend ModuleUtils
     extend self
 
+    # A title.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::JobCN.title #=> "客户代表"
     def title
       fetch_sample(JOB_NOUNS)
     end

@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates Mexican social security and CURP numbers.
   module SSNMX
     extend ModuleUtils
     extend self

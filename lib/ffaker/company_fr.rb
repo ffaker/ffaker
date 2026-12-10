@@ -1,12 +1,18 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates French company names.
   module CompanyFR
     extend ModuleUtils
     extend self
 
     SUFFIXES = ['SA', 'et fils', 'SARL', 'Groupe'].freeze
 
+    # A company name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::CompanyFR.name #=> "Delattre-Gaudin"
     def name
       case rand(0..2)
       when 0 then "#{NameFR.last_name} #{suffix}"
@@ -15,6 +21,11 @@ module FFaker
       end
     end
 
+    # A company legal form, such as "SARL".
+    #
+    # @return [String]
+    # @example
+    #   FFaker::CompanyFR.suffix #=> "SARL"
     def suffix
       fetch_sample(SUFFIXES)
     end

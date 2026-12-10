@@ -15,18 +15,43 @@ module FFaker
 
   HEX = %w[0 1 2 3 4 5 6 7 8 9 A B C D E F].freeze
 
+  # Replaces each # in a pattern with a random uppercase hex digit.
+  #
+  # @param masks [Array<String>] One or more patterns; one is picked at random.
+  # @return [String]
+  # @example
+  #   FFaker.hexify('#### ####') #=> "358D CAD8"
   def self.hexify(*masks)
     fetch_sample(masks.flatten).gsub('#') { fetch_sample(HEX) }
   end
 
+  # Replaces each # in a pattern with a random digit.
+  #
+  # @param masks [Array<String>] One or more patterns; one is picked at random.
+  # @return [String]
+  # @example
+  #   FFaker.numerify('###-####')             #=> "585-3646"
+  #   FFaker.numerify('(###) ###', '###.###') #=> "(418) 214"
   def self.numerify(*masks)
     fetch_sample(masks.flatten).gsub('#') { rand(0..9).to_s }
   end
 
+  # Replaces each ? in a pattern with a random lowercase letter.
+  #
+  # @param masks [Array<String>] One or more patterns; one is picked at random.
+  # @return [String]
+  # @example
+  #   FFaker.letterify('??-??') #=> "lc-vp"
   def self.letterify(*masks)
     fetch_sample(masks.flatten).gsub('?') { fetch_sample(LETTERS) }
   end
 
+  # Replaces each # with a random digit and each ? with a random lowercase letter.
+  #
+  # @param masks [String, Array<String>] A pattern, or patterns to pick one from.
+  # @return [String]
+  # @example
+  #   FFaker.bothify('??-###') #=> "rk-514"
   def self.bothify(masks)
     letterify(numerify(masks))
   end

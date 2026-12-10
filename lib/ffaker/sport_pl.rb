@@ -10,14 +10,29 @@ module FFaker
 
     ALL = SUMMER + WINTER
 
+    # A summer or winter sport.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::SportPL.name #=> "Rzut oszczepem"
     def name
       fetch_sample(ALL)
     end
 
+    # A summer sport.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::SportPL.summer #=> "Kajakarstwo regatowe"
     def summer
       fetch_sample(SUMMER)
     end
 
+    # A winter sport.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::SportPL.winter #=> "Snowboarding"
     def winter
       fetch_sample(WINTER)
     end

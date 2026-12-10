@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates GUIDs.
   module Guid
     extend ModuleUtils
     extend self

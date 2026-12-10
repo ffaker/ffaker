@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates sport names.
   module Sport
     extend ModuleUtils
     extend self

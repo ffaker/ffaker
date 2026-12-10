@@ -25,6 +25,17 @@ module FFaker
 
     GENDERS = %w[female male].freeze
 
+    # A 12-digit personal identity number (personnummer) with a valid check digit.
+    #
+    # @param opts [Hash] Options.
+    # @option opts [Time] :from Earliest birth time. Defaults to 1940-01-01.
+    # @option opts [Time] :to Latest birth time. Defaults to now.
+    # @option opts [Symbol, String] :gender :male or :female. Defaults to either.
+    # @return [String]
+    # @raise [ArgumentError] if from is after to, either is not a Time, or gender is invalid.
+    # @example
+    #   FFaker::SSNSE.ssn #=> "194103040318"
+    #   FFaker::SSNSE.ssn(gender: :female, from: ::Time.local(1990), to: ::Time.local(2000)) #=> "199310116322"
     def ssn(opts = {})
       from   = opts[:from] || ::Time.local(1940, 1, 1)
       to     = opts[:to] || ::Time.now

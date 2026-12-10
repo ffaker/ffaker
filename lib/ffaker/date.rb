@@ -3,6 +3,7 @@
 require 'date'
 
 module FFaker
+  # Generates dates.
   module Date
     extend FFaker::ModuleUtils
     extend self

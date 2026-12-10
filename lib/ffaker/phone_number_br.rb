@@ -28,10 +28,20 @@ module FFaker
       rand(0..1).zero? ? home_work_phone_number : mobile_phone_number
     end
 
+    # A landline phone number.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberBR.home_work_phone_number #=> "964260-5706"
     def home_work_phone_number
       number HOME_WORK_PHONE_PREFIX
     end
 
+    # A mobile phone number.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberBR.mobile_phone_number #=> "88 99284-2244"
     def mobile_phone_number
       number MOBILE_PHONE_PREFIX
     end
@@ -42,14 +52,29 @@ module FFaker
       rand(0..1).zero? ? international_mobile_phone_number : international_home_work_phone_number
     end
 
+    # A mobile number with the international calling code.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberBR.international_mobile_phone_number #=> "+55 94 99117-5688"
     def international_mobile_phone_number
       number MOBILE_PHONE_PREFIX, COUNTRY_PREFIX
     end
 
+    # A landline number with the international calling code.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberBR.international_home_work_phone_number #=> "+55933642-3206"
     def international_home_work_phone_number
       number HOME_WORK_PHONE_PREFIX, COUNTRY_PREFIX
     end
 
+    # The international calling code, with a leading +.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberBR.country_code #=> "+55"
     def country_code
       COUNTRY_PREFIX
     end

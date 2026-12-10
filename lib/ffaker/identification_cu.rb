@@ -3,6 +3,7 @@
 require 'date'
 
 module FFaker
+  # Generates Cuban identification numbers.
   module IdentificationCU
     extend ModuleUtils
     extend self

@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates Mexican phone numbers.
   module PhoneNumberMX
     extend ModuleUtils
     extend self
@@ -27,18 +28,38 @@ module FFaker
       end
     end
 
+    # The international calling code, with a leading +.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberMX.country_code #=> "+52"
     def country_code
       '+52'
     end
 
+    # A mobile number with the international calling code.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberMX.international_mobile_phone_number #=> "+52 1 82 4537 8882"
     def international_mobile_phone_number
       FFaker.numerify("#{country_code} 1 ## #### ####")
     end
 
+    # A landline number with the international calling code.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberMX.international_home_work_phone_number #=> "+52 41 6583 2157"
     def international_home_work_phone_number
       FFaker.numerify("#{country_code} ## #### ####")
     end
 
+    # A landline or mobile number with the international calling code.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberMX.international_phone_number #=> "+52 1 56 6419 3527"
     def international_phone_number
       case rand(0..1)
       when 0 then international_mobile_phone_number

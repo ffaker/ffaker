@@ -1,10 +1,16 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates board game titles, categories and mechanics.
   module Game
     extend ModuleUtils
     extend self
 
+    # A board game title.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Game.title #=> "Codename: First Pickpocket"
     def title
       case rand(0..1)
       when 0 then simple_title
@@ -12,10 +18,20 @@ module FFaker
       end
     end
 
+    # A board game category.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Game.category #=> "Spies/Secret Agents"
     def category
       fetch_sample(CATEGORY)
     end
 
+    # A board game mechanic.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Game.mechanic #=> "Market"
     def mechanic
       fetch_sample(MECHANIC)
     end

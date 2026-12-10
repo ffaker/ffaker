@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates Senegalese phone numbers.
   module PhoneNumberSN
     extend ModuleUtils
     extend self

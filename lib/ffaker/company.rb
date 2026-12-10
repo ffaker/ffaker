@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates English company names, suffixes and job positions.
   module Company
     extend ModuleUtils
     extend self
@@ -9,6 +10,11 @@ module FFaker
     POSITION_PREFIXES = %w[Executive Assistant General Associate].freeze
     POSITIONS = %w[President Manager Director Secretary Consultant].freeze
 
+    # A company name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Company.name #=> "Nader, Jakubowski and Cole"
     def name
       case rand(0..2)
       when 0 then "#{Name.last_name} #{suffix}"
@@ -17,6 +23,11 @@ module FFaker
       end
     end
 
+    # A company suffix, such as "LLC".
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Company.suffix #=> "Group"
     def suffix
       fetch_sample(SUFFIXES)
     end
@@ -33,6 +44,11 @@ module FFaker
       "#{fetch_sample(BS_PRE)} #{fetch_sample(BS_MID)} #{fetch_sample(BS_POS)}"
     end
 
+    # A job position.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Company.position #=> "Executive Consultant"
     def position
       case rand(0..2)
       when 0 then [fetch_sample(POSITION_PREFIXES), fetch_sample(POSITIONS)]

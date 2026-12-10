@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates United States Social Security numbers.
   module SSN
     extend ModuleUtils
     extend self
