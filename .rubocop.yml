@@ -13,22 +13,6 @@ inherit_from:
 AllCops:
   TargetRubyVersion: 3.3
   NewCops: enable
-Style/StringLiterals:
-  Description: Checks if uses of quotes match the configured preference.
-  StyleGuide: https://github.com/bbatsov/ruby-style-guide#consistent-string-literals
-  Enabled: true
-  EnforcedStyle: single_quotes
-  SupportedStyles:
-  - single_quotes
-  - double_quotes
-Layout/LineLength:
-  Max: 120
-  AllowURI: true
-  URISchemes:
-    - http
-    - https
-Style/Encoding:
-  Enabled: false
 Style/ModuleFunction:
   Enabled: false
 Style/Documentation:
