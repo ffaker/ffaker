@@ -18,35 +18,23 @@ module FFaker
     #
     # No published weight-based checksum exists; integrity relies on a valid
     # birth date, so the date portion is always a real calendar date.
+    # Birth dates are generated between 1900-01-01 and today, so the 19th
+    # century digit (9) is never produced.
     def ci
-      birth_date = random_birth_date
-      yy = birth_date.strftime('%y')
-      mm = birth_date.strftime('%m')
-      dd = birth_date.strftime('%d')
+      birth_date = fetch_sample(::Date.new(1900, 1, 1)..::Date.today)
 
       century = century_digit(birth_date.year)
       sequential = rand(0..99).to_s.rjust(2, '0')
       gender = rand(0..9)
       check = rand(0..9)
 
-      "#{yy}#{mm}#{dd}#{century}#{sequential}#{gender}#{check}"
+      "#{birth_date.strftime('%y%m%d')}#{century}#{sequential}#{gender}#{check}"
     end
 
     private
 
-    def random_birth_date
-      year = rand(1900..2024)
-      month = rand(1..12)
-      day = rand(1..28)
-      ::Date.new(year, month, day)
-    end
-
     def century_digit(year)
-      case year
-      when 1800..1899 then 9
-      when 1900..1999 then rand(0..5)
-      when 2000..2099 then rand(6..8)
-      end
+      year < 2000 ? rand(0..5) : rand(6..8)
     end
   end
 end
