@@ -23,6 +23,12 @@ class TestBank < Minitest::Test
     end
   end
 
+  def test_iban_starts_with_country_code
+    FFaker::Bank::COUNTRIES.each_key do |code|
+      assert @tester.iban(country_code: code).start_with?(code)
+    end
+  end
+
   def test_card_number
     assert_match(/\A(\d{4} ){3}\d{4}\z/, @tester.card_number)
   end
