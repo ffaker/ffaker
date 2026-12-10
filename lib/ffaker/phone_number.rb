@@ -5,25 +5,20 @@ module FFaker
     extend ModuleUtils
     extend self
 
+    PHONE_NUMBER_STYLES = [
+      '%<area>s-%<exchange>s-####',
+      '%<area>s.%<exchange>s.####',
+      '(%<area>s)%<exchange>s-####',
+      '1-%<area>s-%<exchange>s-####'
+    ].freeze
+    PHONE_NUMBER_EXTENSIONS = [' x#####', ' x####', ' x###', '', ''].freeze
+    IMEI_RBI_CODES = %w[01 10 30 33 35 44 45 49 50 51 52 53 54 86 91 98 99].freeze
+    private_constant :PHONE_NUMBER_STYLES, :PHONE_NUMBER_EXTENSIONS, :IMEI_RBI_CODES
+
     def phone_number
-      FFaker.numerify case rand(0..19)
-                      when 0 then "#{area_code}-#{exchange_code}-#### x#####"
-                      when 1 then "#{area_code}-#{exchange_code}-#### x####"
-                      when 2 then "#{area_code}-#{exchange_code}-#### x###"
-                      when 3..4 then "#{area_code}-#{exchange_code}-####"
-                      when 5 then "#{area_code}.#{exchange_code}.#### x#####"
-                      when 6 then "#{area_code}.#{exchange_code}.#### x####"
-                      when 7 then "#{area_code}.#{exchange_code}.#### x###"
-                      when 8..9 then "#{area_code}.#{exchange_code}.####"
-                      when 10 then "(#{area_code})#{exchange_code}-#### x#####"
-                      when 11 then "(#{area_code})#{exchange_code}-#### x####"
-                      when 12 then "(#{area_code})#{exchange_code}-#### x###"
-                      when 13..14 then "(#{area_code})#{exchange_code}-####"
-                      when 15 then "1-#{area_code}-#{exchange_code}-#### x#####"
-                      when 16 then "1-#{area_code}-#{exchange_code}-#### x####"
-                      when 17 then "1-#{area_code}-#{exchange_code}-#### x###"
-                      when 18..19 then "1-#{area_code}-#{exchange_code}-####"
-                      end
+      index = rand(0..19)
+      number = format(PHONE_NUMBER_STYLES[index / 5], area: area_code, exchange: exchange_code)
+      FFaker.numerify(number + PHONE_NUMBER_EXTENSIONS[index % 5])
     end
 
     def area_code
@@ -51,30 +46,24 @@ module FFaker
       fetch_sample(PHONE_CALLING_CODE)
     end
 
+    # IMEI format: AA-BBBBBB-CCCCCC-D
+    # (reporting body identifier, random digits, serial number, Luhn check digit)
     def imei(serial_number = nil)
-      # IMEI Format:
-      # AA-BBBBBB-CCCCCC-D
-      characters = Array.new(15, 0)
-      rbi_codes  = %w[01 10 30 33 35 44 45 49 50 51 52 53 54 86 91 98 99]
       serial_number ||= rand(0...1_000_000)
-      serial_number = format('%06d', serial_number).chars.map(&:to_i)
-      first_two_chars = fetch_sample(rbi_codes)
-      characters[0, 2] = first_two_chars.chars.map(&:to_i)
-      # serial number part
-      2.upto(7) do |current_position|
-        characters[current_position] = fetch_sample((0..9).to_a)
+      digits = fetch_sample(IMEI_RBI_CODES).chars.map(&:to_i)
+      digits += Array.new(6) { fetch_sample((0..9).to_a) }
+      digits += format('%06d', serial_number)[0, 6].chars.map(&:to_i)
+      (digits << luhn_check_digit(digits)).join
+    end
+
+    private
+
+    def luhn_check_digit(digits)
+      sum = digits.reverse.each_with_index.sum do |digit, i|
+        digit *= 2 if i.even?
+        digit > 9 ? digit - 9 : digit
       end
-      8.upto(13) do |current_position|
-        characters[current_position] = serial_number[current_position - 8]
-      end
-      current_checksum = characters.reverse.each_with_index.inject(0) do |sum, (digit, i)|
-        digit *= 2 if i.odd?
-        digit -= 9 if digit > 9
-        sum + digit
-      end
-      final_digit = (10 - (current_checksum % 10)) % 10
-      characters[14] = final_digit
-      characters.join
+      (10 - (sum % 10)) % 10
     end
   end
 end
