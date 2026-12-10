@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: codespell-project/actions-codespell@v2
         with:
-          skip: lib/ffaker/data,REFERENCE.md
+          skip: lib/ffaker/data
           ignore_words_list: nce,expresso
 
   test:

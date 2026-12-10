@@ -4,6 +4,5 @@
 --no-private
 lib/**/*.rb
 -
-REFERENCE.md
 Changelog.md
 LICENSE

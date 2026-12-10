@@ -61,7 +61,8 @@ task release: :build do
   sh "git push origin v#{version}"
 end
 
-task build: %i[validate reference] do
+desc 'Build the gem into pkg/'
+task build: :validate do
   sh 'mkdir -p pkg'
   sh "gem build #{gemspec_file} --output=pkg/#{gem_file}"
 end
@@ -86,9 +87,4 @@ begin
 rescue LoadError
   desc 'Generate API docs (requires the yard gem)'
   task(:doc) { abort 'yard is not available. Run `bundle install` first.' }
-end
-
-desc 'Creates REFERENCE.md'
-task :reference do
-  system 'ruby -Ilib ./scripts/reference.rb > REFERENCE.md'
 end
