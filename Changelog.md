@@ -1,6 +1,8 @@
 ## development
 
   - Add your change HERE
+
+## 2.27.0
   - Document the public API with YARD and add a `rake doc` task [@marocchino]
   - Check in CI that the YARD docs build without warnings [@marocchino]
   - Fix `AddressBE.street_address(true)` raising `NameError` [@marocchino]
