@@ -1514,7 +1514,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `file` | #&lt;File:0x00007b94ce92d040&gt;, #&lt;File:0x00007b94ce9272a8&gt;, #&lt;File:0x00007b94ce921600&gt; |
+| `file` | #&lt;File:0x0000750695b43820&gt;, #&lt;File:0x0000750692aeda40&gt;, #&lt;File:0x0000750692ae7d98&gt; |
 | `url` | https://dummyimage.com/300x300/7feaa8/2a4568.png?text=, https://dummyimage.com/300x300/677085/7d5d48.png?text=, https://dummyimage.com/300x300/773320/907eba.png?text= |
 
 ## FFaker::Internet
