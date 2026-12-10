@@ -52,7 +52,7 @@ module FFaker
       serial_number ||= rand(0...1_000_000)
       digits = fetch_sample(IMEI_RBI_CODES).chars.map(&:to_i)
       digits += Array.new(6) { fetch_sample((0..9).to_a) }
-      digits += format('%06d', serial_number).chars.first(6).map(&:to_i)
+      digits += format('%06d', serial_number)[0, 6].chars.map(&:to_i)
       (digits << luhn_check_digit(digits)).join
     end
 
