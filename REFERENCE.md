@@ -267,18 +267,19 @@
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 4b, 7a, 792 |
-| `city` | Gedinne, Oostrozebeke, Bassenge |
-| `city_prefix` | North, Port, East |
-| `city_suffix` | chester, berg, burgh |
-| `country` | Djibouti, Honduras, Ukraine |
-| `country_code` | WF, TH, MC |
-| `neighborhood` | Auburn North, Olmsted Falls Central, East Renton |
-| `postal_code` | 3776, 7404, 8163 |
-| `province` | Luxembourg, Limburg, Liège |
-| `secondary_address` | Suite 554, Apt. 824, Suite 627 |
-| `street_address` | Lubowitzstraat 2a, Deckowstraat 8b, Rolfstraat 583 |
-| `street_name` | Gutmannstraat, Justinestraat, Denesikstraat |
+| `appartment_number` | 43, 47, 5 |
+| `building_number` | 792, 2, 90 |
+| `city` | Philippeville, Court-Saint-Etienne, Dilbeek |
+| `city_prefix` | New, West, Lake |
+| `city_suffix` | land, view, shire |
+| `country` | Togo, Isle of Man, Netherlands |
+| `country_code` | SA, PK, UG |
+| `neighborhood` | Renton West, Babylon Bayside, Mount Kisco West |
+| `postal_code` | 1471, 7371, 7555 |
+| `province` | West-Vlaanderen, Oost-Vlaanderen, Namur |
+| `secondary_address` | Apt. 496, Apt. 725, Suite 626 |
+| `street_address` | Chiquitastraat 53, Wittingstraat 583, Gutmannstraat 5 |
+| `street_name` | Denesikstraat, Millsstraat, Kuvalisstraat |
 | `street_suffix` | straat, baan, steenweg |
 | `time_zone` | Europe/Lisbon, Europe/Stockholm, Europe/Athens |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
@@ -1514,7 +1515,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `file` | #&lt;File:0x0000750695b43820&gt;, #&lt;File:0x0000750692aeda40&gt;, #&lt;File:0x0000750692ae7d98&gt; |
+| `file` | #&lt;File:0x000079e80528b920&gt;, #&lt;File:0x000079e8052859d0&gt;, #&lt;File:0x000079e8052ff438&gt; |
 | `url` | https://dummyimage.com/300x300/7feaa8/2a4568.png?text=, https://dummyimage.com/300x300/677085/7d5d48.png?text=, https://dummyimage.com/300x300/773320/907eba.png?text= |
 
 ## FFaker::Internet
