@@ -20,7 +20,7 @@ Style/Documentation:
 Style/OptionalBooleanParameter:
   Enabled: false
 Metrics/ModuleLength:
-  Max: 160
+  Max: 158
 Metrics/ClassLength:
   Exclude:
     - 'test/**/*.rb'
