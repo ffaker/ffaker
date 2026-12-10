@@ -1,6 +1,7 @@
 ## development
 
   - Add your change HERE
+  - Add `retry_until` helper to retry generation until a condition is met [@marocchino]
   - Fix `AddressGR.street_address` including an array literal in its output [@marocchino]
   - Require `cgi/escape` in `Image` to avoid the Ruby 4.0 `cgi` removal warning [@wtn]
   - Add ruby 4.0 to CI & Drop support ruby 3.1 [@marocchino]
