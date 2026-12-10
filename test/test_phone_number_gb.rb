@@ -37,6 +37,7 @@ class TestPhoneNumberGB < Minitest::Test
 
   def test_home_work_phone_number
     number = @tester.home_work_phone_number
+
     assert_match(/\A0[1-9][0-9]{1,4} /, number) # starts with a region code
     assert_match(/\A0[0-9]{10}\z/, number.gsub(/\s/, '')) # has 11 digits in total
   end
@@ -51,6 +52,7 @@ class TestPhoneNumberGB < Minitest::Test
 
   def test_international_home_work_phone_number
     number = @tester.international_home_work_phone_number
+
     assert_match(/\A\+44 [1-9][0-9]{1,4} /, number) # starts with country and region codes
     assert_match(/\A\+44[0-9]{10}\z/, number.gsub(/\s/, '')) # remainder is 10 digits
   end

@@ -22,11 +22,12 @@ class TestAddressSE < Minitest::Test
   end
 
   def test_countries
-    assert FFaker::AddressSE::COUNTRIES.include?(FFaker::AddressSE.random_country)
+    assert_includes FFaker::AddressSE::COUNTRIES, FFaker::AddressSE.random_country
   end
 
   def test_se_full_address
     address = FFaker::AddressSE.full_address
+
     assert_match(ALPHA, address)
     assert_match(DIGIT, address)
     assert_match(/SVERIGE/, address)
@@ -34,6 +35,6 @@ class TestAddressSE < Minitest::Test
   end
 
   def test_se_zip_code_frozen
-    assert FFaker::AddressSE.zip_code.frozen? == false
+    refute_predicate FFaker::AddressSE.zip_code, :frozen?
   end
 end

@@ -19,22 +19,16 @@ class TestPhoneNumberCU < Minitest::Test
   end
 
   def test_mobile_phone_prefix
-    assert FFaker::PhoneNumberCU::MOBILE_OPERATORS_PREFIX.include?(
-      @tester.mobile_phone_prefix
-    )
+    assert_includes FFaker::PhoneNumberCU::MOBILE_OPERATORS_PREFIX, @tester.mobile_phone_prefix
   end
 
   def test_home_work_phone_prefix
-    assert FFaker::PhoneNumberCU::HOME_WORK_OPERATORS_PREFIX.include?(
-      @tester.home_work_phone_prefix
-    )
+    assert_includes FFaker::PhoneNumberCU::HOME_WORK_OPERATORS_PREFIX, @tester.home_work_phone_prefix
   end
 
   def test_phone_prefix
     10.times do
-      assert FFaker::PhoneNumberCU::OPERATORS_PREFIX.include?(
-        @tester.phone_prefix
-      )
+      assert_includes FFaker::PhoneNumberCU::OPERATORS_PREFIX, @tester.phone_prefix
     end
   end
 

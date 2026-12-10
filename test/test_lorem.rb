@@ -45,9 +45,9 @@ class TestLorem < Minitest::Test
 
   def test_characters
     assert_match(/[a-z0-9]+/, FFaker::Lorem.characters)
-    assert FFaker::Lorem.characters.length == 255
-    assert FFaker::Lorem.characters(10).length == 10
-    assert FFaker::Lorem.characters(-1) == ''
+    assert_equal 255, FFaker::Lorem.characters.length
+    assert_equal 10, FFaker::Lorem.characters(10).length
+    assert_equal '', FFaker::Lorem.characters(-1)
   end
 
   def test_word_collection_uniqueness

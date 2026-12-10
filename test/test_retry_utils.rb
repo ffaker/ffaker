@@ -6,6 +6,7 @@ class TestRetryUtils < Minitest::Test
   def test_returns_value_matching_condition
     retry_object = FFaker::RetryUtils.new(FFaker::Name, ->(str) { str.size > 2 }, 100)
     result = retry_object.first_name
+
     assert_operator result.size, :>, 2
   end
 
@@ -23,6 +24,7 @@ class TestRetryUtils < Minitest::Test
   def test_forwards_block_to_generator
     retry_object = FFaker::RetryUtils.new(FFaker::NameCS, ->(str) { str.size > 2 }, 100)
     result = retry_object.with_same_sex(:female) { FFaker::NameCS.first_name }
+
     assert_operator result.size, :>, 2
   end
 
@@ -41,6 +43,7 @@ class TestRetryUtils < Minitest::Test
 
   def test_retry_until_method_on_module
     result = FFaker::Name.retry_until { |str| str.size > 2 }.first_name
+
     assert_operator result.size, :>, 2
   end
 
@@ -78,7 +81,8 @@ class TestRetryUtils < Minitest::Test
 
   def test_respond_to_delegates_to_generator
     retry_object = FFaker::RetryUtils.new(FFaker::Name, ->(_) { true }, 100)
-    assert retry_object.respond_to?(:first_name)
-    refute retry_object.respond_to?(:nonexistent_method)
+
+    assert_respond_to retry_object, :first_name
+    refute_respond_to retry_object, :nonexistent_method
   end
 end

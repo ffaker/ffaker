@@ -16,6 +16,7 @@ class TestFakerIdentificationIT < Minitest::Test
 
   def test_drivers_license
     drivers_license_regex = /\AU1[1-9]\d{7}[A-Z]\z/
+
     assert_match(drivers_license_regex, @tester.drivers_license)
   end
 
@@ -40,6 +41,7 @@ class TestFakerIdentificationIT < Minitest::Test
         Preferisco\ non\ rispondere
       )\z
     }x
+
     assert_match(ethnicity_regex, @tester.ethnicity)
   end
 end

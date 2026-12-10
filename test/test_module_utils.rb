@@ -8,8 +8,8 @@ class TestModuleUtils < Minitest::Test
     obj.extend FFaker::ModuleUtils
     result = obj.k %w[1 2 3]
 
-    assert result.frozen?
-    result.each { |e| assert e.frozen? }
+    assert_predicate result, :frozen?
+    result.each { |e| assert_predicate e, :frozen? }
   end
 
   def test_unique
@@ -48,10 +48,11 @@ class TestModuleUtils < Minitest::Test
   def test_luhn_check
     obj = Object.new
     obj.extend FFaker::ModuleUtils
-    assert obj.luhn_check('97248708') == '6'
-    assert obj.luhn_check('1789372997') == '4'
-    assert obj.luhn_check('8899982700037') == '1'
-    assert obj.luhn_check('1234567820001') == '0'
+
+    assert_equal '6', obj.luhn_check('97248708')
+    assert_equal '4', obj.luhn_check('1789372997')
+    assert_equal '1', obj.luhn_check('8899982700037')
+    assert_equal '0', obj.luhn_check('1234567820001')
   end
 
   # Regression test for https://github.com/ffaker/ffaker/issues/550

@@ -28,6 +28,7 @@ class TestFakerNameKH < Minitest::Test
 
   def test_name
     last_name, first_name = @name_kh.name.split
+
     assert_includes @name_kh::FIRST_NAMES, first_name
     assert_includes @name_kh::LAST_NAMES, last_name
   end

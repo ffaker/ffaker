@@ -29,11 +29,13 @@ class TestFakerNameAR < Minitest::Test
 
   def test_name_male
     expected = @tester::FIRST_NAMES_MALE.product(@tester::LAST_NAMES).map { |set| set.join(' ') }
+
     assert_includes(expected, @tester.name_male)
   end
 
   def test_name_female
     expected = @tester::FIRST_NAMES_FEMALE.product(@tester::LAST_NAMES).map { |set| set.join(' ') }
+
     assert_includes(expected, @tester.name_female)
   end
 end

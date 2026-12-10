@@ -15,11 +15,11 @@ class TestAddressID < Minitest::Test
   end
 
   def test_state
-    assert FFaker::AddressID::STATE.include?(FFaker::AddressID.state)
+    assert_includes FFaker::AddressID::STATE, FFaker::AddressID.state
   end
 
   def test_state_abbr
-    assert FFaker::AddressID::STATE_ABBR.include?(FFaker::AddressID.state_abbr)
+    assert_includes FFaker::AddressID::STATE_ABBR, FFaker::AddressID.state_abbr
   end
 
   def test_city
@@ -27,13 +27,14 @@ class TestAddressID < Minitest::Test
   end
 
   def test_street_prefix
-    assert FFaker::AddressID::STREET_PREFIX.include?(FFaker::AddressID.street_prefix)
+    assert_includes FFaker::AddressID::STREET_PREFIX, FFaker::AddressID.street_prefix
   end
 
   def test_street
     prefixes = FFaker::AddressID::STREET_PREFIX
     common_street_names = FFaker::AddressID::COMMON_STREET_NAMES
     regex = /\A(#{prefixes.join('|')})\.(\s(#{common_street_names.join('|')})),\sNo\.\s\d+\z/
+
     assert_match(regex, FFaker::AddressID.street)
   end
 end

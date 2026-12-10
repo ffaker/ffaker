@@ -28,6 +28,7 @@ class TestIdentificationEC < Minitest::Test
     end
     mod = sum % 10
     mod = 10 - mod if mod.positive?
-    assert(ci[9].to_i == mod)
+
+    assert_equal(ci[9].to_i, mod)
   end
 end

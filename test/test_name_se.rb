@@ -33,11 +33,13 @@ class TestFakerNameSE < Minitest::Test
 
   def test_first_name
     parts = @tester.first_name.split
+
     assert_includes [1, 2], parts.count
   end
 
   def test_name
     parts = @tester.name.split
+
     assert_includes [2, 3, 4], parts.count
   end
 end

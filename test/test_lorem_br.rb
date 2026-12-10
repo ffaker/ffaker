@@ -49,9 +49,9 @@ class TestLoremBR < Minitest::Test
 
   def test_characters
     assert_match(CHARACTERS, FFaker::LoremBR.characters)
-    assert FFaker::LoremBR.characters.length == 255
-    assert FFaker::LoremBR.characters(10).length == 10
-    assert FFaker::LoremBR.characters(-1) == ''
+    assert_equal 255, FFaker::LoremBR.characters.length
+    assert_equal 10, FFaker::LoremBR.characters(10).length
+    assert_equal '', FFaker::LoremBR.characters(-1)
   end
 
   def test_word_collection_uniqueness

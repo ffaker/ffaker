@@ -31,6 +31,7 @@ class TestAddressUK < Minitest::Test
       [A-PR-UWYZ][A-HK-Y][0-9]{1,2}|
       [A-PR-UWYZ][0-9]{1,2}
     )\ [0-9][ABD-HJLNP-UW-Z]{2}\z/x
+
     assert_match(valid_postcode_regex, FFaker::AddressUK.postcode)
   end
 end

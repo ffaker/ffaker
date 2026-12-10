@@ -19,6 +19,7 @@ class TestFakerIdentificationKR < Minitest::Test
     100.times do
       rrn = @tester.rrn
       birth = Date.strptime(rrn[0, 6], '%y%m%d')
+
       assert_includes 1970..1999, birth.year, rrn
     rescue Date::Error
       flunk "Invalid birth date in #{rrn}"

@@ -84,7 +84,7 @@ class TestImage < Minitest::Test
   end
 
   def test_image_file
-    assert_equal(@tester.file.class.name, 'File')
+    assert_equal('File', @tester.file.class.name)
   end
 
   def test_file_output_with_keyword_arguments
@@ -96,7 +96,7 @@ class TestImage < Minitest::Test
   end
 
   def test_file_with_size_as_positional_argument
-    assert_equal(@tester.file('150x320').class.name, 'File')
+    assert_equal('File', @tester.file('150x320').class.name)
   end
 
   def test_file_output_with_positional_arguments

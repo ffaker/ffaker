@@ -28,12 +28,14 @@ class TestFakerNameDA < Minitest::Test
 
   def test_male_name
     regexp = /#{@tester::MALE_FIRST_NAMES.join('|')}/
+
     assert_less_than @tester.male_name.count(' '), 3
     assert_match(regexp, @tester.male_name)
   end
 
   def test_female_name
     regexp = /#{@tester::FEMALE_FIRST_NAMES.join('|')}/
+
     assert_less_than @tester.female_name.count(' '), 3
     assert_match(regexp, @tester.female_name)
   end
@@ -42,6 +44,7 @@ class TestFakerNameDA < Minitest::Test
     assert_includes @tester::MALE_FIRST_NAMES, @tester.first_name(:male)
     assert_includes @tester::FEMALE_FIRST_NAMES, @tester.first_name(:female)
     first_names = @tester::MALE_FIRST_NAMES + @tester::FEMALE_FIRST_NAMES
+
     assert_includes first_names, @tester.first_name(:any)
     assert_includes first_names, @tester.first_name
     assert_raises(ArgumentError, 'Invalid gender, must be one of :any, :male, :female') do

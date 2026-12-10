@@ -23,7 +23,7 @@ module DeterministicHelper
       Array.new(5, &block)
     end
 
-    assert(returns.uniq.length == 1, options[:message])
+    assert_equal(1, returns.uniq.length, options[:message])
   end
 
   %w[< > <= >=].each do |operator|
@@ -51,6 +51,7 @@ module DeterministicHelper
   def assert_random(original_block, *args)
     100.times do
       yield(*args)
+
       assert_deterministic(&original_block)
     end
   end

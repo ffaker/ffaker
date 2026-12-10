@@ -37,6 +37,7 @@ class TestAddressGR < Minitest::Test
 
   def test_street_address
     address = FFaker::AddressGR.street_address
+
     assert_match(/\A(?:#{@street_prefix}) \p{Greek}[^\[\]"]*, \d{1,3}\z/, address)
   end
 end

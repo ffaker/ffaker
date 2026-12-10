@@ -77,7 +77,7 @@ class TestAddress < Minitest::Test
   end
 
   def test_zip_code_frozen
-    assert FFaker::AddressUS.zip_code.frozen? == false
+    refute_predicate FFaker::AddressUS.zip_code, :frozen?
   end
 
   def test_neighborhood

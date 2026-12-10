@@ -16,6 +16,6 @@ class TestMovie < Minitest::Test
   end
 
   def test_rating
-    assert FFaker::Movie::RATINGS.include? @tester.rating
+    assert_includes FFaker::Movie::RATINGS, @tester.rating
   end
 end

@@ -12,6 +12,7 @@ class TestAddressAU < Minitest::Test
 
   def test_au_state_abbr_insertion
     FFaker::AddressAU::STATE_ABBR.sort
+
     assert FFaker::AddressAU::SUBURB.keys.sort
     assert FFaker::AddressAU::POSTCODE.keys.sort
   end
@@ -46,6 +47,7 @@ class TestAddressAU < Minitest::Test
   def test_au_suburb_with_state_and_postcodes
     FFaker::AddressAU::STATE_ABBR.each do |st_abbr|
       p_code = FFaker::AddressAU.postcode(st_abbr)
+
       assert_match(/[a-zA-Z]/, FFaker::AddressAU.suburb(st_abbr, p_code))
       assert_deterministic { FFaker::AddressAU.suburb(st_abbr, p_code) }
     end

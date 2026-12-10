@@ -30,6 +30,7 @@ class TestFakerAddressPL < Minitest::Test
 
   def street_name
     prefix, street = @tester.street_name.split
+
     assert_includes(@tester::STREET_PREFIXES + @tester::SQUARE_PREFIXES, prefix)
     assert_includes(@tester::STREET + @tester::SQUARE, street)
   end

@@ -12,6 +12,6 @@ class TestCourseMathematiques < Minitest::Test
   end
 
   def test_lesson
-    assert @subject::LESSONS.include?(@subject.lesson)
+    assert_includes @subject::LESSONS, @subject.lesson
   end
 end

@@ -31,7 +31,7 @@ class TestPhoneNumberPL < Minitest::Test
   end
 
   def test_country_code
-    assert_equal(@tester::COUNTRY_CODE, '+48')
+    assert_equal('+48', @tester::COUNTRY_CODE)
   end
 
   def test_international_mobile_phone_number

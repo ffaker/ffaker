@@ -15,14 +15,14 @@ class TestAddressSn < Minitest::Test
   end
 
   def test_region
-    assert FFaker::AddressSN::REGIONS.include?(FFaker::AddressSN.region)
+    assert_includes FFaker::AddressSN::REGIONS, FFaker::AddressSN.region
   end
 
   def test_departement
-    assert FFaker::AddressSN::DEPARTEMENTS.include?(FFaker::AddressSN.departement)
+    assert_includes FFaker::AddressSN::DEPARTEMENTS, FFaker::AddressSN.departement
   end
 
   def test_arrondissement
-    assert FFaker::AddressSN::ARRONDISSEMENTS.include?(FFaker::AddressSN.arrondissement)
+    assert_includes FFaker::AddressSN::ARRONDISSEMENTS, FFaker::AddressSN.arrondissement
   end
 end

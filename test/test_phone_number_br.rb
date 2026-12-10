@@ -17,8 +17,8 @@ class TestPhoneNumberBR < Minitest::Test
   end
 
   def test_area_codes
-    assert(!@tester::AREA_CODE.empty?)
-    assert(@tester::AREA_CODE.sort.uniq == @tester::AREA_CODE)
+    refute_empty(@tester::AREA_CODE)
+    assert_equal(@tester::AREA_CODE.sort.uniq, @tester::AREA_CODE)
     @tester::AREA_CODE.each do |area_code|
       assert_match(/\A[1-9]\d\z/, area_code)
     end

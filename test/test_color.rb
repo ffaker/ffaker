@@ -27,17 +27,20 @@ class TestColor < Minitest::Test
   def test_rgb_array
     fake_array = FFaker::Color.rgb_array
 
-    assert fake_array.size == 3
+    assert_equal 3, fake_array.size
 
     red_value = fake_array[0]
+
     assert_match VALID_RGB_REGEX, red_value.to_s
     assert red_value.between? 0, 255
 
     green_value = fake_array[1]
+
     assert_match VALID_RGB_REGEX, green_value.to_s
     assert green_value.between? 0, 255
 
     blue_value = fake_array[2]
+
     assert_match VALID_RGB_REGEX, blue_value.to_s
     assert blue_value.between? 0, 255
   end
@@ -52,21 +55,25 @@ class TestColor < Minitest::Test
   def test_rgba_array
     fake_array = FFaker::Color.rgba_array
 
-    assert fake_array.size == 4
+    assert_equal 4, fake_array.size
 
     red_value = fake_array[0]
+
     assert_match VALID_RGB_REGEX, red_value.to_s
     assert red_value.between? 0, 255
 
     green_value = fake_array[1]
+
     assert_match VALID_RGB_REGEX, green_value.to_s
     assert green_value.between? 0, 255
 
     blue_value = fake_array[2]
+
     assert_match VALID_RGB_REGEX, blue_value.to_s
     assert blue_value.between? 0, 255
 
     opacity_value = fake_array[3]
+
     assert_match VALID_OPACITY_REGEX, opacity_value.to_s
     assert opacity_value.between? 0.0, 1.0
   end
@@ -81,17 +88,20 @@ class TestColor < Minitest::Test
   def test_hsl_array
     fake_array = FFaker::Color.hsl_array
 
-    assert fake_array.size == 3
+    assert_equal 3, fake_array.size
 
     hue_value = fake_array[0]
+
     assert_match VALID_RGB_REGEX, hue_value.to_s
     assert hue_value.between? 0, 360
 
     saturation_value = fake_array[1]
+
     assert_match VALID_PERCENTAGE_REGEX, saturation_value
     assert saturation_value.delete('%').to_i.between? 0, 100
 
     lightness_value = fake_array[2]
+
     assert_match VALID_PERCENTAGE_REGEX, lightness_value
     assert lightness_value.delete('%').to_i.between? 0, 100
   end
@@ -106,21 +116,25 @@ class TestColor < Minitest::Test
   def test_hsla_array
     fake_array = FFaker::Color.hsla_array
 
-    assert fake_array.size == 4
+    assert_equal 4, fake_array.size
 
     hue_value = fake_array[0]
+
     assert_match VALID_RGB_REGEX, hue_value.to_s
     assert hue_value.between? 0, 360
 
     saturation_value = fake_array[1]
+
     assert_match VALID_PERCENTAGE_REGEX, saturation_value
     assert saturation_value.delete('%').to_i.between? 0, 100
 
     lightness_value = fake_array[2]
+
     assert_match VALID_PERCENTAGE_REGEX, lightness_value
     assert lightness_value.delete('%').to_i.between? 0, 100
 
     opacity_value = fake_array[3]
+
     assert_match VALID_OPACITY_REGEX, opacity_value.to_s
     assert opacity_value.between? 0.0, 1.0
   end

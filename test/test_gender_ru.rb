@@ -13,11 +13,13 @@ class TestFakerGenderRU < Minitest::Test
 
   def test_random
     gender_regex = /\A(?:мужчина|женщина|нонбайнари|агендер)\z/
+
     assert_match(gender_regex, @tester.random)
   end
 
   def test_binary
     gender_regex = /\A(?:мужчина|женщина)\z/
+
     assert_match(gender_regex, @tester.binary)
   end
 end

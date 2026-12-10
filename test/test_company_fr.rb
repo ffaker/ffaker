@@ -20,14 +20,16 @@ class TestCompanyFR < Minitest::Test
 
   def test_french_siren_number
     siren = FFaker::CompanyFR.siren
-    assert(siren.match(/\A\d{9}\z/))
-    assert(siren[8] == FFaker::CompanyFR.send(:luhn_check, siren[0..-2]).to_s)
+
+    assert_match(/\A\d{9}\z/, siren)
+    assert_equal(siren[8], FFaker::CompanyFR.send(:luhn_check, siren[0..-2]).to_s)
   end
 
   def test_french_siret_number
     siret = FFaker::CompanyFR.siret
-    assert(siret.match(/\A\d{14}\z/))
-    assert(siret[8] == FFaker::CompanyFR.send(:luhn_check, siret[0..7]).to_s)
-    assert(siret[13] == FFaker::CompanyFR.send(:luhn_check, siret[0..-2]).to_s)
+
+    assert_match(/\A\d{14}\z/, siret)
+    assert_equal(siret[8], FFaker::CompanyFR.send(:luhn_check, siret[0..7]).to_s)
+    assert_equal(siret[13], FFaker::CompanyFR.send(:luhn_check, siret[0..-2]).to_s)
   end
 end

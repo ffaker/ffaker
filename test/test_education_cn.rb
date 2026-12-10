@@ -12,18 +12,18 @@ class TestFakerEducationCN < Minitest::Test
   end
 
   def test_degree
-    assert @tester.degree.match(/[\u4e00-\u9fa5]{4,}/)
+    assert_match(/[\u4e00-\u9fa5]{4,}/, @tester.degree)
   end
 
   def test_major
-    assert @tester.major.match(/[\u4e00-\u9fa5]{2,}/)
+    assert_match(/[\u4e00-\u9fa5]{2,}/, @tester.major)
   end
 
   def test_location
-    assert @tester.location.match(/[\u4e00-\u9fa5]{2,}/)
+    assert_match(/[\u4e00-\u9fa5]{2,}/, @tester.location)
   end
 
   def test_school
-    assert @tester.school.match(/[\u4e00-\u9fa5]{4,}/)
+    assert_match(/[\u4e00-\u9fa5]{4,}/, @tester.school)
   end
 end
