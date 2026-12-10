@@ -13,9 +13,9 @@ module FFaker
 
     private
 
-    def method_missing(name, *args, **kwargs)
+    def method_missing(name, ...)
       @max_retries.times do
-        result = @generator.public_send(name, *args, **kwargs)
+        result = @generator.public_send(name, ...)
         return result if @condition.call(result)
       end
 

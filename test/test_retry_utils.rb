@@ -9,6 +9,23 @@ class TestRetryUtils < Test::Unit::TestCase
     assert_operator result.size, :>, 2
   end
 
+  def test_retries_until_a_later_value_matches
+    values = [1, 2, 3, 4]
+    stubbed_generator = Object.new
+    stubbed_generator.define_singleton_method(:test) { values.shift }
+
+    retry_object = FFaker::RetryUtils.new(stubbed_generator, ->(v) { v == 3 }, 10)
+
+    assert_equal 3, retry_object.test
+    assert_equal [4], values
+  end
+
+  def test_forwards_block_to_generator
+    retry_object = FFaker::RetryUtils.new(FFaker::NameCS, ->(str) { str.size > 2 }, 100)
+    result = retry_object.with_same_sex(:female) { FFaker::NameCS.first_name }
+    assert_operator result.size, :>, 2
+  end
+
   def test_raises_error_when_retries_exceeded
     stubbed_generator = Object.new
     def stubbed_generator.test
