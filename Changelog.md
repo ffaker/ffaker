@@ -1,6 +1,9 @@
 ## development
 
   - Add your change HERE
+  - Fix `IdentificationEC.ci` returning 9 digits when the check digit is 0 [@marocchino]
+  - Fix typos in `NameRU` and `NameID` data [@marocchino]
+  - Switch the test suite from test-unit to minitest [@marocchino]
   - Add `IdentificationCU` for Cuban Carné de Identidad [@luilver]
 
 ## 2.26.0

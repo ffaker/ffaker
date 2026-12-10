@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestAddressCHIT < Test::Unit::TestCase
+class TestAddressCHIT < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::AddressCHIT, :canton)

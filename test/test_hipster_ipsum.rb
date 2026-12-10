@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestHipsterIpsum < Test::Unit::TestCase
+class TestHipsterIpsum < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(

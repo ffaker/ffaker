@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestAddressID < Test::Unit::TestCase
+class TestAddressID < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -23,7 +23,7 @@ class TestAddressID < Test::Unit::TestCase
   end
 
   def test_city
-    assert_include FFaker::AddressID::CITY, FFaker::AddressID.city
+    assert_includes FFaker::AddressID::CITY, FFaker::AddressID.city
   end
 
   def test_street_prefix

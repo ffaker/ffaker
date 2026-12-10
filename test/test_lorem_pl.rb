@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerLoremPL < Test::Unit::TestCase
+class TestFakerLoremPL < Minitest::Test
   include DeterministicHelper
 
   POLISH_WORD_MATCHER = /\A[A-Ża-ż\s]+\z/

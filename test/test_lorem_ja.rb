@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestLoremJA < Test::Unit::TestCase
+class TestLoremJA < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(

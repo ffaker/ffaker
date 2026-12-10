@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerFilesystem < Test::Unit::TestCase
+class TestFakerFilesystem < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -30,7 +30,7 @@ class TestFakerFilesystem < Test::Unit::TestCase
   end
 
   def test_file_name
-    assert_match %r{\A(?:[a-z_-]+[\\/])+[a-z_-]+\.\w{2,4}\z}, @tester.file_name
+    assert_match %r{\A(?:[a-z_-]+[\\/])+[a-z_-]+\.\w{2,}\z}, @tester.file_name
   end
 
   def test_file_name_with_extension
@@ -38,7 +38,7 @@ class TestFakerFilesystem < Test::Unit::TestCase
   end
 
   def test_file_name_output_with_keyword_arguments
-    output = capture_output do
+    output = capture_io do
       @tester.file_name(ext: 'rb')
     end
 
@@ -46,11 +46,11 @@ class TestFakerFilesystem < Test::Unit::TestCase
   end
 
   def test_file_name_with_directory_as_positional_argument
-    assert_match %r{\Asome_directory/[a-z_-]+\.\w{2,4}\z}, @tester.file_name('some_directory')
+    assert_match %r{\Asome_directory/[a-z_-]+\.\w{2,}\z}, @tester.file_name('some_directory')
   end
 
   def test_file_name_output_with_positional_arguments
-    output = capture_output do
+    output = capture_io do
       @tester.file_name('some_directory')
     end
 

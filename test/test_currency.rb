@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestCurrency < Test::Unit::TestCase
+class TestCurrency < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(

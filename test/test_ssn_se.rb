@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestSSNSE < Test::Unit::TestCase
+class TestSSNSE < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::SSNSE, :ssn)
@@ -23,7 +23,7 @@ class TestSSNSE < Test::Unit::TestCase
     ssn_female = FFaker::SSNSE.ssn(gender: :female)
     assert equal?(ssn_female[10].to_i)
 
-    assert_raise ArgumentError do
+    assert_raises ArgumentError do
       FFaker::SSNSE.ssn(gender: :unknown)
     end
   end

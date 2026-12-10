@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestPhoneNumber < Test::Unit::TestCase
+class TestPhoneNumber < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -16,12 +16,12 @@ class TestPhoneNumber < Test::Unit::TestCase
   end
 
   def test_area_code
-    assert_not_match(/\A\d11\z/, FFaker::PhoneNumber.area_code.to_s)
+    refute_match(/\A\d11\z/, FFaker::PhoneNumber.area_code.to_s)
     assert_match(/\A\d{3}\z/, FFaker::PhoneNumber.area_code.to_s)
   end
 
   def test_exchange_code
-    assert_not_match(/\A\d11\z/, FFaker::PhoneNumber.exchange_code.to_s)
+    refute_match(/\A\d11\z/, FFaker::PhoneNumber.exchange_code.to_s)
     assert_match(/\A\d{3}\z/, FFaker::PhoneNumber.exchange_code.to_s)
   end
 

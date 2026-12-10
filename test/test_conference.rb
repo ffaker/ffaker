@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestConference < Test::Unit::TestCase
+class TestConference < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::Conference, :name)

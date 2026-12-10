@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestJoJo < Test::Unit::TestCase
+class TestJoJo < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::JoJo, :full_name, :first_name, :last_name, :stand)
@@ -12,18 +12,18 @@ class TestJoJo < Test::Unit::TestCase
   end
 
   def test_full_name
-    assert_include @tester::FULL_NAMES, @tester.full_name
+    assert_includes @tester::FULL_NAMES, @tester.full_name
   end
 
   def test_first_name
-    assert_include @tester::FIRST_NAMES, @tester.first_name
+    assert_includes @tester::FIRST_NAMES, @tester.first_name
   end
 
   def test_last_name
-    assert_include @tester::LAST_NAMES, @tester.last_name
+    assert_includes @tester::LAST_NAMES, @tester.last_name
   end
 
   def test_stand
-    assert_include @tester::STANDS, @tester.stand
+    assert_includes @tester::STANDS, @tester.stand
   end
 end

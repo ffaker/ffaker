@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestAirline < Test::Unit::TestCase
+class TestAirline < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::Airline, :name, :flight_number)

@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerJobVN < Test::Unit::TestCase
+class TestFakerJobVN < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::JobVN, :title)

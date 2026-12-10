@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestString < Test::Unit::TestCase
+class TestString < Minitest::Test
   include DeterministicHelper
 
   FS = FFaker::String
@@ -48,7 +48,7 @@ class TestString < Test::Unit::TestCase
   end
 
   def test_atom_sets
-    assert_include %w[a b c], FS.from_regexp(/[abc]/)
+    assert_includes %w[a b c], FS.from_regexp(/[abc]/)
     assert_deterministic { FS.from_regexp(/[abc]/) }
   end
 

@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestArrayUtils < Test::Unit::TestCase
+class TestArrayUtils < Minitest::Test
   include DeterministicHelper
 
   def setup

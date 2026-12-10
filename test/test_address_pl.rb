@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerAddressPL < Test::Unit::TestCase
+class TestFakerAddressPL < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -30,32 +30,32 @@ class TestFakerAddressPL < Test::Unit::TestCase
 
   def street_name
     prefix, street = @tester.street_name.split
-    assert_include(@tester::STREET_PREFIXES + @tester::SQUARE_PREFIXES, prefix)
-    assert_include(@tester::STREET + @tester::SQUARE, street)
+    assert_includes(@tester::STREET_PREFIXES + @tester::SQUARE_PREFIXES, prefix)
+    assert_includes(@tester::STREET + @tester::SQUARE, street)
   end
 
   def street
-    assert_include(@tester::STREET, @tester.street)
+    assert_includes(@tester::STREET, @tester.street)
   end
 
   def square
-    assert_include(@tester::SQUARE, @tester.square)
+    assert_includes(@tester::SQUARE, @tester.square)
   end
 
   def voivodeship
-    assert_include(@tester::VOIVODESHIP, @tester.voivodeship)
+    assert_includes(@tester::VOIVODESHIP, @tester.voivodeship)
   end
 
   def voivodeship_abbr
-    assert_include(@tester::VOIVODESHIP_ABBR, @tester.voivodeship_abbr)
+    assert_includes(@tester::VOIVODESHIP_ABBR, @tester.voivodeship_abbr)
   end
 
   def voivodeship_capital_city
-    assert_include(@tester::VOIVODESHIP_CAPITAL_CITY, @tester.voivodeship_capital_city)
+    assert_includes(@tester::VOIVODESHIP_CAPITAL_CITY, @tester.voivodeship_capital_city)
   end
 
   def city
-    assert_include(@tester::CITY, @tester.city)
+    assert_includes(@tester::CITY, @tester.city)
   end
 
   def building
@@ -71,10 +71,10 @@ class TestFakerAddressPL < Test::Unit::TestCase
   end
 
   def street_prefix
-    assert_include(@tester::STREET_PREFIXES, @tester.square_prefix)
+    assert_includes(@tester::STREET_PREFIXES, @tester.square_prefix)
   end
 
   def square_prefix
-    assert_include(@tester::SQUARE_PREFIXES, @tester.square_prefix)
+    assert_includes(@tester::SQUARE_PREFIXES, @tester.square_prefix)
   end
 end

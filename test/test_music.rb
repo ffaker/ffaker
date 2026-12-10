@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestMusic < Test::Unit::TestCase
+class TestMusic < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(

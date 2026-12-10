@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestBank < Test::Unit::TestCase
+class TestBank < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -18,7 +18,7 @@ class TestBank < Test::Unit::TestCase
     assert_match(/[A-Z]{2}\d+([A-Z]+)?\d+/, @tester.iban)
     assert_match(/[A-Z]{2}\d+([A-Z]+)?\d+/, @tester.iban(country_code: 'by'))
     assert_match(/[A-Z]{2}\d+([A-Z]+)?\d+/, @tester.iban(country_code: 'BY'))
-    assert_raise ArgumentError, "Unexpected country code: 'unknown'" do
+    assert_raises ArgumentError, "Unexpected country code: 'unknown'" do
       @tester.iban(country_code: 'unknown')
     end
   end
@@ -48,7 +48,7 @@ class TestBank < Test::Unit::TestCase
   end
 
   def test_card_type
-    assert_include @tester::CARD_TYPES, @tester.card_type
+    assert_includes @tester::CARD_TYPES, @tester.card_type
   end
 
   def test_loan_interest_rate

@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerInternet < Test::Unit::TestCase
+class TestFakerInternet < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -81,7 +81,7 @@ class TestFakerInternet < Test::Unit::TestCase
   end
 
   def test_slug_with_input_words
-    assert_not_match(/&/, @tester.slug('Input Words&&Symbols'))
+    refute_match(/&/, @tester.slug('Input Words&&Symbols'))
     assert_deterministic { @tester.slug('Input Words&&Symbols') }
   end
 

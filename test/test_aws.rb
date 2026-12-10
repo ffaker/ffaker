@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestAWS < Test::Unit::TestCase
+class TestAWS < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::AWS, :instance_type)

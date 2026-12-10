@@ -3,7 +3,7 @@
 require_relative 'helper'
 require 'date'
 
-class TestFakerIdentificationCU < Test::Unit::TestCase
+class TestFakerIdentificationCU < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::IdentificationCU, :ci)
@@ -30,7 +30,7 @@ class TestFakerIdentificationCU < Test::Unit::TestCase
     end
 
     assert_equal(Set[1900, 2000], centuries)
-    assert_include(days, 31)
+    assert_includes(days, 31)
   end
 
   private

@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerNamePH < Test::Unit::TestCase
+class TestFakerNamePH < Minitest::Test
   include DeterministicHelper
 
   PH_REGEXP = /\A([\wñÑú-]+\.? ?){2,5}\z/

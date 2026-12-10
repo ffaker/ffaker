@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerFoodPL < Test::Unit::TestCase
+class TestFakerFoodPL < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -28,34 +28,34 @@ class TestFakerFoodPL < Test::Unit::TestCase
   end
 
   def test_vegetable
-    assert_include(@tester::VEGETABLES, @tester.vegetable)
+    assert_includes(@tester::VEGETABLES, @tester.vegetable)
   end
 
   def test_fruit
-    assert_include(@tester::FRUITS, @tester.fruit)
+    assert_includes(@tester::FRUITS, @tester.fruit)
   end
 
   def test_herb
-    assert_include(@tester::HERBS, @tester.herb)
+    assert_includes(@tester::HERBS, @tester.herb)
   end
 
   def test_spice
-    assert_include(@tester::SPICES, @tester.spice)
+    assert_includes(@tester::SPICES, @tester.spice)
   end
 
   def test_meat
-    assert_include(@tester::MEATS, @tester.meat)
+    assert_includes(@tester::MEATS, @tester.meat)
   end
 
   def test_fermented
-    assert_include(@tester::FERMENTED, @tester.fermented)
+    assert_includes(@tester::FERMENTED, @tester.fermented)
   end
 
   def test_diary
-    assert_include(@tester::DIARY, @tester.diary)
+    assert_includes(@tester::DIARY, @tester.diary)
   end
 
   def test_preserves
-    assert_include(@tester::PRESERVES, @tester.preserves)
+    assert_includes(@tester::PRESERVES, @tester.preserves)
   end
 end

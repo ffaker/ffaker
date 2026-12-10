@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestCode < Test::Unit::TestCase
+class TestCode < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::Code, :ean, :npi)

@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFFaker < Test::Unit::TestCase
+class TestFFaker < Minitest::Test
   include DeterministicHelper
 
   def test_version

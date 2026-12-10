@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerNameNL < Test::Unit::TestCase
+class TestFakerNameNL < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::NameNL, :name, :prefix, :suffix)

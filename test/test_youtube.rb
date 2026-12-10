@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class YoutubeTest < Test::Unit::TestCase
+class YoutubeTest < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(

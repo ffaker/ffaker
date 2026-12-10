@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestLoremUA < Test::Unit::TestCase
+class TestLoremUA < Minitest::Test
   include DeterministicHelper
 
   SENTENCE_MATCHER = /\A[а-яА-ЯіїєґІЇЄҐ’\-\s.!?,]+\z/

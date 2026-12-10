@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerGenderID < Test::Unit::TestCase
+class TestFakerGenderID < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::GenderID, :random)

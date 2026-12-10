@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerGenderIT < Test::Unit::TestCase
+class TestFakerGenderIT < Minitest::Test
   include DeterministicHelper
 
   GENDER_REGEX = /\A(maschio|femmina)\z/

@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerIdentification < Test::Unit::TestCase
+class TestFakerIdentification < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(

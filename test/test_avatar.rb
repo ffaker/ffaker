@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestAvatar < Test::Unit::TestCase
+class TestAvatar < Minitest::Test
   include DeterministicHelper
 
   ROBOHASH = 'https://robohash.org'
@@ -19,7 +19,7 @@ class TestAvatar < Test::Unit::TestCase
   end
 
   def test_image_output_with_keyword_arguments
-    output = capture_output do
+    output = capture_io do
       @tester.image(format: 'jpg')
     end
 
@@ -31,7 +31,7 @@ class TestAvatar < Test::Unit::TestCase
   end
 
   def test_image_output_with_positional_arguments
-    output = capture_output do
+    output = capture_io do
       @tester.image('foobar')
     end
 
@@ -51,7 +51,7 @@ class TestAvatar < Test::Unit::TestCase
   end
 
   def test_avatar_with_incorrect_size
-    assert_raise ArgumentError do
+    assert_raises ArgumentError do
       @tester.image(size: '150x320z')
     end
   end
@@ -62,7 +62,7 @@ class TestAvatar < Test::Unit::TestCase
   end
 
   def test_avatar_with_incorrect_format
-    assert_raise ArgumentError do
+    assert_raises ArgumentError do
       @tester.image(size: '300x300', format: 'wrong_format')
     end
   end
@@ -73,7 +73,7 @@ class TestAvatar < Test::Unit::TestCase
   end
 
   def test_avatar_with_incorrect_background
-    assert_raise ArgumentError do
+    assert_raises ArgumentError do
       @tester.image(slug: 'faker', size: '300x300', format: 'png', bgset: 'not_a_number')
     end
   end

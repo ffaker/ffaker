@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestIdentificationEC < Test::Unit::TestCase
+class TestIdentificationEC < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::IdentificationEC, :ci)
@@ -12,7 +12,7 @@ class TestIdentificationEC < Test::Unit::TestCase
   end
 
   def test_ci
-    assert_match(/^[0-9]{10}$/, @tester.ci)
+    100.times { assert_match(/\A[0-9]{10}\z/, @tester.ci) }
   end
 
   def test_last_digit

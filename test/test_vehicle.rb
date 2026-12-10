@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestVehicle < Test::Unit::TestCase
+class TestVehicle < Minitest::Test
   include DeterministicHelper
 
   # https://en.wikibooks.org/wiki/Vehicle_Identification_Numbers_(VIN_codes)/Check_digit
@@ -52,7 +52,7 @@ class TestVehicle < Test::Unit::TestCase
     vin = FFaker::Vehicle.vin
 
     assert_match(/\A[A-Z0-9]{17}\z/, vin)
-    assert_not_match(/[IOQ]/, vin) # VINs can't have these letters
+    refute_match(/[IOQ]/, vin) # VINs can't have these letters
     assert_includes(FFaker::Vehicle::VIN::VALID_ALPHA, vin[6]) # passenger vehicle designator
     assert_includes(FFaker::Vehicle::VIN::VALID_YEAR_CHARS, vin[9]) # check year character
     assert_equal(vin_checksum_digit(vin), vin[8])

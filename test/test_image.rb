@@ -4,7 +4,7 @@ require 'open3'
 require 'rbconfig'
 require_relative 'helper'
 
-class TestImage < Test::Unit::TestCase
+class TestImage < Minitest::Test
   include DeterministicHelper
 
   PLACEHOLDER = 'https://dummyimage.com/'
@@ -25,11 +25,11 @@ class TestImage < Test::Unit::TestCase
     _, stderr, status = Open3.capture3(RbConfig.ruby, '-w', "-I#{lib}", '-e', 'require "ffaker"; FFaker::Image.url')
 
     assert_predicate status, :success?
-    assert_not_match(/cgi/i, stderr)
+    refute_match(/cgi/i, stderr)
   end
 
   def test_url_output_with_keyword_arguments
-    output = capture_output do
+    output = capture_io do
       @tester.url(format: 'jpg')
     end
 
@@ -41,7 +41,7 @@ class TestImage < Test::Unit::TestCase
   end
 
   def test_url_output_with_positional_arguments
-    output = capture_output do
+    output = capture_io do
       @tester.url('150x320')
     end
 
@@ -62,7 +62,7 @@ class TestImage < Test::Unit::TestCase
   end
 
   def test_image_url_with_incorrect_size
-    assert_raise ArgumentError do
+    assert_raises ArgumentError do
       @tester.url(size: '150x320z')
     end
   end
@@ -73,7 +73,7 @@ class TestImage < Test::Unit::TestCase
   end
 
   def test_image_url_with_incorrect_format
-    assert_raise ArgumentError do
+    assert_raises ArgumentError do
       @tester.url(size: '300x300', format: 'wrong_format')
     end
   end
@@ -83,7 +83,7 @@ class TestImage < Test::Unit::TestCase
   end
 
   def test_file_output_with_keyword_arguments
-    output = capture_output do
+    output = capture_io do
       @tester.file(format: 'jpg')
     end
 
@@ -95,7 +95,7 @@ class TestImage < Test::Unit::TestCase
   end
 
   def test_file_output_with_positional_arguments
-    output = capture_output do
+    output = capture_io do
       @tester.file('150x320')
     end
 
