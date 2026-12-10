@@ -45,7 +45,7 @@ module FFaker
 
     # Positional arguments override the keyword values in order (size, format, bg_color, text_color, text).
     def apply_positional_args(method_name, args, values)
-      return values if args.empty?
+      return values unless args.any?
 
       warn "Positional arguments for Image##{method_name} are deprecated. Please use keyword arguments."
       values.each_with_index.map { |value, i| i < args.size ? args[i] : value }
