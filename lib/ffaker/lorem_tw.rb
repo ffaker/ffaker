@@ -45,7 +45,7 @@ module FFaker
     #   FFaker::LoremTW.sentences #=> ["天寒地凍魚龍混雜一身是膽上升拳打腳踢憂愁不安...", "毫無希望十萬火急足下生輝潔白如玉長短不同舉世...", ...]
     def sentences(sentence_count = 3)
       s = (1..sentence_count).map { sentence }
-      def s.to_s
+      s.define_singleton_method(:to_s) do
         result = join(' ')
         result[-1] = '。'
         result

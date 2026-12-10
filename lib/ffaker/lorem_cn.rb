@@ -45,7 +45,7 @@ module FFaker
     #   FFaker::LoremCN.sentences #=> ["暑气逼人时高时低一瞬间一泻千里四通八达自私自...", "挥汗如雨水滴石穿惊弓之鸟千秋万代天老地荒与虎谋皮,", ...]
     def sentences(sentence_count = 3)
       s = (1..sentence_count).map { sentence }
-      def s.to_s
+      s.define_singleton_method(:to_s) do
         result = join(' ')
         result[-1] = '。'
         result
