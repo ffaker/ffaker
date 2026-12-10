@@ -22,7 +22,7 @@ module FFaker
     end
 
     def zip_code
-      numerify_mask(POSTAL_CODE_FORMAT, true)
+      numerify_mask(POSTAL_CODE_FORMAT, allow_first_zero: true)
     end
 
     def street_name
@@ -44,7 +44,7 @@ module FFaker
 
     private
 
-    def numerify_mask(masks_arr, allow_first_zero = false)
+    def numerify_mask(masks_arr, allow_first_zero: false)
       if allow_first_zero
         FFaker.numerify(masks_arr)
       else
