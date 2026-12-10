@@ -86,6 +86,7 @@
  * [FFaker::HipsterIpsum](#ffakerhipsteripsum)
  * [FFaker::Identification](#ffakeridentification)
  * [FFaker::IdentificationBR](#ffakeridentificationbr)
+ * [FFaker::IdentificationCU](#ffakeridentificationcu)
  * [FFaker::IdentificationEC](#ffakeridentificationec)
  * [FFaker::IdentificationES](#ffakeridentificationes)
  * [FFaker::IdentificationESCL](#ffakeridentificationescl)
@@ -1147,10 +1148,10 @@
 
 | Method | Example |
 | ------ | ------- |
-| `backward` | 2026-02-14, 2026-09-29, 2026-08-13 |
+| `backward` | 2026-02-13, 2026-09-28, 2026-08-12 |
 | `between`(..., ...) |  |
-| `birthday` | 1968-05-15, 1991-03-19, 1999-05-01 |
-| `forward` | 2027-10-03, 2027-08-09, 2027-07-06 |
+| `birthday` | 1968-05-14, 1991-03-18, 1999-04-30 |
+| `forward` | 2027-10-02, 2027-08-08, 2027-07-05 |
 
 ## FFaker::Device
 
@@ -1422,11 +1423,17 @@
 | `pretty_rg` | 610.110.064, 391.890.236, 756.430.946 |
 | `rg` | 690337560, 809613209, 420906436 |
 
+## FFaker::IdentificationCU
+
+| Method | Example |
+| ------ | ------- |
+| `ci` | 73081358087, 15080467955, 16062927724 |
+
 ## FFaker::IdentificationEC
 
 | Method | Example |
 | ------ | ------- |
-| `ci` | 7508785578, 2445369289, 4550319703 |
+| `ci` | 5326928453, 031970699, 3731403055 |
 
 ## FFaker::IdentificationES
 
@@ -1439,36 +1446,36 @@
 | Method | Example |
 | ------ | ------- |
 | `gender` | Hombre, Mujer |
-| `rut` | 21485229-2, 19717483-8, 5325674-0 |
+| `rut` | 9086522-6, 1495082-6, 14999836-5 |
 
 ## FFaker::IdentificationESCO
 
 | Method | Example |
 | ------ | ------- |
-| `blood_type` | B-, O+, A- |
-| `driver_license_category` | C1, B1, C3 |
-| `drivers_license` | 41638411, 337829894340, 94756900893 |
-| `expedition_date` | 2026-06-02, 2022-01-15, 2024-02-18 |
-| `gender` | Mujer, Hombre |
-| `id` | 49036345880, 71819075749, 931664695 |
+| `blood_type` | A-, AB-, AB+ |
+| `driver_license_category` | A2, A1, B2 |
+| `drivers_license` | 163378298943, 0947569008, 3037535 |
+| `expedition_date` | 2022-08-10, 2022-10-11, 2024-01-02 |
+| `gender` | Hombre, Mujer |
+| `id` | 458807181, 0757493, 3166469 |
 
 ## FFaker::IdentificationFI
 
 | Method | Example |
 | ------ | ------- |
-| `identity_number` | 120376-988M, 140676-957B, 280281-968T |
+| `identity_number` | 081002A956K, 160575-965U, 020899-937H |
 
 ## FFaker::IdentificationIN
 
 | Method | Example |
 | ------ | ------- |
-| `aadhaar` | 165252174526, 902166776151, 006849855116 |
+| `aadhaar` | 121652521745, 269021667761, 510068498551 |
 
 ## FFaker::IdentificationIT
 
 | Method | Example |
 | ------ | ------- |
-| `drivers_license` | U154861971P, U154038669K, U130472781B |
+| `drivers_license` | U126448619X, U124403866N, U130472781B |
 | `ethnicity` | Altro, Asiatico/isolano del Pacifico, Ispanico |
 | `gender` | Maschio, Femmina |
 | `ssn` | 25872119389178845886, 08873663997905331915, 33818591865323714124 |
@@ -1483,10 +1490,10 @@
 
 | Method | Example |
 | ------ | ------- |
-| `curp` | POUH890923MCHYHN03, KINS780610MDGNKMF4, FOKP240222HNTRNW55 |
+| `curp` | POUH890922MCHYHN03, KINS780610MDGNKMF4, FOKP240221HNTRNW55 |
 | `rfc` | EW&amp;170829Y4W, G&amp;C200811NH8, HJD10071445N |
-| `rfc_persona_fisica` | WOOI771201FUE, KUGÑ120322PAX, SAZU820426WF5 |
-| `rfc_persona_moral` | ÑFU120803ADG, GSH8510055WC, R&amp;H211206GX8 |
+| `rfc_persona_fisica` | WOOI771201FUE, KUGÑ120321PAX, SAZU820425WF5 |
+| `rfc_persona_moral` | ÑFU120803ADG, GSH8510045WC, R&amp;H211206GX8 |
 
 ## FFaker::IdentificationPL
 
@@ -1507,7 +1514,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `file` | #&lt;File:0x0000000123e2bfe8&gt;, #&lt;File:0x0000000123e262a0&gt;, #&lt;File:0x0000000123e20580&gt; |
+| `file` | #&lt;File:0x0000748237ad5628&gt;, #&lt;File:0x0000748234a9f878&gt;, #&lt;File:0x0000748234a99bd0&gt; |
 | `url` | https://dummyimage.com/300x300/7feaa8/2a4568.png?text=, https://dummyimage.com/300x300/677085/7d5d48.png?text=, https://dummyimage.com/300x300/773320/907eba.png?text= |
 
 ## FFaker::Internet
