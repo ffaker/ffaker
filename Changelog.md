@@ -1,6 +1,7 @@
 ## development
 
   - Add your change HERE
+  - Fix `Bank.iban` rejecting `country_code: "AL"` (Albania was keyed as `AA`) [@marocchino]
   - Fix `IdentificationEC.ci` returning 9 digits when the check digit is 0 [@marocchino]
   - Fix typos in `NameRU` and `NameID` data [@marocchino]
   - Switch the test suite from test-unit to minitest [@marocchino]
