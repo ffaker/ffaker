@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require 'cgi'
+require 'cgi/escape'
 require 'tempfile'
 require 'open-uri'
 
@@ -12,7 +12,7 @@ module FFaker
     SUPPORTED_FORMATS = %w[png jpg jpeg gif].freeze
 
     ## `*args` for old format support, it will be removed with deprecation
-    # rubocop:disable Metrics/ParameterLists
+    # rubocop:disable-next Metrics/ParameterLists
     def url(*args, size: '300x300', format: 'png', bg_color: :random, text_color: :random, text: nil)
       if args.any?
         warn "Positional arguments for Image##{__method__} are deprecated. Please use keyword arguments."
@@ -32,10 +32,9 @@ module FFaker
 
       "https://dummyimage.com/#{size}/#{bg_color}/#{text_color}.#{format}?text=#{text}"
     end
-    # rubocop:enable Metrics/ParameterLists
 
     ## `*args` for old format support, it will be removed with deprecation
-    # rubocop:disable Metrics/ParameterLists
+    # rubocop:disable-next Metrics/ParameterLists
     def file(*args, size: '300x300', format: 'png', bg_color: :random, text_color: :random, text: nil)
       if args.any?
         warn "Positional arguments for Image##{__method__} are deprecated. Please use keyword arguments."
@@ -53,7 +52,6 @@ module FFaker
       file.close
       File.new(file.path)
     end
-    # rubocop:enable Metrics/ParameterLists
 
     private
 
