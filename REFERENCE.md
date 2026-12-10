@@ -253,7 +253,7 @@
 | `street_name` | Tatyana Parkway, Tabitha Crossing, Chun Park |
 | `street_suffix` | Stream, Greens, Extension |
 | `suburb` | Newcastle, O'Connor, Canberra |
-| `time_zone` | Australia/Darwin, Australia/Sydney, Australia/Adelaide |
+| `time_zone` | Australia/Darwin, Australia/Melbourne, Australia/Brisbane |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
@@ -1146,10 +1146,10 @@
 
 | Method | Example |
 | ------ | ------- |
-| `backward` | 2025-06-28, 2026-02-10, 2025-12-25 |
+| `backward` | 2026-02-13, 2026-09-28, 2026-08-12 |
 | `between`(..., ...) |  |
-| `birthday` | 1967-09-27, 1990-07-31, 1998-09-12 |
-| `forward` | 2027-02-14, 2026-12-21, 2026-11-17 |
+| `birthday` | 1968-05-14, 1991-03-18, 1999-04-30 |
+| `forward` | 2027-10-02, 2027-08-08, 2027-07-05 |
 
 ## FFaker::Device
 
@@ -1447,7 +1447,7 @@
 | `blood_type` | B-, O+, A- |
 | `driver_license_category` | C1, B1, C3 |
 | `drivers_license` | 41638411, 337829894340, 94756900893 |
-| `expedition_date` | 2025-10-14, 2021-05-29, 2023-07-02 |
+| `expedition_date` | 2026-06-01, 2022-01-14, 2024-02-17 |
 | `gender` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for gender |
 | `id` | 49036345880, 71819075749, 931664695 |
 
@@ -1455,7 +1455,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `identity_number` | 250775-9880, 271075-957P, 120780-9688 |
+| `identity_number` | 110376-9880, 130676-957P, 270281-9685 |
 
 ## FFaker::IdentificationIN
 
@@ -1482,10 +1482,10 @@
 
 | Method | Example |
 | ------ | ------- |
-| `curp` | POUH890704MCHYHN03, KINS780507MDGNKMF4, FOKP230717HNTRNW55 |
-| `rfc` | EW&amp;170217Y4W, G&amp;C200119NH8, HJD10013045N |
-| `rfc_persona_fisica` | WOOI771030FUE, KUGÑ111002PAX, SAZU820306WF5 |
-| `rfc_persona_moral` | ÑFU120212ADG, GSH8508015WC, R&amp;H210509GX8 |
+| `curp` | POUH890922MCHYHN03, KINS780610MDGNKMF4, FOKP240221HNTRNW55 |
+| `rfc` | EW&amp;170829Y4W, G&amp;C200811NH8, HJD10071445N |
+| `rfc_persona_fisica` | WOOI771201FUE, KUGÑ120321PAX, SAZU820425WF5 |
+| `rfc_persona_moral` | ÑFU120803ADG, GSH8510045WC, R&amp;H211206GX8 |
 
 ## FFaker::IdentificationPL
 
@@ -1506,7 +1506,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `file` | #&lt;File:0x00007f7a5e3f6c88&gt;, #&lt;File:0x00007f7a5e38e6b0&gt;, #&lt;File:0x00007f7a5e3875e0&gt; |
+| `file` | #&lt;File:0x00007316e97fa260&gt;, #&lt;File:0x00007316e97f3730&gt;, #&lt;File:0x00007316e981f7b8&gt; |
 | `url` | https://dummyimage.com/300x300/7feaa8/2a4568.png?text=, https://dummyimage.com/300x300/677085/7d5d48.png?text=, https://dummyimage.com/300x300/773320/907eba.png?text= |
 
 ## FFaker::Internet
@@ -1821,8 +1821,8 @@
 | `first_name` | Vergie, Lavina, Babette |
 | `first_name_female` | Betsy, Mallie, Dede |
 | `first_name_male` | Isreal, Elwood, Joshua |
-| `html_safe_last_name` | Kassulke, Pouros, Considine |
-| `html_safe_name` | Irena Schuppe, Doug Schmitt, Abdul Mohr |
+| `html_safe_last_name` | Morissette, Pfeffer, Morar |
+| `html_safe_name` | Irena Lubowitz, Doug Reichert, Abdul Koch |
 | `last_name` | Moore, Franecki, Zieme |
 | `male_name_with_prefix` | Mr. Salvatore Runte, Mr. Wendell Feil, Mr. Reginald Breitenberg |
 | `male_name_with_prefix_suffix` | Mr. Darwin Rolfson Jr., Mr. Bradly Abbott III, Mr. Gus Abernathy Sr. |
@@ -1883,8 +1883,8 @@
 | `first_name` | Milan, Zuzana, Lukáš |
 | `first_name_female` | Kristle, Lizette, Ria |
 | `first_name_male` | Efrain, Normand, Randell |
-| `html_safe_last_name` | Bergnaum, Reilly, Jones |
-| `html_safe_name` | Radovan Hyatt, Lenka Shields, Jindřich Pfeffer |
+| `html_safe_last_name` | Boyer, Welch, Wuckert |
+| `html_safe_name` | Radovan Rath, Lenka Klocko, Jindřich Veum |
 | `last_name` | Dohnal, Bartoň, Březina |
 | `male_name_with_prefix` | Mr. Elmo Čejková, Mr. Riley Boháčová, Mr. Dirk Dohnalová |
 | `male_name_with_prefix_suffix` | Mr. Garrett Bednářová Ph.D., Mr. Miguel David DSc., Mr. Ervin Fiala DSc. |
@@ -1913,8 +1913,8 @@
 | `first_name` | Laurine, Villy, Dagmar |
 | `first_name_female` | Sherice, Margarette, Nadene |
 | `first_name_male` | Benny, Geraldo, Dorsey |
-| `html_safe_last_name` | Wolf, Toy, McKenzie |
-| `html_safe_name` | Petrea Emmerich, Sandra Botsford, Villiam Dietrich |
+| `html_safe_last_name` | Predovic, Glover, Lowe |
+| `html_safe_name` | Petrea Bergnaum, Sandra Boyer, Villiam Reichert |
 | `last_name` | Hayes, Vandervort, Monahan |
 | `male_name` | Børge Hilpert Adams, Jimmy Stanton Brown, Ivar Koss Stoltenberg |
 | `male_name_with_prefix` | Mr. Bob Nader, Mr. Florentino Vandervort, Mr. Fermin Dicki |
@@ -1941,8 +1941,8 @@
 | `first_name` | Hugo, Clarisa, Corina |
 | `first_name_female` | Minna, Tatyana, Drema |
 | `first_name_male` | Forest, Jc, Elton |
-| `html_safe_last_name` | Ebert, Roberts, Hegmann |
-| `html_safe_name` | Celinda Veum, Echo Cartwright, Thomas Rodriguez |
+| `html_safe_last_name` | Purdy, Simonis, Harber |
+| `html_safe_name` | Celinda Kuvalis, Echo Kub, Thomas Davis |
 | `last_name` | Leannon, Lubowitz, Rice |
 | `male_name_with_prefix` | Mr. Roderick Klein, Mr. Leonard Kshlerin, Mr. Mauricio Kris |
 | `male_name_with_prefix_suffix` | Mr. Terrance Kozey PhD, Mr. Williams Heaney Jr., Mr. Eldridge Daniel MD |
@@ -2087,8 +2087,8 @@
 | `full_name` | Victoriano Grady Schiller, Benancio Walter Jacobs, Vladimir Kub Emmerich |
 | `full_name_no_prefix` | Nancy Maggio Mueller, Silverio Stroman Orn, Heriberto McClure Jacobi |
 | `full_name_prefix` | Sr. Benito Wilderman Stracke, C. Daniela Daniela Waters Harber, Sr. Abel Victoriano Cummerata Kshlerin |
-| `html_safe_last_name` | Dickens, Dicki, Williamson |
-| `html_safe_name` | Sergio Corwin, Aurelio Barrows, Benjamin Eichmann |
+| `html_safe_last_name` | Ratke, Parisian, Kutch |
+| `html_safe_name` | Sergio Zieme, Aurelio Graham, Benjamin Dibbert |
 | `last_name` | Carroll, Reichert, Raynor |
 | `male_name` | Santiago, Guillermo, Donato |
 | `male_name_with_prefix` | C. Noble Hyatt, Sr. Arlie Kunde, Sr. Porter Bosco |
@@ -2117,8 +2117,8 @@
 | `first_name` | Neville, Rodrigo, Orville Zachery |
 | `first_name_female` | Yuette, Trudy, Daniella |
 | `first_name_male` | Lane, Sol, Odell |
-| `html_safe_last_name` | Pollich, Berge, Sipes |
-| `html_safe_name` | Chad Treutel, Dorinda Bergstrom, Toccara Wuckert |
+| `html_safe_last_name` | Nikolaus, Pfeffer, Haag |
+| `html_safe_name` | Chad Beier, Dorinda Beier, Toccara Purdy |
 | `last_name` | Lang, Hammes, Huel |
 | `male_name_with_prefix` | Mr. Murray Heathcote, Mr. Francesco Hegmann, Mr. Gavin Cruickshank |
 | `male_name_with_prefix_suffix` | Mr. Bryce Erdman I, Mr. Tuan Bauch II, Mr. Judson Hammes V |
@@ -2144,8 +2144,8 @@
 | `first_name` | Teddy, Liz, Earnest |
 | `first_name_female` | Sunni, Cristen, Somer |
 | `first_name_male` | Logan, Foster, Lamar-Junior |
-| `html_safe_last_name` | Purdy, Doyle, Krajcik |
-| `html_safe_name` | Bobbie Maggio, Solomon Collins, Kandis-Leonor Dickinson |
+| `html_safe_last_name` | Bode, Johnson, Dickinson |
+| `html_safe_name` | Bobbie Zboncak, Solomon Welch, Kandis-Leonor Schultz |
 | `last_name` | Gutmann, Ferry, Langworth |
 | `male_name_with_prefix` | Mr. Vincenzo-Daryl Bahringer, Mr. Bryan Towne, Mr. Carol Collier |
 | `male_name_with_prefix_suffix` | Mr. Martin-Lou Smith III, Mr. John Donnelly DVM, Mr. Edmundo Padberg Jr. |
@@ -2171,8 +2171,8 @@
 | `first_name` | Ashlyn, Myriam, Jeanice |
 | `first_name_female` | Debera, Odelia, Ana |
 | `first_name_male` | Franklin, Jeremy, Charles |
-| `html_safe_last_name` | Hermiston, Cartwright, Will |
-| `html_safe_name` | Jeannetta Pollich, Sherise Olson, Carlo Mertz |
+| `html_safe_last_name` | Lang, Mann, Kilback |
+| `html_safe_name` | Jeannetta Hermiston, Sherise Blanda, Carlo Kreiger |
 | `last_name` | Nallos, Tagaan, Batungbakal |
 | `male_name_with_prefix` | Mr. Denver Roque, Mr. Houston Herrera, Mr. Ken Bustamante |
 | `male_name_with_prefix_suffix` | Mr. Reuben Miranda Sr., Mr. Damion Marquez IV, Mr. Rafael Estrada IV |
@@ -2236,8 +2236,8 @@
 | `first_name` | Leah Tisa, Kathrine, Gracia |
 | `first_name_female` | Anneliese, Shera, Joeann |
 | `first_name_male` | Chas, Matt, Ike |
-| `html_safe_last_name` | Crooks, Jakubowski, Wisozk |
-| `html_safe_name` | Thanh Stark, Scottie Herman, Hank Luis Donnelly |
+| `html_safe_last_name` | Dietrich, Hodkiewicz, Olson |
+| `html_safe_name` | Thanh Welch, Scottie Hand, Hank Luis Fisher |
 | `last_name` | Wuckert, Wehner, Wolff |
 | `male_name_with_prefix` | Mr. Brenton Mills, Mr. Jarrett Orn, Mr. Nelson Batz |
 | `male_name_with_prefix_suffix` | Mr. Henry Lakin DVM, Mr. Danilo Schmeler IV, Mr. Perry Schuppe II |
@@ -2375,12 +2375,12 @@
 
 | Method | Example |
 | ------ | ------- |
-| `free_phone_number` | 00418002617334, 08004152099, +41800 603 42 85 |
-| `home_work_phone_number` | 0913454350, 0041711624430, +4191 168 76 47 |
-| `mobile_phone_number` | 076 392 08 41, 0041768134416, +4175 903 07 09 |
-| `phone_number` | 0582643300, +4178 212 06 74, 0318476742 |
-| `premium_rate_phone_number` | +419006035345, 09006668014, 00419064597119 |
-| `shared_cost_phone_number` | +41844 045 90 83, +41844 852 36 14, 00418441021963 |
+| `free_phone_number` | +41800 261 73 34, 0800 415 20 99, 0041800 603 42 85 |
+| `home_work_phone_number` | +4152 345 43 50, 0521624430, 004132 168 76 47 |
+| `mobile_phone_number` | 0041783920841, 004179 813 44 16, 0041779030709 |
+| `phone_number` | 004132 264 33 00, 0041742120674, 004131 847 67 42 |
+| `premium_rate_phone_number` | 09066035345, 0900 666 80 14, 00419064597119 |
+| `shared_cost_phone_number` | 0041840 045 90 83, +41848 852 36 14, 00418481021963 |
 
 ## FFaker::PhoneNumberCU
 
@@ -2651,7 +2651,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `ssn` | 199802260638, 194106015952, 196210288748 |
+| `ssn` | 199807310636, 194106045959, 196212288746 |
 
 ## FFaker::SemVer
 
