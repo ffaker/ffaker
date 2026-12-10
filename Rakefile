@@ -84,17 +84,16 @@ rescue LoadError
   end
 end
 
-desc 'Packaging tasks'
+# Pushing the tag triggers .github/workflows/publish.yml, which publishes the
+# gem to RubyGems via trusted publishing.
+desc 'Tag the current version and push it to trigger the publish workflow'
 task release: :build do
-  unless `git branch`.match?(/^\* main$/)
-    puts 'You must be on the main branch to release!'
-    exit!
-  end
+  abort 'You must be on the main branch to release!' unless `git branch --show-current`.strip == 'main'
+
   sh "git commit --allow-empty -a -m 'Release #{version}'"
   sh "git tag v#{version}"
   sh 'git push origin main'
-  sh 'git push --tags'
-  sh "gem push pkg/#{name}-#{version}.gem"
+  sh "git push origin v#{version}"
 end
 
 task build: %i[validate reference] do
