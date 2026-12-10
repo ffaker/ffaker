@@ -14,14 +14,8 @@ module FFaker
     ## `*args` for old format support, it will be removed with deprecation
     # rubocop:disable-next Metrics/ParameterLists
     def url(*args, size: '300x300', format: 'png', bg_color: :random, text_color: :random, text: nil)
-      if args.any?
-        warn "Positional arguments for Image##{__method__} are deprecated. Please use keyword arguments."
-        size = args[0]
-        format = args[1] if args.size > 1
-        bg_color = args[2] if args.size > 2
-        text_color = args[3] if args.size > 3
-        text = args[4] if args.size > 4
-      end
+      size, format, bg_color, text_color, text =
+        apply_positional_args(__method__, args, [size, format, bg_color, text_color, text])
 
       check_size!(size)
       check_format!(format)
@@ -36,14 +30,8 @@ module FFaker
     ## `*args` for old format support, it will be removed with deprecation
     # rubocop:disable-next Metrics/ParameterLists
     def file(*args, size: '300x300', format: 'png', bg_color: :random, text_color: :random, text: nil)
-      if args.any?
-        warn "Positional arguments for Image##{__method__} are deprecated. Please use keyword arguments."
-        size = args[0]
-        format = args[1] if args.size > 1
-        bg_color = args[2] if args.size > 2
-        text_color = args[3] if args.size > 3
-        text = args[4] if args.size > 4
-      end
+      size, format, bg_color, text_color, text =
+        apply_positional_args(__method__, args, [size, format, bg_color, text_color, text])
 
       uri = URI.parse(url(size: size, format: format, bg_color: bg_color, text_color: text_color, text: text))
       file = Tempfile.new('ffaker_image')
@@ -54,6 +42,14 @@ module FFaker
     end
 
     private
+
+    # Positional arguments override the keyword values in order (size, format, bg_color, text_color, text).
+    def apply_positional_args(method_name, args, values)
+      return values unless args.any?
+
+      warn "Positional arguments for Image##{method_name} are deprecated. Please use keyword arguments."
+      values.each_with_index.map { |value, i| i < args.size ? args[i] : value }
+    end
 
     def check_size!(size)
       return true if size.match?(/\A\d+x\d+\z/)

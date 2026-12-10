@@ -65,4 +65,14 @@ class TestNameUA < Minitest::Test
       assert_includes [1, 2, 3], @tester.name.split.count
     end
   end
+
+  def test_name_uses_patronymic_matching_first_name_gender
+    200.times do
+      *, first, middle = @tester.name.split
+      next unless @tester::MIDDLE_NAMES.include?(middle)
+
+      expected = @tester::FIRST_NAMES_MALE.include?(first) ? @tester::MIDDLE_NAMES_MALE : @tester::MIDDLE_NAMES_FEMALE
+      assert expected.include?(middle), "Patronymic does not match the gender of the first name: #{first} #{middle}"
+    end
+  end
 end

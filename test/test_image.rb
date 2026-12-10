@@ -36,6 +36,11 @@ class TestImage < Minitest::Test
     assert_equal ['', ''], output
   end
 
+  def test_url_ignores_falsy_positional_arguments
+    assert_match(%r{\Ahttps://dummyimage\.com/300x300/}, @tester.url(nil))
+    assert_match(%r{\Ahttps://dummyimage\.com/9x9/}, @tester.url(false, size: '9x9'))
+  end
+
   def test_url_with_size_as_positional_argument
     assert_match(%r(#{Regexp.quote(PLACEHOLDER)}150x320/[0-9a-f]{6}/[0-9a-f]{6}\.png\?text=), @tester.url('150x320'))
   end
