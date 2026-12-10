@@ -35,7 +35,7 @@ module FFaker
     end
 
     def user_name(name = nil)
-      return shuffle(name.split(' ')).join(fetch_sample(%w[. _])).downcase if name
+      return shuffle(name.split).join(fetch_sample(%w[. _])).downcase if name
 
       return sanitize(Name.first_name) if rand(0..1).zero?
 
@@ -47,7 +47,7 @@ module FFaker
     end
 
     def domain_word
-      sanitize(Company.name.split(' ').first)
+      sanitize(Company.name.split.first)
     end
 
     def domain_suffix

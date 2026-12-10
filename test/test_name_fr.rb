@@ -28,7 +28,7 @@ class TestFakerNameFR < Minitest::Test
 
   def test_name
     # => split the name into an array of words
-    parts = @tester.name.split(' ')
+    parts = @tester.name.split
     case parts.count
     when 3
       first_name, prefix, last_name = parts

@@ -36,7 +36,7 @@ class TestFakerNameSn < Minitest::Test
   end
 
   def test_name_male
-    parts = @tester.name_male.split(' ')
+    parts = @tester.name_male.split
     assert_includes [2, 3], parts.count
 
     case parts.count
@@ -55,7 +55,7 @@ class TestFakerNameSn < Minitest::Test
   end
 
   def test_name_female
-    parts = @tester.name_female.split(' ')
+    parts = @tester.name_female.split
     assert_includes [2, 3], parts.count
 
     case parts.count
@@ -74,7 +74,7 @@ class TestFakerNameSn < Minitest::Test
   end
 
   def test_senegalese_name
-    parts = @tester.name_sn.split(' ')
+    parts = @tester.name_sn.split
     assert_includes [2, 3], parts.count
 
     case parts.count

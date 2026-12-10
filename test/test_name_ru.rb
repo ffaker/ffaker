@@ -21,7 +21,7 @@ class TestNameRU < Minitest::Test
 
   def test_name
     assert_match(RU_REGEX_MULTIPLE_WORDS, @tester.name)
-    assert_includes [1, 2, 3], @tester.name.split(' ').count
+    assert_includes [1, 2, 3], @tester.name.split.count
   end
 
   def test_first_name
@@ -36,12 +36,12 @@ class TestNameRU < Minitest::Test
 
   def test_female_name
     assert_match(RU_REGEX_MULTIPLE_WORDS, @tester.female_name)
-    assert_includes [1, 2, 3], @tester.female_name.split(' ').count
+    assert_includes [1, 2, 3], @tester.female_name.split.count
   end
 
   def test_male_name
     assert_match(RU_REGEX_MULTIPLE_WORDS, @tester.male_name)
-    assert_includes [1, 2, 3], @tester.male_name.split(' ').count
+    assert_includes [1, 2, 3], @tester.male_name.split.count
   end
 
   def test_first_name_female

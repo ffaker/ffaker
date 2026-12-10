@@ -34,5 +34,3 @@ Naming/PredicateMethod:
   AllowedMethods:
     - call
     - boolean # FFaker::Boolean.boolean is public API
-Style/RedundantArgument:
-  Enabled: false

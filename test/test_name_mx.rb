@@ -46,7 +46,7 @@ class TestFakerNameMX < Minitest::Test
   end
 
   def test_male_name
-    parts = @tester.male_name.split(' ')
+    parts = @tester.male_name.split
     case parts.count
     when 1
       assert_includes @tester::MALE_FIRST_NAMES, parts[0]
@@ -57,7 +57,7 @@ class TestFakerNameMX < Minitest::Test
   end
 
   def test_female_name
-    parts = @tester.female_name.split(' ')
+    parts = @tester.female_name.split
     case parts.count
     when 1
       assert_includes @tester::FEMALE_FIRST_NAMES, parts[0]
@@ -68,7 +68,7 @@ class TestFakerNameMX < Minitest::Test
   end
 
   def test_full_name_male
-    parts = @tester.full_name(:male).split(' ')
+    parts = @tester.full_name(:male).split
     case parts.count
     when 5
       assert_includes @tester::MALE_PREFIXES, parts[0]
@@ -94,7 +94,7 @@ class TestFakerNameMX < Minitest::Test
   end
 
   def test_full_name_female
-    parts = @tester.full_name(:female).split(' ')
+    parts = @tester.full_name(:female).split
     case parts.count
     when 5
       assert_includes @tester::FEMALE_PREFIXES, parts[0]
@@ -120,7 +120,7 @@ class TestFakerNameMX < Minitest::Test
   end
 
   def test_full_name
-    parts = @tester.full_name.split(' ')
+    parts = @tester.full_name.split
     case parts.count
     when 5
       assert_includes @tester::PREFIXES, parts[0]
@@ -146,7 +146,7 @@ class TestFakerNameMX < Minitest::Test
   end
 
   def test_full_name_no_prefix
-    parts = @tester.full_name_no_prefix.split(' ')
+    parts = @tester.full_name_no_prefix.split
     case parts.count
     when 4
       assert_includes @all_names, parts[0]
@@ -163,7 +163,7 @@ class TestFakerNameMX < Minitest::Test
   end
 
   def test_full_name_prefix
-    parts = @tester.full_name_prefix.split(' ')
+    parts = @tester.full_name_prefix.split
     case parts.count
     when 5
       assert_includes @tester::PREFIXES, parts[0]

@@ -27,7 +27,7 @@ class TestFakerNameTHEN < Minitest::Test
   end
 
   def test_name
-    *first_names, last_name = @tester.name.split(' ')
+    *first_names, last_name = @tester.name.split
     first_name = first_names.join(' ')
     assert_includes @tester::FIRST_NAMES, first_name
     assert_includes @tester::LAST_NAMES, last_name

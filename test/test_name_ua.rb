@@ -62,7 +62,7 @@ class TestNameUA < Minitest::Test
   def test_name
     8.times do
       assert_match(@multiple_words_name_regexp, @tester.name)
-      assert_includes [1, 2, 3], @tester.name.split(' ').count
+      assert_includes [1, 2, 3], @tester.name.split.count
     end
   end
 end

@@ -32,13 +32,13 @@ class TestFakerNameGR < Minitest::Test
   end
 
   def test_male_full_name
-    names = @tester.male_full_name.split(' ')
+    names = @tester.male_full_name.split
     assert_includes @tester::MALE_FIRST_NAMES, names[0]
     assert_includes @tester::MALE_LAST_NAMES, names[1]
   end
 
   def test_female_full_name
-    names = @tester.female_full_name.split(' ')
+    names = @tester.female_full_name.split
     assert_includes @tester::FEMALE_FIRST_NAMES, names[0]
     assert_includes @tester::FEMALE_LAST_NAMES, names[1]
   end
@@ -55,14 +55,14 @@ class TestFakerNameGR < Minitest::Test
   end
 
   def test_full_name_male
-    names = @tester.full_name(:male).split(' ')
+    names = @tester.full_name(:male).split
     assert_includes @tester::MALE_FIRST_NAMES, names[0]
     assert_includes @tester::MALE_LAST_NAMES, names[1]
     assert_deterministic { @tester.full_name(:male) }
   end
 
   def test_full_name_female
-    names = @tester.full_name(:female).split(' ')
+    names = @tester.full_name(:female).split
     assert_includes @tester::FEMALE_FIRST_NAMES, names[0]
     assert_includes @tester::FEMALE_LAST_NAMES, names[1]
     assert_deterministic { @tester.full_name(:female) }
