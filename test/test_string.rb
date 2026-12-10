@@ -111,4 +111,14 @@ class TestString < Minitest::Test
     assert_deterministic { FS.from_regexp(/[abc]{13}/) }
     assert_deterministic { FS.from_regexp(/\w{13}/) }
   end
+
+  # A quantifier after a set must sample the set again for every repetition
+  # instead of repeating the first sampled character. 20 samples of 10
+  # characters each make an all-identical result astronomically unlikely.
+  def test_set_quantifier_resamples
+    samples = Array.new(20) { FS.from_regexp(/[A-Z]{10}/) }
+
+    assert(samples.any? { |s| s.chars.uniq.size > 1 })
+    assert_match(/\A[A-Z]{10}\z/, samples.first)
+  end
 end

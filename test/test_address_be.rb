@@ -7,7 +7,7 @@ class TestAddressBE < Minitest::Test
 
   assert_methods_are_deterministic(
     FFaker::AddressBE,
-    :city, :province, :street_address, :street_name, :zip_code
+    :appartment_number, :city, :province, :street_address, :street_name, :zip_code
   )
 
   def setup
@@ -32,6 +32,14 @@ class TestAddressBE < Minitest::Test
 
   def test_street_address
     assert_match(/[ a-z]+/, @tester.street_address)
+  end
+
+  def test_street_address_with_secondary
+    assert_match(/\A.+ \d{1,3}[ab]? bus \d{1,2}\z/, @tester.street_address(true))
+  end
+
+  def test_appartment_number
+    assert_match(/\A\d{1,2}\z/, @tester.appartment_number)
   end
 
   def test_building_number

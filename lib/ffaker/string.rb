@@ -102,7 +102,10 @@ module FFaker
       end
       @last_token = ['['] + set + [']']
 
-      process_token([fetch_sample(generate_range(set))])
+      # Return the sample directly: going through process_token would make
+      # @last_token the sampled character, so quantifiers repeat it instead
+      # of sampling the set again.
+      fetch_sample(generate_range(set))
     end
 
     def special(token)
