@@ -13,6 +13,26 @@ module FFaker
 
     RATINGS = %w[G PG PG-13 R NC-17].freeze # According to MPAA
 
+    TITLE_FORMULAS = [
+      -> { "#{fetch_sample(NOUNS)} 2: Electric Boogaloo" },
+      -> { "The #{fetch_sample(NOUNS)} Without a #{fetch_sample(NOUNS)}" },
+      -> { "The #{fetch_sample(NOUNS)} from #{rand(0...20_000)} Leagues" },
+      -> { "#{simple_title}: The #{FFaker::Name.name} Story" },
+      -> { "When #{FFaker::Name.first_name} Met #{FFaker::Name.first_name}" },
+      -> { "Dr. #{fetch_sample(NOUNS)}" },
+      -> { "Je Vous Presente, #{FFaker::Name.first_name}" },
+      -> { "#{rand(0...2999)} A.D." },
+      -> { "The #{fetch_sample(NOUNS)} from #{FFaker::Address.neighborhood}" },
+      -> { "Christmas on #{FFaker::Address.street_name}" },
+      -> { "The #{fetch_sample(COLORS)} Rose of #{FFaker::AddressUK.country}" },
+      -> { "Hard Boiled #{fetch_sample(NOUNS)}" },
+      lambda do
+        title = simple_title
+        "#{title} 2: Son of #{title}"
+      end
+    ].freeze
+    private_constant :TITLE_FORMULAS
+
     def title
       case rand(0..3)
       when 0 then title_with_prefix
@@ -45,25 +65,7 @@ module FFaker
     end
 
     def title_from_formula
-      case rand(0..12)
-      when 0 then "#{fetch_sample(NOUNS)} 2: Electric Boogaloo"
-      when 1 then "The #{fetch_sample(NOUNS)} Without a #{fetch_sample(NOUNS)}"
-      when 2 then "The #{fetch_sample(NOUNS)} from #{rand(0...20_000)} Leagues"
-      when 3 then "#{simple_title}: The #{FFaker::Name.name} Story"
-      when 4 then "When #{FFaker::Name.first_name} Met #{FFaker::Name.first_name}"
-      when 5 then "Dr. #{fetch_sample(NOUNS)}"
-      when 6 then "Je Vous Presente, #{FFaker::Name.first_name}"
-      when 7 then "#{rand(0...2999)} A.D."
-      when 8 then "The #{fetch_sample(NOUNS)} from #{FFaker::Address.neighborhood}"
-      when 9 then "Christmas on #{FFaker::Address.street_name}"
-      when 10 then "The #{fetch_sample(COLORS)} Rose of #{FFaker::AddressUK.country}"
-      when 11 then "Hard Boiled #{fetch_sample(NOUNS)}"
-      else
-        ::String.new.tap do |string|
-          title = simple_title
-          string.replace("#{title} 2: Son of #{title}")
-        end
-      end
+      instance_exec(&TITLE_FORMULAS[rand(0...TITLE_FORMULAS.size)])
     end
   end
 end
