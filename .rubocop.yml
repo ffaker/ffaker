@@ -17,13 +17,6 @@ Style/ModuleFunction:
   Enabled: false
 Style/Documentation:
   Enabled: false
-Style/AsciiComments:
-  Enabled: true
-  Exclude:
-    - '**/*_cs.rb'
-    - '**/*_ja.rb'
-    - '**/*_mx.rb'
-    - '**/*_se.rb'
 Style/OptionalBooleanParameter:
   Enabled: false
 Metrics/ModuleLength:
