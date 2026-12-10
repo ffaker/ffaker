@@ -45,6 +45,19 @@ class TestLoremTW < Minitest::Test
     assert_match(/。$/, string)
   end
 
+  def test_sentences_to_s_joins_with_spaces_and_ends_with_chinese_period
+    sentences = FFaker::LoremTW.sentences(2)
+
+    assert_kind_of FFaker::LoremTW::Sentences, sentences
+    assert_equal "#{sentences.join(' ').delete_suffix(',')}。", sentences.to_s
+  end
+
+  def test_sentences_to_s_is_interpolated_as_a_paragraph
+    sentences = FFaker::LoremTW.sentences(1)
+
+    assert_equal "> #{sentences.join(' ').delete_suffix(',')}。", "> #{sentences}"
+  end
+
   def test_words
     assert_greater_than_or_equal_to FFaker::LoremTW.words.length, 2
   end

@@ -6,6 +6,21 @@ module FFaker
     extend ModuleUtils
     extend self
 
+    # Mixed into the array returned by {LoremTW#sentences}, so it still reads as
+    # one paragraph when used as a string.
+    module Sentences
+      # The sentences joined with spaces, with the final comma replaced by "。".
+      #
+      # @return [String]
+      # @example
+      #   FFaker::LoremTW.sentences(2).to_s #=> "氣勢磅礴破解上升象牙白四海為家, 各抒己見時明時暗千奇百怪碩果累累當機立斷暴雨如注熱淚盈眶九牛一毛。"
+      def to_s
+        result = join(' ')
+        result[-1] = '。'
+        result
+      end
+    end
+
     # A single word.
     #
     # @return [String]
@@ -37,20 +52,14 @@ module FFaker
       "#{s},"
     end
 
-    # An array of sentences. Its #to_s joins them and ends with "。".
+    # An array of sentences. Its #to_s joins them and ends with "。"; see {Sentences#to_s}.
     #
     # @param sentence_count [Integer] Number of sentences.
     # @return [Array<String>]
     # @example
     #   FFaker::LoremTW.sentences #=> ["天寒地凍魚龍混雜一身是膽上升拳打腳踢憂愁不安...", "毫無希望十萬火急足下生輝潔白如玉長短不同舉世...", ...]
     def sentences(sentence_count = 3)
-      s = (1..sentence_count).map { sentence }
-      s.define_singleton_method(:to_s) do
-        result = join(' ')
-        result[-1] = '。'
-        result
-      end
-      s
+      (1..sentence_count).map { sentence }.extend(Sentences)
     end
 
     # A paragraph.
