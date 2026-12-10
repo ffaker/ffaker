@@ -13,12 +13,9 @@ module FFaker
 
     def p(count = 3, options = {})
       fancy, include_breaks = options.values_at(:fancy, :include_breaks)
-      text = if fancy
-               fancy_string(count, include_breaks)
-             else
-               include_breaks ? paragraphs(count) : paragraph(count)
-             end
-      content_tag_for(:p, text)
+      return content_tag_for(:p, fancy_string(count, include_breaks)) if fancy
+
+      content_tag_for(:p, include_breaks ? paragraphs(count) : paragraph(count))
     end
 
     def dl(definitions = 2)
@@ -56,22 +53,15 @@ module FFaker
         repeat(rand(0..3)) { content_tag_for(:p, fancy_string) },
         table(rand(0..3)),
         heading_with_list(:h2, :ol),
-        content_tag_for(:blockquote, content_tag_for(:p, paragraphs(3))),
+        blockquote,
         heading_with_list(:h3, :ul),
-        content_tag_for(:pre, content_tag_for(:code, code_snippet))
+        code_block
       ].join
     end
 
     def fancy_string(count = 3, include_breaks = false)
-      sep = include_breaks ? '<br>' : ' '
-      a = k([
-        content_tag_for(:strong, words(2).capitalize),
-        content_tag_for(:em, paragraph),
-        content_tag_for(:mark, paragraph),
-        *%i[del ins sub sup code small].map { |tag| content_tag_for(tag, words(2)) },
-        (a 2).to_s
-      ] + FFaker::Lorem.paragraphs(count - 1))
-      fetch_sample(a, count: count).join(sep)
+      fragments = k(fancy_fragments + FFaker::Lorem.paragraphs(count - 1))
+      fetch_sample(fragments, count: count).join(include_breaks ? '<br>' : ' ')
     end
 
     private
@@ -88,6 +78,26 @@ module FFaker
       Array.new([count, 0].max, &).join
     end
 
+    def fancy_fragments
+      [content_tag_for(:strong, words(2).capitalize), content_tag_for(:em, paragraph),
+       content_tag_for(:mark, paragraph)] +
+        %i[del ins sub sup code small].map { |tag| content_tag_for(tag, words(2)) } + [a(2)]
+    end
+
+    def blockquote
+      content_tag_for(:blockquote, content_tag_for(:p, paragraphs(3)))
+    end
+
+    def code_block
+      content_tag_for(:pre, content_tag_for(:code, "
+            ##{word} h1 a {
+              display: block;
+              width: 300px;
+              height: 80px;
+            }
+          "))
+    end
+
     def heading_with_list(heading, list)
       content_tag_for(heading, words(2).capitalize) + list_tag_for(list, rand(0..3)) { paragraph(1) }
     end
@@ -98,16 +108,6 @@ module FFaker
 
     def table_row
       content_tag_for(:tr, repeat(3) { content_tag_for(:td, words(1).capitalize) } + content_tag_for(:td, a))
-    end
-
-    def code_snippet
-      "
-            ##{word} h1 a {
-              display: block;
-              width: 300px;
-              height: 80px;
-            }
-          "
     end
 
     def word

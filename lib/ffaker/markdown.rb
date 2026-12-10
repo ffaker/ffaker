@@ -61,12 +61,7 @@ module FFaker
       headers = FFaker::Lorem.words(3).map(&:capitalize)
       separator = headers.map { |h| '-' * h.length }
       data_rows = Array.new(rows) { FFaker::Lorem.words(3).map(&:capitalize) }
-
-      lines = []
-      lines << "| #{headers.join(' | ')} |"
-      lines << "| #{separator.join(' | ')} |"
-      data_rows.each { |row| lines << "| #{row.join(' | ')} |" }
-      lines.join("\n")
+      [headers, separator, *data_rows].map { |row| "| #{row.join(' | ')} |" }.join("\n")
     end
 
     def horizontal_rule

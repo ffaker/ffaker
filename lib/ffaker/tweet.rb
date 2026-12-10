@@ -13,13 +13,11 @@ module FFaker
     def tweet(args = {})
       options = default_tweet_options.merge(args)
 
-      my_reply = options[:reply] ? "#{mention} " : ''
-      my_mentions = options[:num_mentions].positive? ? "#{mentions(options[:num_mentions])} " : ''
-      my_tags = tags(options[:num_hashtags])
+      reply = options[:reply] ? "#{mention} " : ''
+      suffix = tweet_suffix(options[:num_mentions], options[:num_hashtags])
+      remaining = [options[:body_length], 140 - (reply.size + suffix.size)].min
 
-      remaining = [options[:body_length], 140 - (my_reply.size + my_mentions.size + my_tags.size)].min
-
-      "#{my_reply}#{body(remaining)}#{my_mentions}#{my_tags}"
+      "#{reply}#{body(remaining)}#{suffix}"
     end
 
     def mention
@@ -49,6 +47,12 @@ module FFaker
     end
 
     private
+
+    # Mentions (if any) followed by hashtags, appended after the tweet body.
+    def tweet_suffix(num_mentions, num_hashtags)
+      my_mentions = num_mentions.positive? ? "#{mentions(num_mentions)} " : ''
+      "#{my_mentions}#{tags(num_hashtags)}"
+    end
 
     def default_tweet_options
       {
