@@ -51,25 +51,11 @@ module FFaker
     def uuidv6
       timestamp = rand(2**60)
 
-      uuid = 0
-      # time_high
-      # > The most significant 32 bits of the 60 bit starting timestamp.
-      # > Occupies bits 0 through 31 (octets 0-3).
-      # @note Shifts 28 bits to remove `time_mid` and `time_low`.
-      uuid |= (timestamp >> 28) << 96
-      # time_mid
-      # > The middle 16 bits of the 60 bit starting timestamp. Occupies bits 32
-      # > through 47 (octets 4-5).
-      # @note Shifts 12 bits to remove `time_low`.
-      uuid |= ((timestamp >> 12) & ((2**16) - 1)) << 80
+      uuid = uuidv6_timestamp_fields(timestamp)
       # ver
       # > The 4 bit version field as defined by Section 4.2, set to 0b0110 (6).
       # > Occupies bits 48 through 51 of octet 6.
       uuid |= 0b0110 << 76
-      # time_low
-      # > 12 bits that will contain the least significant 12 bits from the 60
-      # > bit starting timestamp. Occupies bits 52 through 63 (octets 6-7).
-      uuid |= (timestamp & ((2**12) - 1)) << 64
       # var
       # > The 2 bit variant field as defined by Section 4.1, set to 0b10.
       # > Occupies bits 64 and 65 of octet 8.
@@ -165,6 +151,25 @@ module FFaker
     end
 
     private
+
+    # Splits the 60 bit UUIDv6 timestamp into its three fields.
+    def uuidv6_timestamp_fields(timestamp)
+      # time_high
+      # > The most significant 32 bits of the 60 bit starting timestamp.
+      # > Occupies bits 0 through 31 (octets 0-3).
+      # @note Shifts 28 bits to remove `time_mid` and `time_low`.
+      time_high = (timestamp >> 28) << 96
+      # time_mid
+      # > The middle 16 bits of the 60 bit starting timestamp. Occupies bits 32
+      # > through 47 (octets 4-5).
+      # @note Shifts 12 bits to remove `time_low`.
+      time_mid = ((timestamp >> 12) & ((2**16) - 1)) << 80
+      # time_low
+      # > 12 bits that will contain the least significant 12 bits from the 60
+      # > bit starting timestamp. Occupies bits 52 through 63 (octets 6-7).
+      time_low = (timestamp & ((2**12) - 1)) << 64
+      time_high | time_mid | time_low
+    end
 
     def as_string(uuid)
       uuid.to_s(16)

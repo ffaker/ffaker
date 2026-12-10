@@ -60,11 +60,14 @@ module FFaker
       return [] unless digits.size + 1 == verification_multipliers.size && digits.uniq.size > 1
 
       Array.new(2) do |i|
-        sum = verification_multipliers.drop(1 - i).each_with_index.sum { |value, j| digits[j] * value }
-        remainder = sum % 11
-        digits << (remainder < 2 ? 0 : 11 - remainder)
+        digits << verification_digit(verification_multipliers.drop(1 - i), digits)
         digits.last
       end
+    end
+
+    def verification_digit(multipliers, digits)
+      remainder = multipliers.each_with_index.sum { |multiplier, j| digits[j] * multiplier } % 11
+      remainder < 2 ? 0 : 11 - remainder
     end
   end
 end
