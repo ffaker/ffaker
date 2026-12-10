@@ -1,6 +1,7 @@
 ## development
 
   - Add your change HERE
+  - *BREAKING CHANGE*: Drop support for ruby 3.2 (EOL) [@marocchino]
   - Fix `PhoneNumberCH`, `Name.html_safe_last_name` and `AddressAU.time_zone` ignoring `FFaker::Random.seed` [@marocchino]
   - `fetch_sample` takes `count:` as a keyword argument and no longer mutates the options hash [@marocchino]
   - Fix `UUID` random fields never using their maximum value [@marocchino]
