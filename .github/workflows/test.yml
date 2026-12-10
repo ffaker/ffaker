@@ -21,7 +21,6 @@ jobs:
           - '4.0'
           - '3.4'
           - '3.3'
-          - '3.2'
     name: Ruby ${{ matrix.ruby }} test
     steps:
       - uses: actions/checkout@v7
