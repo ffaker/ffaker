@@ -33,24 +33,7 @@ module FFaker
     def home_work_phone_number(leading_zero = true)
       region = region_prefix(leading_zero)
 
-      region_for_comparison = region.delete_prefix('0')
-      subscriber_number = ''
-      case region_for_comparison
-      when '20'
-        subscriber_number = "#{fetch_sample(%w[3 4 7 8])}#{FFaker.numerify('### ####')}"
-      when '29'
-        subscriber_number = "2#{FFaker.numerify('### ####')}"
-      when '113', '116', '121', '151'
-        subscriber_number = "#{FFaker::Random.rand(0..4)}#{FFaker.numerify('## ####')}"
-      when '1382', '1386', '1865', '1204'
-        subscriber_number = FFaker.numerify('######')
-      when '15396', '16977'
-        subscriber_number = FFaker.numerify('#####')
-      else
-        raise "Unexpected region prefix #{region_for_comparison}"
-      end
-
-      [region, subscriber_number].join(' ')
+      [region, subscriber_number_for(region.delete_prefix('0'))].join(' ')
     end
 
     def country_code
@@ -67,6 +50,19 @@ module FFaker
 
     def international_phone_number
       international_home_work_phone_number
+    end
+
+    private
+
+    def subscriber_number_for(region)
+      case region
+      when '20' then "#{fetch_sample(%w[3 4 7 8])}#{FFaker.numerify('### ####')}"
+      when '29' then "2#{FFaker.numerify('### ####')}"
+      when '113', '116', '121', '151' then "#{FFaker::Random.rand(0..4)}#{FFaker.numerify('## ####')}"
+      when '1382', '1386', '1865', '1204' then FFaker.numerify('######')
+      when '15396', '16977' then FFaker.numerify('#####')
+      else raise "Unexpected region prefix #{region}"
+      end
     end
   end
 end
