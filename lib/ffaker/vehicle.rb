@@ -51,16 +51,19 @@ module FFaker
           FFaker.numerify('######') # Serial Number
         ].join
 
-        # Calculate the Check Digit
-        weighted_sum = generated_vin.chars.each_with_index.sum do |char, idx|
-          (TRANSLITERATION_VALUES[char] || char).to_i * POSITION_WEIGHTS[idx]
-        end
-
-        check_digit = weighted_sum % 11
-        check_digit = 'X' if check_digit == 10
-        generated_vin[8] = check_digit.to_s
+        generated_vin[8] = check_digit(generated_vin)
 
         generated_vin
+      end
+
+      private
+
+      def check_digit(vin)
+        weighted_sum = vin.chars.each_with_index.sum do |char, idx|
+          (TRANSLITERATION_VALUES[char] || char).to_i * POSITION_WEIGHTS[idx]
+        end
+        remainder = weighted_sum % 11
+        remainder == 10 ? 'X' : remainder.to_s
       end
     end
 
