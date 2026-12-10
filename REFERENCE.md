@@ -253,7 +253,7 @@
 | `street_name` | Tatyana Parkway, Tabitha Crossing, Chun Park |
 | `street_suffix` | Stream, Greens, Extension |
 | `suburb` | Newcastle, O'Connor, Canberra |
-| `time_zone` | Australia/Darwin, Australia/Melbourne, Australia/Brisbane |
+| `time_zone` | Australia/Canberra, Australia/Hobart, Australia/Perth |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
@@ -561,8 +561,8 @@
 | `neighborhood` | Candlewood Country Club, South of Lake Shore Blvd, East Renton |
 | `region` | Ιόνιοι Νήσοι, Πελοπόννησος, Βόρειο Αιγαίο |
 | `secondary_address` | Apt. 880, Suite 666, Suite 787 |
-| `street_address` | ["Οδός", "Πάροδος"] Φωκά Νικηφόρου, 1, ["Οδός", "Πάροδος"] Αλεξανδρείας, 353, ["Οδός", "Πάροδος"] Άνδρου, 9 |
-| `street_name` | Ιωνίας, Μομφερράτου Ιωσήφ, Πάροδος Κυψελών |
+| `street_address` | Πάροδος Φωκά Νικηφόρου, 1, Οδός Αλεξανδρείας, 353, Οδός Θουκυδίδου, 90 |
+| `street_name` | Μομφερράτου Ιωσήφ, Πάροδος Κυψελών, Δύμης |
 | `street_nbr` | 315, 684, 823 |
 | `street_suffix` | Ways, Haven, Fall |
 | `time_zone` | Europe/Sarajevo, Pacific/Fiji, Asia/Kamchatka |
@@ -1506,7 +1506,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `file` | #&lt;File:0x00007316e97fa260&gt;, #&lt;File:0x00007316e97f3730&gt;, #&lt;File:0x00007316e981f7b8&gt; |
+| `file` | #&lt;File:0x00007ac312f78ed8&gt;, #&lt;File:0x00007ac312f1cc00&gt;, #&lt;File:0x00007ac312f16008&gt; |
 | `url` | https://dummyimage.com/300x300/7feaa8/2a4568.png?text=, https://dummyimage.com/300x300/677085/7d5d48.png?text=, https://dummyimage.com/300x300/773320/907eba.png?text= |
 
 ## FFaker::Internet
@@ -1821,8 +1821,8 @@
 | `first_name` | Vergie, Lavina, Babette |
 | `first_name_female` | Betsy, Mallie, Dede |
 | `first_name_male` | Isreal, Elwood, Joshua |
-| `html_safe_last_name` | Morissette, Pfeffer, Morar |
-| `html_safe_name` | Irena Lubowitz, Doug Reichert, Abdul Koch |
+| `html_safe_last_name` | Orn, Dietrich, Lockman |
+| `html_safe_name` | Irena Harris, Doug Koch, Abdul Shields |
 | `last_name` | Moore, Franecki, Zieme |
 | `male_name_with_prefix` | Mr. Salvatore Runte, Mr. Wendell Feil, Mr. Reginald Breitenberg |
 | `male_name_with_prefix_suffix` | Mr. Darwin Rolfson Jr., Mr. Bradly Abbott III, Mr. Gus Abernathy Sr. |
@@ -1883,8 +1883,8 @@
 | `first_name` | Milan, Zuzana, Lukáš |
 | `first_name_female` | Kristle, Lizette, Ria |
 | `first_name_male` | Efrain, Normand, Randell |
-| `html_safe_last_name` | Boyer, Welch, Wuckert |
-| `html_safe_name` | Radovan Rath, Lenka Klocko, Jindřich Veum |
+| `html_safe_last_name` | Bailey, Terry, Schaefer |
+| `html_safe_name` | Radovan Emard, Lenka Jacobi, Jindřich Jakubowski |
 | `last_name` | Dohnal, Bartoň, Březina |
 | `male_name_with_prefix` | Mr. Elmo Čejková, Mr. Riley Boháčová, Mr. Dirk Dohnalová |
 | `male_name_with_prefix_suffix` | Mr. Garrett Bednářová Ph.D., Mr. Miguel David DSc., Mr. Ervin Fiala DSc. |
@@ -1913,8 +1913,8 @@
 | `first_name` | Laurine, Villy, Dagmar |
 | `first_name_female` | Sherice, Margarette, Nadene |
 | `first_name_male` | Benny, Geraldo, Dorsey |
-| `html_safe_last_name` | Predovic, Glover, Lowe |
-| `html_safe_name` | Petrea Bergnaum, Sandra Boyer, Villiam Reichert |
+| `html_safe_last_name` | Herman, Prohaska, Towne |
+| `html_safe_name` | Petrea Yundt, Sandra Wiza, Villiam Wyman |
 | `last_name` | Hayes, Vandervort, Monahan |
 | `male_name` | Børge Hilpert Adams, Jimmy Stanton Brown, Ivar Koss Stoltenberg |
 | `male_name_with_prefix` | Mr. Bob Nader, Mr. Florentino Vandervort, Mr. Fermin Dicki |
@@ -1941,8 +1941,8 @@
 | `first_name` | Hugo, Clarisa, Corina |
 | `first_name_female` | Minna, Tatyana, Drema |
 | `first_name_male` | Forest, Jc, Elton |
-| `html_safe_last_name` | Purdy, Simonis, Harber |
-| `html_safe_name` | Celinda Kuvalis, Echo Kub, Thomas Davis |
+| `html_safe_last_name` | Larson, Hessel, Armstrong |
+| `html_safe_name` | Celinda Homenick, Echo Rohan, Thomas Schuppe |
 | `last_name` | Leannon, Lubowitz, Rice |
 | `male_name_with_prefix` | Mr. Roderick Klein, Mr. Leonard Kshlerin, Mr. Mauricio Kris |
 | `male_name_with_prefix_suffix` | Mr. Terrance Kozey PhD, Mr. Williams Heaney Jr., Mr. Eldridge Daniel MD |
@@ -2087,8 +2087,8 @@
 | `full_name` | Victoriano Grady Schiller, Benancio Walter Jacobs, Vladimir Kub Emmerich |
 | `full_name_no_prefix` | Nancy Maggio Mueller, Silverio Stroman Orn, Heriberto McClure Jacobi |
 | `full_name_prefix` | Sr. Benito Wilderman Stracke, C. Daniela Daniela Waters Harber, Sr. Abel Victoriano Cummerata Kshlerin |
-| `html_safe_last_name` | Ratke, Parisian, Kutch |
-| `html_safe_name` | Sergio Zieme, Aurelio Graham, Benjamin Dibbert |
+| `html_safe_last_name` | Wyman, Fritsch, Walter |
+| `html_safe_name` | Sergio Hartmann, Aurelio Batz, Benjamin Waelchi |
 | `last_name` | Carroll, Reichert, Raynor |
 | `male_name` | Santiago, Guillermo, Donato |
 | `male_name_with_prefix` | C. Noble Hyatt, Sr. Arlie Kunde, Sr. Porter Bosco |
@@ -2117,8 +2117,8 @@
 | `first_name` | Neville, Rodrigo, Orville Zachery |
 | `first_name_female` | Yuette, Trudy, Daniella |
 | `first_name_male` | Lane, Sol, Odell |
-| `html_safe_last_name` | Nikolaus, Pfeffer, Haag |
-| `html_safe_name` | Chad Beier, Dorinda Beier, Toccara Purdy |
+| `html_safe_last_name` | Kozey, Bartoletti, Collins |
+| `html_safe_name` | Chad Stamm, Dorinda Russel, Toccara Homenick |
 | `last_name` | Lang, Hammes, Huel |
 | `male_name_with_prefix` | Mr. Murray Heathcote, Mr. Francesco Hegmann, Mr. Gavin Cruickshank |
 | `male_name_with_prefix_suffix` | Mr. Bryce Erdman I, Mr. Tuan Bauch II, Mr. Judson Hammes V |
@@ -2144,8 +2144,8 @@
 | `first_name` | Teddy, Liz, Earnest |
 | `first_name_female` | Sunni, Cristen, Somer |
 | `first_name_male` | Logan, Foster, Lamar-Junior |
-| `html_safe_last_name` | Bode, Johnson, Dickinson |
-| `html_safe_name` | Bobbie Zboncak, Solomon Welch, Kandis-Leonor Schultz |
+| `html_safe_last_name` | Yundt, Hammes, Jenkins |
+| `html_safe_name` | Bobbie Dare, Solomon Schamberger, Kandis-Leonor Hilpert |
 | `last_name` | Gutmann, Ferry, Langworth |
 | `male_name_with_prefix` | Mr. Vincenzo-Daryl Bahringer, Mr. Bryan Towne, Mr. Carol Collier |
 | `male_name_with_prefix_suffix` | Mr. Martin-Lou Smith III, Mr. John Donnelly DVM, Mr. Edmundo Padberg Jr. |
@@ -2171,8 +2171,8 @@
 | `first_name` | Ashlyn, Myriam, Jeanice |
 | `first_name_female` | Debera, Odelia, Ana |
 | `first_name_male` | Franklin, Jeremy, Charles |
-| `html_safe_last_name` | Lang, Mann, Kilback |
-| `html_safe_name` | Jeannetta Hermiston, Sherise Blanda, Carlo Kreiger |
+| `html_safe_last_name` | Runolfsson, Jones, Zemlak |
+| `html_safe_name` | Jeannetta Bruen, Sherise Krajcik, Carlo Breitenberg |
 | `last_name` | Nallos, Tagaan, Batungbakal |
 | `male_name_with_prefix` | Mr. Denver Roque, Mr. Houston Herrera, Mr. Ken Bustamante |
 | `male_name_with_prefix_suffix` | Mr. Reuben Miranda Sr., Mr. Damion Marquez IV, Mr. Rafael Estrada IV |
@@ -2236,8 +2236,8 @@
 | `first_name` | Leah Tisa, Kathrine, Gracia |
 | `first_name_female` | Anneliese, Shera, Joeann |
 | `first_name_male` | Chas, Matt, Ike |
-| `html_safe_last_name` | Dietrich, Hodkiewicz, Olson |
-| `html_safe_name` | Thanh Welch, Scottie Hand, Hank Luis Fisher |
+| `html_safe_last_name` | West, Haley, Cormier |
+| `html_safe_name` | Thanh Schuster, Scottie Cole, Hank Luis Metz |
 | `last_name` | Wuckert, Wehner, Wolff |
 | `male_name_with_prefix` | Mr. Brenton Mills, Mr. Jarrett Orn, Mr. Nelson Batz |
 | `male_name_with_prefix_suffix` | Mr. Henry Lakin DVM, Mr. Danilo Schmeler IV, Mr. Perry Schuppe II |
@@ -2375,12 +2375,12 @@
 
 | Method | Example |
 | ------ | ------- |
-| `free_phone_number` | +41800 261 73 34, 0800 415 20 99, 0041800 603 42 85 |
-| `home_work_phone_number` | +4152 345 43 50, 0521624430, 004132 168 76 47 |
-| `mobile_phone_number` | 0041783920841, 004179 813 44 16, 0041779030709 |
-| `phone_number` | 004132 264 33 00, 0041742120674, 004131 847 67 42 |
-| `premium_rate_phone_number` | 09066035345, 0900 666 80 14, 00419064597119 |
-| `shared_cost_phone_number` | 0041840 045 90 83, +41848 852 36 14, 00418481021963 |
+| `free_phone_number` | 00418002617334, 0041800 415 20 99, +41800 603 42 85 |
+| `home_work_phone_number` | +41413454350, +4144 162 44 30, +41711687647 |
+| `mobile_phone_number` | 0743920841, 0758134416, 004179 903 07 09 |
+| `phone_number` | 032 264 33 00, +4178 212 06 74, +41328476742 |
+| `premium_rate_phone_number` | +41901 603 53 45, 0041900 666 80 14, 09014597119 |
+| `shared_cost_phone_number` | 0041848 045 90 83, 08488523614, +418401021963 |
 
 ## FFaker::PhoneNumberCU
 
