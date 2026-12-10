@@ -1514,7 +1514,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `file` | #&lt;File:0x0000713b00183c90&gt;, #&lt;File:0x0000713afd13dec8&gt;, #&lt;File:0x0000713afd138220&gt; |
+| `file` | #&lt;File:0x00007ecebdc235c0&gt;, #&lt;File:0x00007ecebdd3cc40&gt;, #&lt;File:0x00007ecebdd4cbb8&gt; |
 | `url` | https://dummyimage.com/300x300/7feaa8/2a4568.png?text=, https://dummyimage.com/300x300/677085/7d5d48.png?text=, https://dummyimage.com/300x300/773320/907eba.png?text= |
 
 ## FFaker::Internet
@@ -2328,7 +2328,7 @@
 | `last_name_male` | Юрчишин, Дзюб’як, Поривайло |
 | `middle_name_female` | Аркадіївна, Петрівна, Мирославівна |
 | `middle_name_male` | Костянтинович, Маркіянович, Славутович |
-| `name` | Добромир, Хорив Олександрович, Поліна Анастасович |
+| `name` | Добромир, Хорив Олександрович, Поліна Анастасівна |
 
 ## FFaker::NameVN
 
