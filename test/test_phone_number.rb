@@ -37,6 +37,10 @@ class TestPhoneNumber < Minitest::Test
     assert_match(/\A\d{15}\z/, FFaker::PhoneNumber.imei)
   end
 
+  def test_imei_with_long_sn_keeps_15_digits
+    assert_match(/\A\d{8}123456\d\z/, FFaker::PhoneNumber.imei(1_234_567_890))
+  end
+
   def test_imei_with_sn
     sn = rand(0...1_000_000)
     assert_match(/\A\d{8}#{format('%06d', sn)}\d{1}\z/,
