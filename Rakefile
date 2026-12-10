@@ -1,28 +1,6 @@
 # frozen_string_literal: true
 
-require 'rubygems'
 require 'rake'
-require 'date'
-
-require 'test/unit/testsuite'
-
-module Test
-  module Unit
-    class TestSuite
-      def run(result, &progress_block)
-        yield(STARTED, name)
-        run_startup(result)
-        @tests.each do |test|
-          test.run(result, &progress_block)
-          break unless result.passed?
-        end
-        run_shutdown(result)
-        yield(FINISHED, name)
-      end
-    end
-  end
-end
-
 require 'rubocop/rake_task'
 
 RuboCop::RakeTask.new
@@ -40,10 +18,6 @@ end
 def version
   line = File.read("lib/#{name}/version.rb")[/^\s*VERSION\s*=\s*.*/]
   line.match(/.*VERSION\s*=\s*['"](.*)['"]/)[1]
-end
-
-def date
-  Date.today.to_s
 end
 
 def gemspec_file
@@ -74,15 +48,6 @@ task default: :test
 # Custom tasks (add your own tasks here)
 #
 #############################################################################
-
-begin
-  require 'yard'
-  YARD::Rake::YardocTask.new
-rescue LoadError
-  task :yardoc do
-    abort 'YARD is not available. In order to run yardoc, you must: sudo gem install yard'
-  end
-end
 
 # Pushing the tag triggers .github/workflows/publish.yml, which publishes the
 # gem to RubyGems via trusted publishing.
