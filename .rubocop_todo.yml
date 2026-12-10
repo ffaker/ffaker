@@ -9,7 +9,7 @@
 # Offense count: 27
 # Configuration parameters: AllowedMethods, AllowedPatterns, CountRepeatedAttributes.
 Metrics/AbcSize:
-  Max: 40
+  Max: 31
 
 # Offense count: 5
 # Configuration parameters: AllowedMethods, AllowedPatterns.
