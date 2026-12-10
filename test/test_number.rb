@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestNumber < Test::Unit::TestCase
+class TestNumber < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::Number, :number, :decimal, :between)
@@ -20,7 +20,8 @@ class TestNumber < Test::Unit::TestCase
   end
 
   def test_number_when_invalid_argument
-    assert_raise(ArgumentError.new('Digits cannot be less than 1')) { @tester.number(digits: 0) }
+    error = assert_raises(ArgumentError) { @tester.number(digits: 0) }
+    assert_equal('Digits cannot be less than 1', error.message)
   end
 
   def test_decimal
@@ -34,13 +35,11 @@ class TestNumber < Test::Unit::TestCase
   end
 
   def test_decimal_when_invalid_argument
-    assert_raise(ArgumentError.new('Digits cannot be less than 1')) do
-      @tester.decimal(whole_digits: 0)
-    end
+    error = assert_raises(ArgumentError) { @tester.decimal(whole_digits: 0) }
+    assert_equal('Digits cannot be less than 1', error.message)
 
-    assert_raise(ArgumentError.new('Digits cannot be less than 1')) do
-      @tester.decimal(fractional_digits: 0)
-    end
+    error = assert_raises(ArgumentError) { @tester.decimal(fractional_digits: 0) }
+    assert_equal('Digits cannot be less than 1', error.message)
   end
 
   def test_between

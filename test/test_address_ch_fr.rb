@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestAddressCHFR < Test::Unit::TestCase
+class TestAddressCHFR < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::AddressCHFR, :canton)

@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestCheesyLingo < Test::Unit::TestCase
+class TestCheesyLingo < Minitest::Test
   include DeterministicHelper
 
   TEST_REGEX = /\+1|[a-z]+/i

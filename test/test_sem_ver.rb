@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestSemVer < Test::Unit::TestCase
+class TestSemVer < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::SemVer, :next)

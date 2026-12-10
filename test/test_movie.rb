@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestMovie < Test::Unit::TestCase
+class TestMovie < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::Movie, :title, :rating)

@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestUnits < Test::Unit::TestCase
+class TestUnits < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -17,19 +17,19 @@ class TestUnits < Test::Unit::TestCase
   end
 
   def test_time_name
-    assert_include @time_units.map { |unit| unit[:name] }, @tester.time_name
+    assert_includes @time_units.map { |unit| unit[:name] }, @tester.time_name
   end
 
   def test_time_abbr
-    assert_include @time_units.map { |unit| unit[:abbreviation] }, @tester.time_abbr
+    assert_includes @time_units.map { |unit| unit[:abbreviation] }, @tester.time_abbr
   end
 
   def test_temperature_name
-    assert_include @temperature_units.map { |unit| unit[:name] }, @tester.temperature_name
+    assert_includes @temperature_units.map { |unit| unit[:name] }, @tester.temperature_name
   end
 
   def test_temperature_abbr
-    assert_include \
+    assert_includes \
       @temperature_units.map { |unit| unit[:abbreviation] },
       @tester.temperature_abbr
   end

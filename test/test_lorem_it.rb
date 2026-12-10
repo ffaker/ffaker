@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestLoremIT < Test::Unit::TestCase
+class TestLoremIT < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -16,9 +16,7 @@ class TestLoremIT < Test::Unit::TestCase
 
   def test_sentence
     assert_match(/[ a-z]+/, FFaker::LoremIT.sentence)
-    assert_nothing_thrown do
-      100.times { FFaker::LoremIT.sentence 0 }
-    end
+    100.times { FFaker::LoremIT.sentence 0 } # must not raise
   end
 
   def test_phrase

@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestSportUS < Test::Unit::TestCase
+class TestSportUS < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::SportUS, :name)
@@ -12,6 +12,6 @@ class TestSportUS < Test::Unit::TestCase
   end
 
   def test_name
-    assert_include @tester::NAMES, @tester.name
+    assert_includes @tester::NAMES, @tester.name
   end
 end

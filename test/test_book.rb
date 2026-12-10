@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestBook < Test::Unit::TestCase
+class TestBook < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -45,7 +45,7 @@ class TestBook < Test::Unit::TestCase
   end
 
   def test_cover_output_with_keyword_arguments
-    output = capture_output do
+    output = capture_io do
       @tester.cover(format: 'jpg')
     end
 
@@ -58,7 +58,7 @@ class TestBook < Test::Unit::TestCase
   end
 
   def test_cover_output_with_positional_arguments
-    output = capture_output do
+    output = capture_io do
       @tester.cover('foobar')
     end
 

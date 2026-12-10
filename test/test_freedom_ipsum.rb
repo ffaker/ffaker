@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 require_relative 'helper'
-class TestFreedomIpsum < Test::Unit::TestCase
+class TestFreedomIpsum < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(

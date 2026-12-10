@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestColor < Test::Unit::TestCase
+class TestColor < Minitest::Test
   include DeterministicHelper
 
   VALID_RGB_REGEX = /\A([0-9]{1,3})\z/

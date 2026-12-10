@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestUniqueUtils < Test::Unit::TestCase
+class TestUniqueUtils < Minitest::Test
   def test_generates_unique_values
     unique_object = FFaker::UniqueUtils.new(FFaker::Name, 10_000)
 
@@ -73,6 +73,6 @@ class TestUniqueUtils < Test::Unit::TestCase
   end
 
   def test_generates_unique_numbers
-    assert_nothing_raised { FFaker::Number.unique.number(digits: 1) }
+    assert_kind_of(Integer, FFaker::Number.unique.number(digits: 1))
   end
 end

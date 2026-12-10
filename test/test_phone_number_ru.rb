@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestPhoneNumberRU < Test::Unit::TestCase
+class TestPhoneNumberRU < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -67,10 +67,10 @@ class TestPhoneNumberRU < Test::Unit::TestCase
   end
 
   def test_home_work_phone_prefix
-    assert_include(@tester::HOME_PHONE_PREFIXES, @tester.home_work_phone_prefix)
+    assert_includes(@tester::HOME_PHONE_PREFIXES, @tester.home_work_phone_prefix)
   end
 
   def test_mobile_phone_prefix
-    assert_include(@tester::MOBILE_PHONE_PREFIXES, @tester.mobile_phone_prefix)
+    assert_includes(@tester::MOBILE_PHONE_PREFIXES, @tester.mobile_phone_prefix)
   end
 end

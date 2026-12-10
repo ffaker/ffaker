@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestAddressVN < Test::Unit::TestCase
+class TestAddressVN < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -19,23 +19,23 @@ class TestAddressVN < Test::Unit::TestCase
   end
 
   def test_province
-    assert_include @tester::PROVINCE, @tester.province
+    assert_includes @tester::PROVINCE, @tester.province
   end
 
   def test_province_abbr
-    assert_include @tester::PROVINCE_ABBR, @tester.province_abbr
+    assert_includes @tester::PROVINCE_ABBR, @tester.province_abbr
   end
 
   def test_city
-    assert_include @tester::CITY, @tester.city
+    assert_includes @tester::CITY, @tester.city
   end
 
   def test_street_prefix
-    assert_include @tester::STREET_PREFIXES, @tester.street_prefix
+    assert_includes @tester::STREET_PREFIXES, @tester.street_prefix
   end
 
   def test_street_name
-    assert_include @tester::STREET_NAMES, @tester.street_name
+    assert_includes @tester::STREET_NAMES, @tester.street_name
   end
 
   def test_street_address

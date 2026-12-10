@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestAddressUA < Test::Unit::TestCase
+class TestAddressUA < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -13,7 +13,7 @@ class TestAddressUA < Test::Unit::TestCase
 
   def setup
     @tester = FFaker::AddressUA
-    @multiple_words_name_regexp = /\A[а-яА-ЯіїєґІЇЄҐ’\-\s]+\z/
+    @multiple_words_name_regexp = /\A[а-яА-ЯіїєґІЇЄҐ’'\-\s]+\z/
   end
 
   def test_city
@@ -33,16 +33,16 @@ class TestAddressUA < Test::Unit::TestCase
   end
 
   def test_street_name
-    assert_match(/\Aвул\.\s[а-яА-ЯіїєґІЇЄҐ’\-\s]+\z/, @tester.street_name)
+    assert_match(/\Aвул\.\s[а-яА-ЯіїєґІЇЄҐ’'\-\s]+\z/, @tester.street_name)
   end
 
   def test_street_address
-    assert_match(/\Aвул\.\s[а-яА-ЯіїєґІЇЄҐ’\-\s]+,\s\d{1,3}\z/, @tester.street_address)
+    assert_match(/\Aвул\.\s[а-яА-ЯіїєґІЇЄҐ’'\-\s]+,\s\d{1,3}\z/, @tester.street_address)
   end
 
   def test_street_address_with_secondary
     assert_match(
-      /\Aвул\.\s[а-яА-ЯіїєґІЇЄҐ’\-\s]+,\s\d{1,3},\sкв\.\s\d{1,3}\z/,
+      /\Aвул\.\s[а-яА-ЯіїєґІЇЄҐ’'\-\s]+,\s\d{1,3},\sкв\.\s\d{1,3}\z/,
       @tester.street_address(true)
     )
   end

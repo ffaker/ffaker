@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestCoursePhilosophie < Test::Unit::TestCase
+class TestCoursePhilosophie < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::CoursesFR::Philosophie, :lesson)

@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestHealthcareRU < Test::Unit::TestCase
+class TestHealthcareRU < Minitest::Test
   include DeterministicHelper
 
   SPECIALIZATION_REGEX = /\A[А-Яа-я\ ()-]+\z/

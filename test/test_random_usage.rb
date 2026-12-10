@@ -6,7 +6,7 @@ require_relative 'helper'
 # repeatable with FFaker::Random.seed. Array#sample and Array#shuffle use the
 # global RNG unless given `random:`, so use ModuleUtils#fetch_sample and
 # ModuleUtils#shuffle instead.
-class TestRandomUsage < Test::Unit::TestCase
+class TestRandomUsage < Minitest::Test
   GLOBAL_RNG_CALL = /\.(?:sample|shuffle)\b(?!\(\s*random:)/
 
   def test_generators_do_not_use_the_global_rng

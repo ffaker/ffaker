@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestAddressSE < Test::Unit::TestCase
+class TestAddressSE < Minitest::Test
   include DeterministicHelper
 
   ALPHA = /\A\p{Alpha}+/

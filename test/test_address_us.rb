@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestAddressUSUS < Test::Unit::TestCase
+class TestAddressUSUS < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -24,7 +24,7 @@ class TestAddressUSUS < Test::Unit::TestCase
     ['South Carolina', 'south carolina'].each do |state|
       assert_match('SC', FFaker::AddressUS.state_abbr(state))
     end
-    assert_raise ArgumentError, "Unexpected state: 'unknown'" do
+    assert_raises ArgumentError, "Unexpected state: 'unknown'" do
       FFaker::AddressUS.state_abbr('unknown')
     end
   end

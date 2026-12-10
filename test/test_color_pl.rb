@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestColorPL < Test::Unit::TestCase
+class TestColorPL < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::ColorPL, :name)

@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestAnimalsES < Test::Unit::TestCase
+class TestAnimalsES < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::AnimalES, :common_name)
@@ -12,6 +12,6 @@ class TestAnimalsES < Test::Unit::TestCase
   end
 
   def test_name
-    assert_include @tester::COMMON_NAMES, @tester.common_name
+    assert_includes @tester::COMMON_NAMES, @tester.common_name
   end
 end

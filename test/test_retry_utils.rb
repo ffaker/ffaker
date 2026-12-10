@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestRetryUtils < Test::Unit::TestCase
+class TestRetryUtils < Minitest::Test
   def test_returns_value_matching_condition
     retry_object = FFaker::RetryUtils.new(FFaker::Name, ->(str) { str.size > 2 }, 100)
     result = retry_object.first_name
@@ -79,6 +79,6 @@ class TestRetryUtils < Test::Unit::TestCase
   def test_respond_to_delegates_to_generator
     retry_object = FFaker::RetryUtils.new(FFaker::Name, ->(_) { true }, 100)
     assert retry_object.respond_to?(:first_name)
-    assert_false retry_object.respond_to?(:nonexistent_method)
+    refute retry_object.respond_to?(:nonexistent_method)
   end
 end

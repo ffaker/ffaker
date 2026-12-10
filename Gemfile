@@ -16,5 +16,5 @@ group :development, :lint do
 end
 
 group :development, :test do
-  gem 'test-unit'
+  gem 'minitest'
 end

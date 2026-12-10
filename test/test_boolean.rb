@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestBoolean < Test::Unit::TestCase
+class TestBoolean < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::Boolean, :maybe, :boolean)

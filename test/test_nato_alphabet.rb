@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestNato < Test::Unit::TestCase
+class TestNato < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(

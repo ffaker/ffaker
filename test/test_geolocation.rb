@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestGeolocation < Test::Unit::TestCase
+class TestGeolocation < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::Geolocation, :lat, :lng)

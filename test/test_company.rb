@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestCompany < Test::Unit::TestCase
+class TestCompany < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -27,6 +27,6 @@ class TestCompany < Test::Unit::TestCase
   end
 
   def test_suffix
-    assert_include @tester::SUFFIXES, @tester.suffix
+    assert_includes @tester::SUFFIXES, @tester.suffix
   end
 end

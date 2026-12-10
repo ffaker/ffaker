@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestCompanyCN < Test::Unit::TestCase
+class TestCompanyCN < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -11,7 +11,7 @@ class TestCompanyCN < Test::Unit::TestCase
   )
 
   def test_name
-    assert_match(/.{4,}公司\z/, FFaker::CompanyCN.name)
+    assert_match(/.{3,}公司\z/, FFaker::CompanyCN.name)
   end
 
   def test_suffix

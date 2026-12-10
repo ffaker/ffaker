@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerNameDA < Test::Unit::TestCase
+class TestFakerNameDA < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -17,7 +17,7 @@ class TestFakerNameDA < Test::Unit::TestCase
   end
 
   def test_name
-    assert_raise(ArgumentError, 'Invalid gender, must be one of :any, :male, :female') do
+    assert_raises(ArgumentError, 'Invalid gender, must be one of :any, :male, :female') do
       @tester.name(:hahaha)
     end
   end
@@ -39,12 +39,12 @@ class TestFakerNameDA < Test::Unit::TestCase
   end
 
   def test_first_name
-    assert_include @tester::MALE_FIRST_NAMES, @tester.first_name(:male)
-    assert_include @tester::FEMALE_FIRST_NAMES, @tester.first_name(:female)
+    assert_includes @tester::MALE_FIRST_NAMES, @tester.first_name(:male)
+    assert_includes @tester::FEMALE_FIRST_NAMES, @tester.first_name(:female)
     first_names = @tester::MALE_FIRST_NAMES + @tester::FEMALE_FIRST_NAMES
-    assert_include first_names, @tester.first_name(:any)
-    assert_include first_names, @tester.first_name
-    assert_raise(ArgumentError, 'Invalid gender, must be one of :any, :male, :female') do
+    assert_includes first_names, @tester.first_name(:any)
+    assert_includes first_names, @tester.first_name
+    assert_raises(ArgumentError, 'Invalid gender, must be one of :any, :male, :female') do
       @tester.first_name(:hahaha)
     end
   end

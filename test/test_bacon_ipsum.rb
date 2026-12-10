@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestBaconIpsum < Test::Unit::TestCase
+class TestBaconIpsum < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(

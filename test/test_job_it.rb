@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerJobIT < Test::Unit::TestCase
+class TestFakerJobIT < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::JobIT, :title)
@@ -12,6 +12,6 @@ class TestFakerJobIT < Test::Unit::TestCase
   end
 
   def test_title
-    assert_match(/\A(\w+\.? ?){2,3}\z/, @tester.title)
+    assert_match(/\A(\p{L}+\.? ?){3,}\z/, @tester.title)
   end
 end

@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestPhoneNumberAU < Test::Unit::TestCase
+class TestPhoneNumberAU < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -19,18 +19,18 @@ class TestPhoneNumberAU < Test::Unit::TestCase
   end
 
   def test_mobile_phone_prefix
-    assert_include(FFaker::PhoneNumberAU::MOBILE_OPERATORS_PREFIX,
-                   @tester.mobile_phone_prefix)
+    assert_includes(FFaker::PhoneNumberAU::MOBILE_OPERATORS_PREFIX,
+                    @tester.mobile_phone_prefix)
   end
 
   def test_home_work_phone_prefix
-    assert_include(FFaker::PhoneNumberAU::HOME_WORK_OPERATORS_PREFIX,
-                   @tester.home_work_phone_prefix)
+    assert_includes(FFaker::PhoneNumberAU::HOME_WORK_OPERATORS_PREFIX,
+                    @tester.home_work_phone_prefix)
   end
 
   def test_phone_prefix
-    assert_include(FFaker::PhoneNumberAU::OPERATORS_PREFIX,
-                   @tester.phone_prefix)
+    assert_includes(FFaker::PhoneNumberAU::OPERATORS_PREFIX,
+                    @tester.phone_prefix)
   end
 
   def test_mobile_phone_number

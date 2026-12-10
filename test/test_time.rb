@@ -3,7 +3,7 @@
 require_relative 'helper'
 require 'date'
 
-class TestFakerTime < Test::Unit::TestCase
+class TestFakerTime < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::Time, :date, :datetime, :month, :day_of_week)

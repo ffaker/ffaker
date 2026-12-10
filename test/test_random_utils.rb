@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestRandomUtils < Test::Unit::TestCase
+class TestRandomUtils < Minitest::Test
   include DeterministicHelper
 
   LIST = %w[a b c d e].freeze
@@ -12,7 +12,7 @@ class TestRandomUtils < Test::Unit::TestCase
   end
 
   def test_fetch_sample_returns_one_item
-    assert_include(LIST, @tester.fetch_sample(LIST))
+    assert_includes(LIST, @tester.fetch_sample(LIST))
   end
 
   def test_fetch_sample_with_count
@@ -20,7 +20,7 @@ class TestRandomUtils < Test::Unit::TestCase
 
     assert_equal(3, result.size)
     assert_equal(result.uniq, result)
-    result.each { |item| assert_include(LIST, item) }
+    result.each { |item| assert_includes(LIST, item) }
   end
 
   def test_fetch_sample_with_zero_count

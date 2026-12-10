@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestAddressDE < Test::Unit::TestCase
+class TestAddressDE < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(

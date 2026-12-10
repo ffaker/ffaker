@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestLocale < Test::Unit::TestCase
+class TestLocale < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::Locale, :code, :language)

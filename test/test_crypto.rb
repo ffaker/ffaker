@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestCrypto < Test::Unit::TestCase
+class TestCrypto < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(FFaker::Crypto, :sha256)

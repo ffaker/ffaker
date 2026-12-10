@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestAddress < Test::Unit::TestCase
+class TestAddress < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -104,6 +104,6 @@ class TestAddress < Test::Unit::TestCase
   end
 
   def test_time_zone
-    assert_include FFaker::Address::TIME_ZONE, FFaker::Address.time_zone
+    assert_includes FFaker::Address::TIME_ZONE, FFaker::Address.time_zone
   end
 end

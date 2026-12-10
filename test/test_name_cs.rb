@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerNameCS < Test::Unit::TestCase
+class TestFakerNameCS < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -16,7 +16,7 @@ class TestFakerNameCS < Test::Unit::TestCase
 
   def test_name
     @words = @tester.name.split
-    assert_include([2, 3, 4], @words.size)
+    assert_includes([2, 3, 4], @words.size)
   end
 
   def test_name_sex
@@ -26,19 +26,19 @@ class TestFakerNameCS < Test::Unit::TestCase
   end
 
   def test_male_last_name
-    assert_include(@tester::LAST_NAMES[:male], @tester.last_name(:male))
+    assert_includes(@tester::LAST_NAMES[:male], @tester.last_name(:male))
   end
 
   def test_male_first_name
-    assert_include(@tester::FIRST_NAMES[:male], @tester.first_name(:male))
+    assert_includes(@tester::FIRST_NAMES[:male], @tester.first_name(:male))
   end
 
   def test_prefix
-    assert_include(@tester::PREFIXES, @tester.prefix)
+    assert_includes(@tester::PREFIXES, @tester.prefix)
   end
 
   def test_suffix
-    assert_include(@tester::SUFFIXES, @tester.suffix)
+    assert_includes(@tester::SUFFIXES, @tester.suffix)
   end
 
   def test_with_same_sex

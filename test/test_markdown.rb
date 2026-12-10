@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestMarkdown < Test::Unit::TestCase
+class TestMarkdown < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(

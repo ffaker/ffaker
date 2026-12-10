@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestLoremKR < Test::Unit::TestCase
+class TestLoremKR < Minitest::Test
   include DeterministicHelper
 
   KOREAN_SENTENCE_MATCHER = /\A[ .가-힣]+\z/
@@ -25,9 +25,7 @@ class TestLoremKR < Test::Unit::TestCase
 
   def test_sentence
     assert_match(KOREAN_SENTENCE_MATCHER, @tester.sentence)
-    assert_nothing_thrown do
-      100.times { @tester.sentence 0 }
-    end
+    100.times { @tester.sentence 0 } # must not raise
   end
 
   def test_phrase

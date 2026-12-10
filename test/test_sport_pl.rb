@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestSportPL < Test::Unit::TestCase
+class TestSportPL < Minitest::Test
   include DeterministicHelper
 
   assert_methods_are_deterministic(
@@ -17,14 +17,14 @@ class TestSportPL < Test::Unit::TestCase
   end
 
   def test_name
-    assert_include(@tester::ALL, @tester.name)
+    assert_includes(@tester::ALL, @tester.name)
   end
 
   def test_summer
-    assert_include(@tester::SUMMER, @tester.summer)
+    assert_includes(@tester::SUMMER, @tester.summer)
   end
 
   def test_winter
-    assert_include(@tester::WINTER, @tester.winter)
+    assert_includes(@tester::WINTER, @tester.winter)
   end
 end

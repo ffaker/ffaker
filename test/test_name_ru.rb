@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestNameRU < Test::Unit::TestCase
+class TestNameRU < Minitest::Test
   include DeterministicHelper
 
   RU_REGEX = /\A[а-яА-Я]{2,}\z/
@@ -21,56 +21,56 @@ class TestNameRU < Test::Unit::TestCase
 
   def test_name
     assert_match(RU_REGEX_MULTIPLE_WORDS, @tester.name)
-    assert_include [1, 2, 3], @tester.name.split(' ').count
+    assert_includes [1, 2, 3], @tester.name.split(' ').count
   end
 
   def test_first_name
-    assert_include @tester::FIRST_NAMES, @tester.first_name
+    assert_includes @tester::FIRST_NAMES, @tester.first_name
     assert_match(RU_REGEX, @tester.first_name)
   end
 
   def test_last_name
-    assert_include @tester::LAST_NAMES, @tester.last_name
+    assert_includes @tester::LAST_NAMES, @tester.last_name
     assert_match(RU_REGEX, @tester.last_name)
   end
 
   def test_female_name
     assert_match(RU_REGEX_MULTIPLE_WORDS, @tester.female_name)
-    assert_include [1, 2, 3], @tester.female_name.split(' ').count
+    assert_includes [1, 2, 3], @tester.female_name.split(' ').count
   end
 
   def test_male_name
     assert_match(RU_REGEX_MULTIPLE_WORDS, @tester.male_name)
-    assert_include [1, 2, 3], @tester.male_name.split(' ').count
+    assert_includes [1, 2, 3], @tester.male_name.split(' ').count
   end
 
   def test_first_name_female
-    assert_include @tester::FIRST_NAMES_FEMALE, @tester.first_name_female
+    assert_includes @tester::FIRST_NAMES_FEMALE, @tester.first_name_female
     assert_match(RU_REGEX, @tester.first_name_female)
   end
 
   def test_first_name_male
-    assert_include @tester::FIRST_NAMES_MALE, @tester.first_name_male
+    assert_includes @tester::FIRST_NAMES_MALE, @tester.first_name_male
     assert_match(RU_REGEX, @tester.first_name_male)
   end
 
   def test_middle_name_female
-    assert_include @tester::MIDDLE_NAMES_FEMALE, @tester.middle_name_female
+    assert_includes @tester::MIDDLE_NAMES_FEMALE, @tester.middle_name_female
     assert_match(RU_REGEX, @tester.middle_name_female)
   end
 
   def test_middle_name_male
-    assert_include @tester::MIDDLE_NAMES_MALE, @tester.middle_name_male
+    assert_includes @tester::MIDDLE_NAMES_MALE, @tester.middle_name_male
     assert_match(RU_REGEX, @tester.middle_name_male)
   end
 
   def test_last_name_female
-    assert_include @tester::LAST_NAMES_FEMALE, @tester.last_name_female
+    assert_includes @tester::LAST_NAMES_FEMALE, @tester.last_name_female
     assert_match(RU_REGEX, @tester.last_name_female)
   end
 
   def test_last_name_male
-    assert_include @tester::LAST_NAMES_MALE, @tester.last_name_male
+    assert_includes @tester::LAST_NAMES_MALE, @tester.last_name_male
     assert_match(RU_REGEX, @tester.last_name_male)
   end
 end

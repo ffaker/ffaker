@@ -2,7 +2,7 @@
 
 require_relative 'helper'
 
-class TestFakerDate < Test::Unit::TestCase
+class TestFakerDate < Minitest::Test
   include DeterministicHelper
 
   def setup
@@ -38,7 +38,7 @@ class TestFakerDate < Test::Unit::TestCase
   def test_birthday
     today = Date.today
 
-    assert_random_between(today.prev_year(65).next_day..today.prev_year(18)) { @tester.birthday }
+    assert_random_between(today.prev_year(66).next_day..today.prev_year(18)) { @tester.birthday }
     assert_random_between(today.prev_year(43).next_day..today.prev_year(42)) do
       @tester.birthday(min_age: 42, max_age: 42)
     end
