@@ -1149,10 +1149,10 @@
 
 | Method | Example |
 | ------ | ------- |
-| `backward` | 2026-02-13, 2026-09-28, 2026-08-12 |
+| `backward` | 2026-02-14, 2026-09-29, 2026-08-13 |
 | `between`(..., ...) |  |
-| `birthday` | 1968-05-14, 1991-03-18, 1999-04-30 |
-| `forward` | 2027-10-02, 2027-08-08, 2027-07-05 |
+| `birthday` | 1968-05-15, 1991-03-19, 1999-05-01 |
+| `forward` | 2027-10-03, 2027-08-09, 2027-07-06 |
 
 ## FFaker::Device
 
@@ -1456,7 +1456,7 @@
 | `blood_type` | A-, AB-, AB+ |
 | `driver_license_category` | A2, A1, B2 |
 | `drivers_license` | 163378298943, 0947569008, 3037535 |
-| `expedition_date` | 2022-08-10, 2022-10-11, 2024-01-02 |
+| `expedition_date` | 2022-08-11, 2022-10-12, 2024-01-03 |
 | `gender` | Hombre, Mujer |
 | `id` | 458807181, 0757493, 3166469 |
 
@@ -1464,7 +1464,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `identity_number` | 081002A956K, 160575-965U, 020899-937H |
+| `identity_number` | 091002A9567, 170575-965F, 030899-9375 |
 
 ## FFaker::IdentificationIN
 
@@ -1491,10 +1491,10 @@
 
 | Method | Example |
 | ------ | ------- |
-| `curp` | POUH890922MCHYHN03, KINS780610MDGNKMF4, FOKP240221HNTRNW55 |
-| `rfc` | EW&amp;170829Y4W, G&amp;C200811NH8, HJD10071445N |
-| `rfc_persona_fisica` | WOOI771201FUE, KUGÑ120321PAX, SAZU820425WF5 |
-| `rfc_persona_moral` | ÑFU120803ADG, GSH8510045WC, R&amp;H211206GX8 |
+| `curp` | POUH890923MCHYHN03, KINS780610MDGNKMF4, FOKP240222HNTRNW55 |
+| `rfc` | EW&amp;170829Y4W, G&amp;C200812NH8, HJD10071445N |
+| `rfc_persona_fisica` | WOOI771201FUE, KUGÑ120322PAX, SAZU820426WF5 |
+| `rfc_persona_moral` | ÑFU120803ADG, GSH8510055WC, R&amp;H211206GX8 |
 
 ## FFaker::IdentificationPL
 
@@ -1515,7 +1515,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `file` | #&lt;File:0x00007d3488835f88&gt;, #&lt;File:0x00007d3488830510&gt;, #&lt;File:0x00007d34857da848&gt; |
+| `file` | #&lt;File:0x0000000123df9930&gt;, #&lt;File:0x0000000123df38f0&gt;, #&lt;File:0x0000000123cfdc70&gt; |
 | `url` | https://dummyimage.com/300x300/7feaa8/2a4568.png?text=, https://dummyimage.com/300x300/677085/7d5d48.png?text=, https://dummyimage.com/300x300/773320/907eba.png?text= |
 
 ## FFaker::Internet
@@ -2677,7 +2677,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `ssn` | 196403044478, 195901150597, 202406109563 |
+| `ssn` | 196403044478, 195901150597, 202406119562 |
 
 ## FFaker::SemVer
 
