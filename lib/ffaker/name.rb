@@ -89,7 +89,7 @@ module FFaker
 
     def html_safe_last_name
       loop do
-        t = LAST_NAMES.sample
+        t = fetch_sample(LAST_NAMES)
         return t unless t.include? "'"
       end
     end

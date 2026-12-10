@@ -7,7 +7,7 @@ class TestAddressAU < Test::Unit::TestCase
 
   assert_methods_are_deterministic(
     FFaker::AddressAU,
-    :state, :state_abbr, :suburb, :postcode, :full_address
+    :state, :state_abbr, :suburb, :postcode, :full_address, :time_zone
   )
 
   def test_au_state_abbr_insertion

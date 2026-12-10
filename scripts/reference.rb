@@ -82,6 +82,9 @@ sections = faker_modules.map do |mod|
       begin
         examples, warnings = catch_warnings { unique_examples(mod, meth) }
         right = warnings.any? ? "#{ICONS[:warning]} *#{warnings.first}*" : (escape examples.join(', ')).to_s
+      rescue LocalJumpError
+        # Methods that yield (e.g. NameCS.with_same_sex) have no standalone example.
+        left = "`#{meth}` { ... }"
       rescue StandardError => e
         right = "#{ICONS[:error]} #{e.class}: #{e.message}"
       end

@@ -1,6 +1,8 @@
 ## development
 
   - Add your change HERE
+  - Fix `PhoneNumberCH`, `Name.html_safe_last_name` and `AddressAU.time_zone` ignoring `FFaker::Random.seed` [@marocchino]
+  - `fetch_sample` takes `count:` as a keyword argument and no longer mutates the options hash [@marocchino]
   - Fix `UUID` random fields never using their maximum value [@marocchino]
   - Fix REFERENCE.md listing `retry_until` and unique-retry errors as examples [@marocchino]
   - Add `retry_until` helper to retry generation until a condition is met [@marocchino]

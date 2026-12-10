@@ -11,7 +11,8 @@ class TestFakerName < Test::Unit::TestCase
     :name_with_suffix, :female_name_with_suffix, :male_name_with_suffix,
     :name_with_prefix_suffix, :female_name_with_prefix_suffix, :male_name_with_prefix_suffix,
     :first_name, :first_name_female, :first_name_male, :last_name,
-    :prefix, :female_prefix, :male_prefix, :other_prefix, :suffix, :pronouns
+    :prefix, :female_prefix, :male_prefix, :other_prefix, :suffix, :pronouns,
+    :html_safe_name, :html_safe_last_name
   )
 
   def setup
