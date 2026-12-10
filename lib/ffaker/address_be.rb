@@ -24,8 +24,7 @@ module FFaker
 
     def street_address(include_secondary = false)
       str = "#{street_name} #{building_number}"
-      str << ", #{appartment_number}" if include_secondary
-      str
+      include_secondary ? "#{str}, #{appartment_number}" : str
     end
 
     def street_suffix
