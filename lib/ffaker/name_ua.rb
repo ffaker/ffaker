@@ -9,6 +9,18 @@ module FFaker
     LAST_NAMES   = LAST_NAMES_MALE + LAST_NAMES_FEMALE
     MIDDLE_NAMES = MIDDLE_NAMES_MALE + MIDDLE_NAMES_FEMALE
 
+    NAME_FORMATS = [
+      %i[first_name_male],
+      %i[first_name_female],
+      %i[first_name_male middle_name_male],
+      %i[first_name_female middle_name_male],
+      %i[last_name_male first_name_male],
+      %i[last_name_female first_name_female],
+      %i[last_name_male first_name_male middle_name_male],
+      %i[last_name_female first_name_female middle_name_female]
+    ].freeze
+    private_constant :NAME_FORMATS
+
     def first_name_female
       fetch_sample(FIRST_NAMES_FEMALE)
     end
@@ -42,16 +54,7 @@ module FFaker
     end
 
     def name
-      case rand(0..7)
-      when 0 then first_name_male
-      when 1 then first_name_female
-      when 2 then "#{first_name_male} #{middle_name_male}"
-      when 3 then "#{first_name_female} #{middle_name_male}"
-      when 4 then "#{last_name_male} #{first_name_male}"
-      when 5 then "#{last_name_female} #{first_name_female}"
-      when 6 then "#{last_name_male} #{first_name_male} #{middle_name_male}"
-      when 7 then "#{last_name_female} #{first_name_female} #{middle_name_female}"
-      end
+      NAME_FORMATS[rand(0...NAME_FORMATS.size)].map { |part| send(part) }.join(' ')
     end
   end
 end
