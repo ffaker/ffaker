@@ -80,7 +80,7 @@ module FFaker
     end
 
     def company_name_single_word
-      CompanySE.name.split(' ').first
+      CompanySE.name.split.first
     end
 
     def domain_suffix

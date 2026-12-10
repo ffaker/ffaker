@@ -65,7 +65,7 @@ module FFaker
         space,
         fetch_sample(prefixes),
         fetch_sample(PHONE_NUMBER)
-      ].join('').strip
+      ].join.strip
 
       FFaker.numerify p
     end

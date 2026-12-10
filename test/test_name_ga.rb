@@ -28,7 +28,7 @@ class TestFakerNameGa < Minitest::Test
 
   def test_name_male
     # => split the name_male into an array of words
-    first_name, last_name = @tester.name_male.split(' ')
+    first_name, last_name = @tester.name_male.split
 
     # the value at the index 0 should be a valid! male_prefix
     assert_includes @tester::FIRST_NAMES_MALE, first_name
@@ -39,7 +39,7 @@ class TestFakerNameGa < Minitest::Test
 
   def test_name_female
     # => split the name_male into an array of words
-    first_name, last_name = @tester.name_female.split(' ')
+    first_name, last_name = @tester.name_female.split
 
     # the value at the index 0 should be a valid! male_prefix
     assert_includes @tester::FIRST_NAMES_FEMALE, first_name
@@ -50,7 +50,7 @@ class TestFakerNameGa < Minitest::Test
 
   def test_name
     # => split the name_male into an array of words
-    first_name, last_name = @tester.name.split(' ')
+    first_name, last_name = @tester.name.split
 
     # the value at the index 0 should be a valid! male_prefix
     assert_includes(@tester::FIRST_NAMES_FEMALE + @tester::FIRST_NAMES_MALE, first_name)
