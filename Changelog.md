@@ -1,6 +1,7 @@
 ## development
 
   - Add your change HERE
+  - Add `IdentificationCU` for Cuban Carné de Identidad [@luilver]
 
 ## 2.26.0
   - *BREAKING CHANGE*: Drop support for ruby 3.2 (EOL) [@marocchino]
