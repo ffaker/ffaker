@@ -8,27 +8,25 @@ on:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    environment: release
+
+    permissions:
+      contents: read
+      id-token: write # Required for RubyGems trusted publishing
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: 3.2
-      - name: Setting up gem credentials
+          ruby-version: ruby
+      - name: Check tag matches gem version
         run: |
-          mkdir -p ~/.gem
-          cat << EOF > ~/.gem/credentials
-          ---
-          :github: Bearer ${GITHUB_TOKEN}
-          :rubygems_api_key: ${RUBYGEMS_API_KEY}
-          EOF
-          chmod 0600 ~/.gem/credentials
-        env:
-          RUBYGEMS_API_KEY: ${{secrets.RUBYGEMS_API_KEY}}
-      - name: Installing dependencies
-        run: |
-          gem install bundler
-          bundle install
+          version="v$(ruby -r ./lib/ffaker/version -e 'print FFaker::VERSION')"
+          if [ "$version" != "$GITHUB_REF_NAME" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match FFaker::VERSION ($version)"
+            exit 1
+          fi
+      - uses: rubygems/configure-rubygems-credentials@v2
       - name: Build
         run: gem build ffaker.gemspec
       - name: Release

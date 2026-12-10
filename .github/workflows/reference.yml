@@ -10,16 +10,18 @@ on:
 jobs:
   reference-build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # Commit the regenerated REFERENCE.md
 
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - uses: ruby/setup-ruby@v1
       with:
         ruby-version: 3.2
         bundler-cache: true
     - name: Update md file
       run: bundle exec rake reference
-    - uses: stefanzweifel/git-auto-commit-action@v4
+    - uses: stefanzweifel/git-auto-commit-action@v7
       with:
         commit_message: Update reference
         file_pattern: REFERENCE.md
