@@ -26,7 +26,7 @@ jobs:
             echo "::error::Tag $GITHUB_REF_NAME does not match FFaker::VERSION ($version)"
             exit 1
           fi
-      - uses: rubygems/configure-rubygems-credentials@v2
+      - uses: rubygems/configure-rubygems-credentials@v2.2.0
       - name: Build
         run: gem build ffaker.gemspec
       - name: Release
