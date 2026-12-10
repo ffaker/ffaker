@@ -72,7 +72,8 @@ class TestNameUA < Minitest::Test
       next unless @tester::MIDDLE_NAMES.include?(middle)
 
       expected = @tester::FIRST_NAMES_MALE.include?(first) ? @tester::MIDDLE_NAMES_MALE : @tester::MIDDLE_NAMES_FEMALE
-      assert expected.include?(middle), "Patronymic does not match the gender of the first name: #{first} #{middle}"
+
+      assert_includes expected, middle, "Patronymic does not match the gender of the first name: #{first} #{middle}"
     end
   end
 end
