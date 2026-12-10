@@ -14,19 +14,9 @@ module FFaker
     end
 
     def const_missing(const_name)
-      if const_name.match?(/[a-z]/) || autoload?(const_name) # Not a data-file constant.
-        super
-      else
-        mod_name = ancestors.first.to_s.split('::').last
-        data_path = "#{FFaker::BASE_LIB_PATH}/ffaker/data/#{underscore(mod_name)}/#{underscore(const_name.to_s)}"
-        begin
-          data = k File.read(data_path, mode: 'r:UTF-8').split("\n")
-          const_set const_name, data
-          data
-        rescue Errno::ENOENT
-          super
-        end
-      end
+      return super if const_name.match?(/[a-z]/) || autoload?(const_name) # Not a data-file constant.
+
+      load_data_constant(const_name) || super
     end
 
     def underscore(string)
@@ -55,6 +45,17 @@ module FFaker
                   .each_with_index
                   .sum { |digit, index| index.even? ? (2 * digit).digits.sum : digit }
       ((10 - (sum % 10)) % 10).to_s
+    end
+
+    private
+
+    # Loads lib/ffaker/data/<module>/<constant> into the constant, or returns nil if there is no such file.
+    def load_data_constant(const_name)
+      mod_name = ancestors.first.to_s.split('::').last
+      data_path = "#{FFaker::BASE_LIB_PATH}/ffaker/data/#{underscore(mod_name)}/#{underscore(const_name.to_s)}"
+      const_set(const_name, k(File.read(data_path, mode: 'r:UTF-8').split("\n")))
+    rescue Errno::ENOENT
+      nil
     end
   end
 end

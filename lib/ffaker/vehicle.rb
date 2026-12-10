@@ -37,19 +37,7 @@ module FFaker
       #
       # I, O and Q are NOT allowed. VIN_VALID_ALPHA has valid alpha characters.
       def vin
-        generated_vin = [
-          # Manufacturer ID / WMI
-          fetch_sample(VALID_WMI_REGIONS),
-          fetch_sample(VALID_ALPHANUMERIC, count: 2),
-          # Vehicle Description
-          fetch_sample(VALID_ALPHANUMERIC, count: 3),
-          fetch_sample(VALID_ALPHA),
-          fetch_sample(VALID_ALPHANUMERIC),
-          '0', # check digit placeholder
-          fetch_sample(VALID_YEAR_CHARS), # Year of Manufacture
-          fetch_sample(VALID_ALPHANUMERIC), # Plant ID
-          FFaker.numerify('######') # Serial Number
-        ].join
+        generated_vin = [world_manufacturer_identifier, vehicle_descriptor, '0', vehicle_identifier].join
 
         generated_vin[8] = check_digit(generated_vin)
 
@@ -57,6 +45,20 @@ module FFaker
       end
 
       private
+
+      def world_manufacturer_identifier
+        [fetch_sample(VALID_WMI_REGIONS), fetch_sample(VALID_ALPHANUMERIC, count: 2)].join
+      end
+
+      # Position 7 must be alphabetic for passenger cars
+      def vehicle_descriptor
+        [fetch_sample(VALID_ALPHANUMERIC, count: 3), fetch_sample(VALID_ALPHA), fetch_sample(VALID_ALPHANUMERIC)].join
+      end
+
+      # Year of manufacture, plant ID and serial number
+      def vehicle_identifier
+        [fetch_sample(VALID_YEAR_CHARS), fetch_sample(VALID_ALPHANUMERIC), FFaker.numerify('######')].join
+      end
 
       def check_digit(vin)
         weighted_sum = vin.chars.each_with_index.sum do |char, idx|

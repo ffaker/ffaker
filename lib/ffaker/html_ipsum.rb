@@ -55,11 +55,9 @@ module FFaker
         content_tag_for(:h1, words(2).capitalize),
         repeat(rand(0..3)) { content_tag_for(:p, fancy_string) },
         table(rand(0..3)),
-        content_tag_for(:h2, words(2).capitalize),
-        list_tag_for(:ol, rand(0..3)) { paragraph(1) },
+        heading_with_list(:h2, :ol),
         content_tag_for(:blockquote, content_tag_for(:p, paragraphs(3))),
-        content_tag_for(:h3, words(2).capitalize),
-        list_tag_for(:ul, rand(0..3)) { paragraph(1) },
+        heading_with_list(:h3, :ul),
         content_tag_for(:pre, content_tag_for(:code, code_snippet))
       ].join
     end
@@ -88,6 +86,10 @@ module FFaker
 
     def repeat(count, &)
       Array.new([count, 0].max, &).join
+    end
+
+    def heading_with_list(heading, list)
+      content_tag_for(heading, words(2).capitalize) + list_tag_for(list, rand(0..3)) { paragraph(1) }
     end
 
     def definition

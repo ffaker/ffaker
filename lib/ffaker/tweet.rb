@@ -11,21 +11,13 @@ module FFaker
     # reply:          Add reply? (default: (random 10%)
     # body_length:    Target length (rand(20..140)) (will be <= target)
     def tweet(args = {})
-      options = {
-        num_hashtags: [0, rand(-5..4)].max,
-        num_mentions: [0, rand(-7..2)].max,
-        reply: (rand(1..10) == 1),
-        body_length: rand(20..140)
-      }.merge(args)
+      options = default_tweet_options.merge(args)
 
       my_reply = options[:reply] ? "#{mention} " : ''
       my_mentions = options[:num_mentions].positive? ? "#{mentions(options[:num_mentions])} " : ''
       my_tags = tags(options[:num_hashtags])
 
-      remaining = [
-        options[:body_length],
-        140 - (my_reply.size + my_mentions.size + my_tags.size)
-      ].min
+      remaining = [options[:body_length], 140 - (my_reply.size + my_mentions.size + my_tags.size)].min
 
       "#{my_reply}#{body(remaining)}#{my_mentions}#{my_tags}"
     end
@@ -54,6 +46,17 @@ module FFaker
 
     def tags(num_tags = 2)
       fetch_sample(HASHTAG, count: num_tags).join(' ')
+    end
+
+    private
+
+    def default_tweet_options
+      {
+        num_hashtags: [0, rand(-5..4)].max,
+        num_mentions: [0, rand(-7..2)].max,
+        reply: (rand(1..10) == 1),
+        body_length: rand(20..140)
+      }
     end
   end
 end
