@@ -31,7 +31,7 @@ Gem::Specification.new do |s|
 
   s.metadata = {
     'changelog_uri' => 'https://github.com/ffaker/ffaker/blob/main/Changelog.md',
-    'documentation_uri' => 'https://github.com/ffaker/ffaker/blob/main/REFERENCE.md',
+    'documentation_uri' => 'https://gemdocs.org/gems/ffaker/latest',
     'rubygems_mfa_required' => 'true'
   }
 end

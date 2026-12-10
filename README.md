@@ -15,7 +15,7 @@ FFaker::Name.name       #=> "Christophe Bartell"
 FFaker::Internet.email  #=> "kirsten.greenholt@corkeryfisher.info"
 ```
 
-**[See more →](REFERENCE.md)**
+**[See more →](https://gemdocs.org/gems/ffaker/latest)**
 
 ## ffaker vs faker
 
