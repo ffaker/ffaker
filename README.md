@@ -115,7 +115,6 @@ FFaker::Name.retry_until(limit: 100) { |str| str.include?(' ') }.name
 
 ## TODO
 
-* Even though the API is pretty simple, better rdoc documentation would not hurt.
 * Put all modules under their respective languages (E.G. EducationUS instead of just Education)
 
 ## Note on Patches/Pull Requests
