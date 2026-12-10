@@ -156,7 +156,7 @@ module FFaker
                           yield(block_html)
                           block_html
                         end
-      +"<#{element}>#{element_content}</#{element}>"
+      "<#{element}>#{element_content}</#{element}>"
     end
 
     def word
