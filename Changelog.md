@@ -1,6 +1,10 @@
 ## development
 
   - Add your change HERE
+  - Document the public API with YARD and add a `rake doc` task [@marocchino]
+  - Check in CI that the YARD docs build without warnings [@marocchino]
+  - Fix `AddressBE.street_address(true)` raising `NameError` [@marocchino]
+  - Fix `String.from_regexp` repeating one character for a character set followed by a quantifier [@marocchino]
   - Fix `NameUA.name` pairing female first names with male patronymics [@marocchino]
   - Fix `IdentificationKR.rrn` using day-month order for the birth date and not requiring `date` [@marocchino]
   - Fix `Bank.iban` rejecting `country_code: "AL"` (Albania was keyed as `AA`) [@marocchino]
