@@ -28,18 +28,21 @@ class TestNameIN < Minitest::Test
 
   def test_name_male
     first_name, last_name = @tester.name_male.split(' ', 2)
+
     assert_includes(@tester::FIRST_NAMES_MALE, first_name)
     assert_includes(@tester::LAST_NAMES, last_name)
   end
 
   def test_name_female
     first_name, last_name = @tester.name_female.split(' ', 2)
+
     assert_includes(@tester::FIRST_NAMES_FEMALE, first_name)
     assert_includes(@tester::LAST_NAMES, last_name)
   end
 
   def test_name
     first_name, last_name = @tester.name.split(' ', 2)
+
     assert_includes(@tester::FIRST_NAMES_MALE + @tester::FIRST_NAMES_FEMALE, first_name)
     assert_includes(@tester::LAST_NAMES, last_name)
   end

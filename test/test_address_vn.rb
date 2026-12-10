@@ -42,6 +42,7 @@ class TestAddressVN < Minitest::Test
     prefixes = @tester::STREET_PREFIXES
     street_names = @tester::STREET_NAMES
     regex = /\A\d+ (#{prefixes.join('|')}) (#{Regexp.union(street_names).source})\z/
+
     assert_match(regex, @tester.street_address)
   end
 end

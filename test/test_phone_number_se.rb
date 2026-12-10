@@ -19,15 +19,15 @@ class TestPhoneNumberSE < Minitest::Test
   ALLOWED_CHARS = /[()\d +-]/
 
   def test_mobile_phone_prefix
-    assert FFaker::PhoneNumberSE::MOBILE_PHONE_PREFIX.include?(@tester.mobile_prefix)
+    assert_includes FFaker::PhoneNumberSE::MOBILE_PHONE_PREFIX, @tester.mobile_prefix
   end
 
   def test_home_work_phone_prefix
-    assert FFaker::PhoneNumberSE::PHONE_PREFIX.include?(@tester.area_prefix)
+    assert_includes FFaker::PhoneNumberSE::PHONE_PREFIX, @tester.area_prefix
   end
 
   def test_country_prefix
-    assert FFaker::PhoneNumberSE::COUNTRY_PREFIX.include?(@tester.country_prefix)
+    assert_includes FFaker::PhoneNumberSE::COUNTRY_PREFIX, @tester.country_prefix
   end
 
   def test_mobile_phone_number

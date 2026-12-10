@@ -13,6 +13,7 @@ class TestFakerGenderID < Minitest::Test
 
   def test_random
     gender_regex = /\A(laki-laki|perempuan)\z/
+
     assert_match(gender_regex, @tester.random)
   end
 end

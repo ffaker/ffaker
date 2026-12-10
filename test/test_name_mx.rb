@@ -49,6 +49,7 @@ class TestFakerNameMX < Minitest::Test
     parts = @tester.male_name.split
     case parts.count
     when 1
+
       assert_includes @tester::MALE_FIRST_NAMES, parts[0]
     when 2
       assert_includes @tester::MALE_FIRST_NAMES, parts[0]
@@ -60,6 +61,7 @@ class TestFakerNameMX < Minitest::Test
     parts = @tester.female_name.split
     case parts.count
     when 1
+
       assert_includes @tester::FEMALE_FIRST_NAMES, parts[0]
     when 2
       assert_includes @tester::FEMALE_FIRST_NAMES, parts[0]
@@ -80,6 +82,7 @@ class TestFakerNameMX < Minitest::Test
     when 4
       prefix_or_first_name = @tester::MALE_PREFIXES.include?(parts[0]) ||
                              @tester::MALE_FIRST_NAMES.include?(parts[0])
+
       assert prefix_or_first_name
       assert_includes @tester::MALE_FIRST_NAMES, parts[1]
       assert_includes @tester::LAST_NAMES, parts[2]
@@ -106,6 +109,7 @@ class TestFakerNameMX < Minitest::Test
     when 4
       prefix_or_first_name = @tester::FEMALE_PREFIXES.include?(parts[0]) ||
                              @tester::FEMALE_FIRST_NAMES.include?(parts[0])
+
       assert prefix_or_first_name
       assert_includes @tester::FEMALE_FIRST_NAMES, parts[1]
       assert_includes @tester::LAST_NAMES, parts[2]
@@ -132,6 +136,7 @@ class TestFakerNameMX < Minitest::Test
     when 4
       prefix_or_first_name = @tester::PREFIXES.include?(parts[0]) ||
                              @all_names.include?(parts[0])
+
       assert prefix_or_first_name
       assert_includes @all_names, parts[1]
       assert_includes @tester::LAST_NAMES, parts[2]
@@ -175,6 +180,7 @@ class TestFakerNameMX < Minitest::Test
     when 4
       prefix_or_first_name = @tester::PREFIXES.include?(parts[0]) ||
                              @all_names.include?(parts[0])
+
       assert prefix_or_first_name
       assert_includes @all_names, parts[1]
       assert_includes @tester::LAST_NAMES, parts[2]

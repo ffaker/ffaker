@@ -15,6 +15,7 @@ class TestFakerIdentificationCU < Minitest::Test
   def test_ci
     100.times do
       id_number = @tester.ci
+
       assert_match(/\A\d{11}\z/, id_number)
       assert_valid_birth_date(id_number)
     end
@@ -48,6 +49,7 @@ class TestFakerIdentificationCU < Minitest::Test
     case century_digit
     when 0..5 then 1900 + year
     when 6..8 then 2000 + year
+
     else flunk("Unexpected century digit #{century_digit}")
     end
   end

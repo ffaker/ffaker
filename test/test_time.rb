@@ -19,6 +19,7 @@ class TestFakerTime < Minitest::Test
   def test_day_of_week
     day_of_week_short_regex = /\A(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\z/
     day_of_week_long_regex = /\A(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\z/
+
     assert_match(day_of_week_short_regex, @tester.day_of_week)
     assert_match(day_of_week_long_regex, @tester.day_of_week(long: true))
     assert_deterministic { @tester.day_of_week }
@@ -42,6 +43,7 @@ class TestFakerTime < Minitest::Test
 
   def test_datetime_year_range_and_year_latest
     current_year = ::DateTime.now.year
+
     [[0, 0], [1, 1], [2, 4], [8, 6]].each do |year_range, year_latest|
       assert_random_between(
         (current_year - year_range - year_latest)..(current_year - year_latest)
@@ -53,6 +55,7 @@ class TestFakerTime < Minitest::Test
 
   def test_month
     month_regex = /\A(?:January|February|March|April|May|June|July|August|September|October|November|December)\z/
+
     assert_match(month_regex, @tester.month)
   end
 
@@ -67,6 +70,7 @@ class TestFakerTime < Minitest::Test
     from = @tester.datetime
     to   = @tester.datetime
     random_date = @tester.between(from, to)
+
     assert_instance_of Time, random_date
   end
 
@@ -74,6 +78,7 @@ class TestFakerTime < Minitest::Test
     from = Date.new(2015, 1, 1)
     to   = Date.new(2016, 1, 1)
     random_date = @tester.between(from, to)
+
     assert_instance_of Time, random_date
   end
 
@@ -81,21 +86,25 @@ class TestFakerTime < Minitest::Test
     from = DateTime.new(2015, 1, 1, 12, 12)
     to   = DateTime.new(2016, 1, 1, 12, 12)
     random_date = @tester.between(from, to)
+
     assert_instance_of Time, random_date
   end
 
   def test_convert_to_time_string
     time = @tester.send(:convert_to_time, '2012-12-12 12:12')
+
     assert_instance_of Time, time
   end
 
   def test_convert_to_time_date
     time = @tester.send(:convert_to_time, Date.new(2015, 1, 1))
+
     assert_instance_of Time, time
   end
 
   def test_convert_to_time_datetime
     time = @tester.send(:convert_to_time, DateTime.new(2015, 1, 1, 12, 12))
+
     assert_instance_of Time, time
   end
 end

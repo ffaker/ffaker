@@ -16,6 +16,7 @@ class TestSkill < Minitest::Test
 
   def test_tech_skills
     tech_skills = FFaker::Skill.tech_skills
+
     assert_instance_of Array, tech_skills
   end
 
@@ -25,6 +26,7 @@ class TestSkill < Minitest::Test
 
   def test_specialties
     specialties = FFaker::Skill.specialties
+
     assert_instance_of Array, specialties
   end
 end

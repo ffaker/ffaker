@@ -16,26 +16,26 @@ class TestFakerEducation < Minitest::Test
   end
 
   def test_degree_short
-    assert @tester.degree_short.match(/.+ in .+/)
+    assert_match(/.+ in .+/, @tester.degree_short)
   end
 
   def test_degree
-    assert @tester.degree.match(/.+ in .+/)
+    assert_match(/.+ in .+/, @tester.degree)
   end
 
   def test_major
-    assert @tester.major.match(/.+ .+/)
+    assert_match(/.+ .+/, @tester.major)
   end
 
   def test_school_name
-    assert @tester.school_name.match(/.+/)
+    assert_match(/.+/, @tester.school_name)
   end
 
   def test_school_generic_name
-    assert @tester.school_generic_name.match(/.+/)
+    assert_match(/.+/, @tester.school_generic_name)
   end
 
   def test_school
-    assert @tester.school.match(/.+ .+( .+)?/)
+    assert_match(/.+ .+( .+)?/, @tester.school)
   end
 end

@@ -21,13 +21,15 @@ class TestFakerNameBR < Minitest::Test
 
   def test_name_with_prefix
     prefix, name, last_name = @tester.name_with_prefix.split(/\s+/)
+
     assert_includes(@tester::PREFIXES, prefix)
-    assert(!name.empty?)
+    refute_empty(name)
     refute_empty(last_name)
   end
 
   def test_female_name_with_prefix
     prefix, name, last_name = @tester.female_name_with_prefix.split(/\s+/)
+
     assert_includes(@tester::FEMALE_PREFIXES, prefix)
     assert_includes(@tester::FIRST_NAMES_FEMALE, name)
     refute_empty(last_name)
@@ -35,6 +37,7 @@ class TestFakerNameBR < Minitest::Test
 
   def test_male_name_with_prefix
     prefix, name, last_name = @tester.male_name_with_prefix.split(/\s+/)
+
     assert_includes(@tester::MALE_PREFIXES, prefix)
     assert_includes(@tester::FIRST_NAMES_MALE, name)
     refute_empty(last_name)

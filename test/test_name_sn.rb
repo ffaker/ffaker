@@ -37,6 +37,7 @@ class TestFakerNameSn < Minitest::Test
 
   def test_name_male
     parts = @tester.name_male.split
+
     assert_includes [2, 3], parts.count
 
     case parts.count
@@ -56,6 +57,7 @@ class TestFakerNameSn < Minitest::Test
 
   def test_name_female
     parts = @tester.name_female.split
+
     assert_includes [2, 3], parts.count
 
     case parts.count
@@ -75,16 +77,19 @@ class TestFakerNameSn < Minitest::Test
 
   def test_senegalese_name
     parts = @tester.name_sn.split
+
     assert_includes [2, 3], parts.count
 
     case parts.count
     when 3
       prefix, first_name, last_name = parts
+
       assert_includes(@tester::PREFIX_FEMALE + @tester::PREFIX_MALE, prefix)
       assert_includes(@tester::FIRST_NAMES_FEMALE + @tester::FIRST_NAMES_MALE, first_name)
       assert_includes @tester::LAST_NAMES, last_name
     when 2
       first_name, last_name = parts
+
       assert_includes(@tester::FIRST_NAMES_FEMALE + @tester::FIRST_NAMES_MALE, first_name)
       assert_includes @tester::LAST_NAMES, last_name
     end

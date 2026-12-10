@@ -26,12 +26,14 @@ class TestBank < Minitest::Test
   def test_iban_starts_with_country_code
     FFaker::Bank::COUNTRIES.each_key do |code|
       iban = @tester.iban(country_code: code)
+
       assert iban.start_with?(code), "Expected IBAN for #{code} to start with #{code}, got #{iban}"
     end
   end
 
   def test_iban_formats_have_unique_country_prefixes
     formats = FFaker::Bank::IBAN_FORMATS
+
     formats.each { |format| assert_match(/\A[A-Z]{2}[#?A-Z]+\z/, format) }
     assert_equal formats.size, FFaker::Bank::COUNTRIES.size, 'IBAN_FORMATS has duplicate country prefixes'
   end
@@ -66,6 +68,7 @@ class TestBank < Minitest::Test
 
   def test_loan_interest_rate
     rate = FFaker::Bank.loan_interest_rate
+
     assert(rate.to_f.between?(1.5, 15.0), "Rate #{rate} is out of bounds")
   end
 
@@ -75,6 +78,7 @@ class TestBank < Minitest::Test
 
   def test_loan_amount
     amount = FFaker::Bank.loan_amount
+
     assert(amount.between?(1_000, 100_000), "Amount #{amount} is out of bounds")
   end
 end

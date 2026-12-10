@@ -17,51 +17,50 @@ class TestFakerInternet < Minitest::Test
   end
 
   def test_email
-    assert @tester.email.match(/.+@.+\.\w+/)
+    assert_match(/.+@.+\.\w+/, @tester.email)
   end
 
   def test_email_frozen
-    assert @tester.email.frozen? == false
+    refute_predicate @tester.email, :frozen?
   end
 
   def test_free_email
-    assert @tester.free_email.match(/.+@(gmail|hotmail|yahoo)\.com/)
+    assert_match(/.+@(gmail|hotmail|yahoo)\.com/, @tester.free_email)
   end
 
   def test_disposable_email
-    assert @tester.disposable_email.match(
-      /.+@(mailinator\.com|suremail\.info|spamherelots\.com|binkmail\.com|safetymail\.info)/
-    )
+    assert_match(/.+@(mailinator\.com|suremail\.info|spamherelots\.com|binkmail\.com|safetymail\.info)/,
+                 @tester.disposable_email)
   end
 
   def test_safe_email
-    assert @tester.safe_email.match(/.+@example.(com|net|org)/)
+    assert_match(/.+@example.(com|net|org)/, @tester.safe_email)
   end
 
   def test_user_name
-    assert @tester.user_name.match(/[a-z]+((_|\.)[a-z]+)?/)
+    assert_match(/[a-z]+((_|\.)[a-z]+)?/, @tester.user_name)
   end
 
   def test_user_name_with_arg
-    assert @tester.user_name('bo peep').match(/(bo(_|\.)peep|peep(_|\.)bo)/)
+    assert_match(/(bo(_|\.)peep|peep(_|\.)bo)/, @tester.user_name('bo peep'))
   end
 
   def test_domain_name
-    assert @tester.domain_name.match(/\w+\.\w+/)
+    assert_match(/\w+\.\w+/, @tester.domain_name)
   end
 
   def test_domain_word
-    assert @tester.domain_word.match(/^\w+$/)
+    assert_match(/^\w+$/, @tester.domain_word)
   end
 
   def test_domain_suffix
-    assert @tester.domain_suffix.match(/^\w+(\.\w+)?/)
+    assert_match(/^\w+(\.\w+)?/, @tester.domain_suffix)
   end
 
   def test_uri
-    assert @tester.uri('ftp').match(%r{^ftp://.+})
-    assert @tester.uri('http').match(%r{^http://.+})
-    assert @tester.uri('https').match(%r{^https://.+})
+    assert_match %r{^ftp://.+}, @tester.uri('ftp')
+    assert_match %r{^http://.+}, @tester.uri('http')
+    assert_match %r{^https://.+}, @tester.uri('https')
 
     assert_deterministic { @tester.uri('ftp') }
     assert_deterministic { @tester.uri('http') }
@@ -69,7 +68,7 @@ class TestFakerInternet < Minitest::Test
   end
 
   def test_http_url
-    assert @tester.http_url.match(%r{^http://.+})
+    assert_match %r{^http://.+}, @tester.http_url
   end
 
   def test_ip_v4_address
@@ -107,7 +106,7 @@ class TestFakerInternet < Minitest::Test
   end
 
   def test_password_fixed_length
-    assert @tester.password(20, 20).length == 20
+    assert_equal 20, @tester.password(20, 20).length
   end
 
   def test_password_strange_argument
@@ -118,7 +117,7 @@ class TestFakerInternet < Minitest::Test
 
   def test_mac
     assert_match(/\A([a-z0-9]{2}:){5}[a-z0-9]{2}\z/, @tester.mac)
-    assert @tester.mac.length == 17
+    assert_equal 17, @tester.mac.length
   end
 
   def test_mac_delimiter_argument
@@ -126,9 +125,9 @@ class TestFakerInternet < Minitest::Test
     assert_match(/\A([a-z0-9]{2}\.){5}[a-z0-9]{2}\z/, @tester.mac('.'))
     assert_match(/\A([a-z0-9]{2}){6}\z/, @tester.mac(nil))
     assert_match(/\A([a-z0-9]{2}){6}\z/, @tester.mac(''))
-    assert @tester.mac('-').length == 17
-    assert @tester.mac('.').length == 17
-    assert @tester.mac(nil).length == 12
-    assert @tester.mac('').length == 12
+    assert_equal 17, @tester.mac('-').length
+    assert_equal 17, @tester.mac('.').length
+    assert_equal 12, @tester.mac(nil).length
+    assert_equal 12, @tester.mac('').length
   end
 end

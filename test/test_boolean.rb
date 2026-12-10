@@ -9,7 +9,8 @@ class TestBoolean < Minitest::Test
 
   def test_maybe
     maybe = FFaker::Boolean.maybe
-    assert [true, false].include?(maybe)
+
+    assert_includes [true, false], maybe
   end
 
   def test_boolean_with_default_ratio
@@ -17,6 +18,7 @@ class TestBoolean < Minitest::Test
     1000.times do
       true_count += 1 if FFaker::Boolean.boolean
     end
+
     assert_in_delta 0.5, true_count / 1000.0, 0.1
   end
 
@@ -26,20 +28,23 @@ class TestBoolean < Minitest::Test
     1000.times do
       true_count += 1 if FFaker::Boolean.boolean(true_ratio: true_ratio)
     end
+
     assert_in_delta true_ratio, true_count / 1000.0, 0.1
   end
 
   def test_boolean_with_true_ratio_zero
     true_ratio = 0
+
     100.times do
-      assert_equal false, FFaker::Boolean.boolean(true_ratio: true_ratio)
+      refute FFaker::Boolean.boolean(true_ratio: true_ratio)
     end
   end
 
   def test_boolean_with_true_ratio_one
     true_ratio = 1
+
     100.times do
-      assert_equal true, FFaker::Boolean.boolean(true_ratio: true_ratio)
+      assert FFaker::Boolean.boolean(true_ratio: true_ratio)
     end
   end
 end

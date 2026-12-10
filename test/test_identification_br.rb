@@ -17,7 +17,8 @@ class TestFakerIdentificationBR < Minitest::Test
   def test_cpf
     cpf = @tester.cpf
     verification_digits = @tester.cpf_verification_digits(cpf[0..8])
-    assert(cpf[9..10] == verification_digits.join)
+
+    assert_equal(cpf[9..10], verification_digits.join)
     assert_match(/\A\d{11}\z/, cpf)
   end
 
@@ -28,7 +29,8 @@ class TestFakerIdentificationBR < Minitest::Test
   def test_cnpj
     cnpj = @tester.cnpj
     verification_digits = @tester.cnpj_verification_digits(cnpj[0..11])
-    assert(cnpj[12..13] == verification_digits.join)
+
+    assert_equal(cnpj[12..13], verification_digits.join)
     assert_match(/\A\d{14}\z/, cnpj)
   end
 

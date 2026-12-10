@@ -7,7 +7,8 @@ class TestUniqueUtils < Minitest::Test
     unique_object = FFaker::UniqueUtils.new(FFaker::Name, 10_000)
 
     result = [unique_object.name, unique_object.name]
-    assert_operator(result[0], :!=, result[1])
+
+    refute_equal(result[0], result[1])
   end
 
   def test_returns_error_when_retries_exceeded

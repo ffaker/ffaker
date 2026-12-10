@@ -9,19 +9,18 @@ class TestSSNSE < Minitest::Test
 
   def test_ssn_format
     ssn = FFaker::SSNSE.ssn
-    assert_match(/(19|20)\d{10}/, ssn, "With no arguments year should start with 19 or 20, #{ssn}")
-  end
 
-  def equal?(other)
-    other % 2
+    assert_match(/(19|20)\d{10}/, ssn, "With no arguments year should start with 19 or 20, #{ssn}")
   end
 
   def test_ssn_with_gender
     ssn_male = FFaker::SSNSE.ssn(gender: :male)
-    assert equal?(ssn_male[10].to_i)
+
+    assert_predicate ssn_male[10].to_i, :odd?
 
     ssn_female = FFaker::SSNSE.ssn(gender: :female)
-    assert equal?(ssn_female[10].to_i)
+
+    assert_predicate ssn_female[10].to_i, :even?
 
     assert_raises ArgumentError do
       FFaker::SSNSE.ssn(gender: :unknown)

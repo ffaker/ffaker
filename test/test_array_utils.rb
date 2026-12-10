@@ -11,16 +11,18 @@ class TestArrayUtils < Minitest::Test
   end
 
   def test_provides_a_way_of_freezing_the_elements_and_itself
-    assert @array.respond_to?(:freeze_all)
+    assert_respond_to @array, :freeze_all
     @array.freeze_all
-    assert @array.frozen?
-    @array.each { |e| assert e.frozen? }
+
+    assert_predicate @array, :frozen?
+    @array.each { |e| assert_predicate e, :frozen? }
   end
 
   def test_provides_a_way_of_getting_a_random_element
     set = Set.new
     1000.times { set << @array.sample }
-    assert set == @elems
+
+    assert_equal set, @elems
   end
 
   def test_provides_a_way_of_getting_n_random_elements
@@ -29,9 +31,10 @@ class TestArrayUtils < Minitest::Test
     1.upto(3) do |n|
       1000.times do
         new_arr = @array.sample(n)
+
         assert_equal n, new_arr.length
         new_arr.each do |e|
-          assert @elems.include? e
+          assert_includes @elems, e
         end
       end
     end
@@ -44,11 +47,12 @@ class TestArrayUtils < Minitest::Test
 
     1000.times do
       new_arr = @array.shuffle
-      assert new_arr.to_set == @elems
+
+      assert_equal new_arr.to_set, @elems
       different_arrangements += 1 if new_arr != @array
     end
 
-    assert different_arrangements.positive?
+    assert_predicate different_arrangements, :positive?
   end
 
   def test_self_random_pick_is_deterministic

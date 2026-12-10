@@ -28,6 +28,7 @@ class TestNameVN < Minitest::Test
 
   def test_name
     (middle_name, first_name, last_name) = @tester.name.split
+
     assert_includes @tester::FIRST_NAMES, first_name
     assert_includes @tester::MIDDLE_NAMES, middle_name
     assert_includes @tester::LAST_NAMES, last_name
@@ -35,6 +36,7 @@ class TestNameVN < Minitest::Test
 
   def test_last_first
     (last_name, middle_name, first_name) = @tester.last_first.split
+
     assert_includes @tester::FIRST_NAMES, first_name
     assert_includes @tester::MIDDLE_NAMES, middle_name
     assert_includes @tester::LAST_NAMES, last_name

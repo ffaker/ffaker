@@ -15,23 +15,24 @@ class TestAddressBR < Minitest::Test
   end
 
   def test_state
-    assert FFaker::AddressBR::STATE.include?(FFaker::AddressBR.state)
+    assert_includes FFaker::AddressBR::STATE, FFaker::AddressBR.state
   end
 
   def test_state_abbr
-    assert FFaker::AddressBR::STATE_ABBR.include?(FFaker::AddressBR.state_abbr)
+    assert_includes FFaker::AddressBR::STATE_ABBR, FFaker::AddressBR.state_abbr
   end
 
   def test_city
-    assert FFaker::AddressBR::CITY.include?(FFaker::AddressBR.city)
+    assert_includes FFaker::AddressBR::CITY, FFaker::AddressBR.city
   end
 
   def test_street_prefix
-    assert FFaker::AddressBR::STREET_PREFIX.include?(FFaker::AddressBR.street_prefix)
+    assert_includes FFaker::AddressBR::STREET_PREFIX, FFaker::AddressBR.street_prefix
   end
 
   def test_street
     prefixes = FFaker::AddressBR::STREET_PREFIX
+
     assert_match(/\A(#{prefixes.join('|')})(?: [\p{Alpha}-]+)+\z/, FFaker::AddressBR.street)
   end
 
@@ -41,7 +42,8 @@ class TestAddressBR < Minitest::Test
 
   def test_neighborhood
     neighborhood_prefix = FFaker::AddressBR.neighborhood.split.first
-    assert FFaker::AddressBR::NEIGHBORHOOD_PREFIXES.include?(neighborhood_prefix)
+
+    assert_includes FFaker::AddressBR::NEIGHBORHOOD_PREFIXES, neighborhood_prefix
   end
 
   def test_full_address

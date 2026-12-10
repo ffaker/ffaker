@@ -16,12 +16,14 @@ class TestFakerNameCS < Minitest::Test
 
   def test_name
     @words = @tester.name.split
+
     assert_includes([2, 3, 4], @words.size)
   end
 
   def test_name_sex
     @words = @tester.name.split
     @words = @words[1..2] if @words.size > 2
+
     assert same_sex?(@words)
   end
 
@@ -47,6 +49,7 @@ class TestFakerNameCS < Minitest::Test
       names << @tester.last_name
       names << @tester.first_name
     end
+
     assert same_sex?(names)
   end
 
@@ -56,6 +59,7 @@ class TestFakerNameCS < Minitest::Test
       names << @tester.last_name
       names << @tester.first_name
     end
+
     assert same_sex?(names, :male)
   end
 
