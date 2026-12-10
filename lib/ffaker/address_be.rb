@@ -8,6 +8,7 @@ module FFaker
     extend self
 
     STREET_NBR_FORMATS = ['##', '#', '#a', '#b', '###'].freeze
+    APPARTMENT_NUMBER_FORMATS = ['#', '##'].freeze
 
     def postal_code
       FFaker::String.from_regexp(/[1-9]\d{3}/)
@@ -24,7 +25,7 @@ module FFaker
 
     def street_address(include_secondary = false)
       str = "#{street_name} #{building_number}"
-      include_secondary ? "#{str}, #{appartment_number}" : str
+      include_secondary ? "#{str} bus #{appartment_number}" : str
     end
 
     def street_suffix
@@ -40,6 +41,10 @@ module FFaker
 
     def building_number
       FFaker.numerify(fetch_sample(STREET_NBR_FORMATS))
+    end
+
+    def appartment_number
+      FFaker.numerify(fetch_sample(APPARTMENT_NUMBER_FORMATS))
     end
 
     def city
