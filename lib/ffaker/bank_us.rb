@@ -6,6 +6,8 @@ module FFaker
     extend self
 
     ROUTING_NUMBER_PREFIXES = [*'00'..'12', *'21'..'32', *'61'..'72', '80'].freeze
+    ROUTING_NUMBER_WEIGHTS = [7, 3, 9, 7, 3, 9, 7, 3].freeze
+    private_constant :ROUTING_NUMBER_WEIGHTS
 
     def account_number(min_digits: 9, max_digits: 17)
       FFaker.numerify('#' * rand(min_digits..max_digits))
@@ -26,12 +28,7 @@ module FFaker
       # This leverages the `Modules 10, Straight Summation` used for routing_numbers
       # See http://www.sxlist.com/techref/ecommerce/bank/routingnumber/index.htm
       # for more details
-      num_array = num_string.chars.map(&:to_i)
-      (
-        (7 * (num_array[0] + num_array[3] + num_array[6])) +
-          (3 * (num_array[1] + num_array[4] + num_array[7])) +
-          (9 * (num_array[2] + num_array[5]))
-      ) % 10
+      num_string.chars.zip(ROUTING_NUMBER_WEIGHTS).sum { |digit, weight| digit.to_i * weight } % 10
     end
   end
 end

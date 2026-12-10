@@ -7,6 +7,10 @@ module FFaker
     extend ModuleUtils
     extend self
 
+    PESEL_WEIGHTS = [9, 7, 3, 1, 9, 7, 3, 1, 9, 7].freeze
+    IDENTITY_CARD_WEIGHTS = [7, 3, 1, 7, 3, 1, 7, 3].freeze
+    private_constant :PESEL_WEIGHTS, :IDENTITY_CARD_WEIGHTS
+
     # Polish national identification number
     # https://en.wikipedia.org/wiki/PESEL
     def pesel
@@ -63,15 +67,16 @@ module FFaker
     end
 
     def pesel_checksum(date, serial_number)
-      pesel_digits = "#{date}#{serial_number}".chars.map(&:to_i)
-      a, b, c, d, e, f, g, h, i, j = pesel_digits
-      ((a * 9) + (b * 7) + (c * 3) + d + (e * 9) + (f * 7) + (g * 3) + h + (i * 9) + (j * 7)) % 10
+      weighted_sum("#{date}#{serial_number}".chars.map(&:to_i), PESEL_WEIGHTS) % 10
     end
 
     def identity_card_checksum(letter_part, number_part)
-      a, b, c = letter_part.codepoints.map { |codepoints| codepoints - 55 }
-      d, e, f, g, h = number_part.chars.map(&:to_i)
-      ((a * 7) + (b * 3) + c + (7 * d) + (3 * e) + f + (7 * g) + (3 * h)) % 10
+      letter_values = letter_part.codepoints.map { |codepoint| codepoint - 55 }
+      weighted_sum(letter_values + number_part.chars.map(&:to_i), IDENTITY_CARD_WEIGHTS) % 10
+    end
+
+    def weighted_sum(values, weights)
+      values.zip(weights).sum { |value, weight| value * weight }
     end
   end
 end
