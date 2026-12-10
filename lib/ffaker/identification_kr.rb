@@ -16,10 +16,14 @@ module FFaker
       birth = fetch_sample(::Date.new(1970, 1, 1)..::Date.new(1999, 12, 31)).strftime('%y%m%d')
       sex = fetch_sample([1, 2])
       loc = FFaker.numerify("#{fetch_sample(Array('00'..'95'))}###")
-      digits = "#{birth}#{sex}#{loc}".chars.map(&:to_i)
-      sum = digits.zip(RRN_CHECKSUM_WEIGHTS).sum { |digit, weight| digit * weight }
-      checksum = (11 - (sum % 11)) % 10
-      "#{birth}-#{sex}#{loc}#{checksum}"
+      "#{birth}-#{sex}#{loc}#{rrn_check_digit("#{birth}#{sex}#{loc}")}"
+    end
+
+    private
+
+    def rrn_check_digit(number)
+      sum = number.chars.map(&:to_i).zip(RRN_CHECKSUM_WEIGHTS).sum { |digit, weight| digit * weight }
+      (11 - (sum % 11)) % 10
     end
   end
 end

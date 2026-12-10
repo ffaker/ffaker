@@ -48,13 +48,17 @@ module FFaker
     ].freeze
 
     def boxed_coords(upper_left, lower_right)
-      latitude_range = [upper_left[0], lower_right[0]].sort
-      longitude_range = [upper_left[1], lower_right[1]].sort
-
-      latitude = latitude_range[0] + (rand * (latitude_range[1] - latitude_range[0]))
-      longitude = longitude_range[0] + (rand * (longitude_range[1] - longitude_range[0]))
+      latitude = random_between(upper_left[0], lower_right[0])
+      longitude = random_between(upper_left[1], lower_right[1])
 
       [latitude, longitude]
+    end
+
+    private
+
+    def random_between(edge_a, edge_b)
+      low, high = [edge_a, edge_b].sort
+      low + (rand * (high - low))
     end
   end
 end

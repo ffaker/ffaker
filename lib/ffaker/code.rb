@@ -8,18 +8,7 @@ module FFaker
     def npi(legacy: false)
       max = legacy ? 299_999_999 : 999_999_999
       base_npi = rand(100_000_000..max).to_s
-
-      summed_digits = base_npi
-                      .chars
-                      .each_with_index
-                      .map { |n, i| (i.even? ? n.to_i * 2 : n).to_s }
-                      .join
-                      .chars
-                      .inject(0) { |sum, digit| sum + digit.to_i }
-
-      npi_checksum = (10 - ((24 + summed_digits) % 10)).to_s[-1]
-
-      base_npi + npi_checksum
+      base_npi + npi_check_digit(base_npi)
     end
 
     def ean
@@ -32,6 +21,15 @@ module FFaker
       nearest_multiple_of_ten += 10 if nearest_multiple_of_ten < sum
 
       "#{ean}#{nearest_multiple_of_ten - sum}"
+    end
+
+    private
+
+    def npi_check_digit(base_npi)
+      summed_digits = base_npi.chars.each_with_index
+                              .map { |n, i| (i.even? ? n.to_i * 2 : n).to_s }
+                              .join.chars.sum(&:to_i)
+      (10 - ((24 + summed_digits) % 10)).to_s[-1]
     end
   end
 end

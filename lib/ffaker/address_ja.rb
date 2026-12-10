@@ -11,33 +11,21 @@ module FFaker
     LAND_NUMBER_FORMATS = ['#丁目#番#号', '###'].freeze
 
     def address
-      fetch_sample([
-                     "#{postal_code} #{prefecture}#{city}#{street}#{land_number}",
-                     "#{postal_code} #{prefecture}#{county}#{street}#{land_number}",
-                     "#{postal_code} #{prefecture}#{designated_city}#{ward}#{street}#{land_number}",
-                     "#{postal_code} 東京都#{tokyo_ward}#{street}#{land_number}"
-                   ])
+      fetch_sample([city_line, county_line, designated_city_line, tokyo_ward_line])
     end
 
     def other_address
-      fetch_sample([
-                     "#{postal_code} #{prefecture}#{city}#{street}#{land_number}",
-                     "#{postal_code} #{prefecture}#{county}#{street}#{land_number}"
-                   ])
+      fetch_sample([city_line, county_line])
     end
 
+    # 愛知県名古屋市中区錦3丁目24番4号
     def designated_city_address
-      fetch_sample([
-                     # 愛知県名古屋市中区錦3丁目24番4号
-                     "#{postal_code} #{prefecture}#{designated_city}#{ward}#{street}#{land_number}"
-                   ])
+      fetch_sample([designated_city_line])
     end
 
+    # 東京都千代田区永田町2丁目2番1号
     def tokyo_ward_address
-      fetch_sample([
-                     # 東京都千代田区永田町2丁目2番1号
-                     "#{postal_code} 東京都#{tokyo_ward}#{street}#{land_number}"
-                   ])
+      fetch_sample([tokyo_ward_line])
     end
 
     def postal_code
@@ -78,6 +66,24 @@ module FFaker
 
     def prefecture
       fetch_sample(PREFECTURE)
+    end
+
+    private
+
+    def city_line
+      "#{postal_code} #{prefecture}#{city}#{street}#{land_number}"
+    end
+
+    def county_line
+      "#{postal_code} #{prefecture}#{county}#{street}#{land_number}"
+    end
+
+    def designated_city_line
+      "#{postal_code} #{prefecture}#{designated_city}#{ward}#{street}#{land_number}"
+    end
+
+    def tokyo_ward_line
+      "#{postal_code} 東京都#{tokyo_ward}#{street}#{land_number}"
     end
   end
 end

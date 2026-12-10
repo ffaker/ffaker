@@ -31,14 +31,12 @@ module FFaker
 
     def generate_range(tokens)
       result = []
-      while tokens.any?
+      until tokens.empty?
         token = tokens.shift
         if token == DASH && tokens.first && result.last
           result += Array(result.pop..tokens.shift)
-        elsif token == BACKSLASH
-          result << special(tokens.shift)
         else
-          result << token
+          result << (token == BACKSLASH ? special(tokens.shift) : token)
         end
       end
       result
@@ -84,14 +82,17 @@ module FFaker
       when /\w/
         @last_token = [token]
         token
-      when BACKSLASH
-        token = tokens.shift
-        @last_token = ['\\', token]
-        special(token)
+      when BACKSLASH then generate_escape(tokens)
       when '[' then generate_set(tokens)
       else
         token
       end
+    end
+
+    def generate_escape(tokens)
+      token = tokens.shift
+      @last_token = ['\\', token]
+      special(token)
     end
 
     def generate_set(tokens)

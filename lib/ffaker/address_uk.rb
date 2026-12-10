@@ -49,19 +49,23 @@ module FFaker
       id = rand(0..9)
 
       format = fetch_sample(POSTCODE_OUTWARD_FORMATS)
-      # District letter depends on format: A9A uses POSTCODE_DISTRICT_LETTERS_A9A,
-      # AA9A uses POSTCODE_DISTRICT_LETTERS_AA9A. We pass from DISTRICT_LETTERS_AA9A
-      # as default; it is ignored for non-district-letter formats.
-      dl = if format == POSTCODE_OUTWARD_FORMATS[2]
-             fetch_sample(POSTCODE_DISTRICT_LETTERS_A9A)
-           else
-             fetch_sample(POSTCODE_DISTRICT_LETTERS_AA9A)
-           end
-
-      outward = format.call(a1, a2, d1, d2, dl)
+      outward = format.call(a1, a2, d1, d2, postcode_district_letter(format))
       inward = "#{id}#{fetch_sample(POSTCODE_INWARD_LETTERS)}#{fetch_sample(POSTCODE_INWARD_LETTERS)}"
 
       "#{outward} #{inward}"
+    end
+
+    private
+
+    # District letter depends on format: A9A uses POSTCODE_DISTRICT_LETTERS_A9A,
+    # everything else draws from POSTCODE_DISTRICT_LETTERS_AA9A. It is ignored by
+    # formats without a district letter, but always drawn to keep the RNG sequence.
+    def postcode_district_letter(format)
+      if format == POSTCODE_OUTWARD_FORMATS[2]
+        fetch_sample(POSTCODE_DISTRICT_LETTERS_A9A)
+      else
+        fetch_sample(POSTCODE_DISTRICT_LETTERS_AA9A)
+      end
     end
   end
 end

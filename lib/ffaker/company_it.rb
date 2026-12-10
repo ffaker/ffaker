@@ -31,15 +31,17 @@ module FFaker
       matricola = Array.new(7) { rand(0..9) }
       office_code = fetch_sample(PIVA_OFFICE_CODES)
       base = matricola + office_code.chars.map(&:to_i)
+      (base << piva_control_digit(base)).join
+    end
 
-      # Thanks https://stackoverflow.com/a/9189731/1627766
+    private
+
+    # Thanks https://stackoverflow.com/a/9189731/1627766
+    def piva_control_digit(base)
       sum = base.reverse.each_slice(2).flat_map do |x, y = 0|
         [(x * 2).divmod(10), y]
       end.flatten.sum
-
-      control_digit = (10 - (sum % 10)) % 10
-
-      (base << control_digit).join
+      (10 - (sum % 10)) % 10
     end
   end
 end

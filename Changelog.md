@@ -1,6 +1,7 @@
 ## development
 
   - Add your change HERE
+  - Fix `NameUA.name` pairing female first names with male patronymics [@marocchino]
   - Fix `IdentificationKR.rrn` using day-month order for the birth date and not requiring `date` [@marocchino]
   - Fix `Bank.iban` rejecting `country_code: "AL"` (Albania was keyed as `AA`) [@marocchino]
   - Fix `IdentificationEC.ci` returning 9 digits when the check digit is 0 [@marocchino]
