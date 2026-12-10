@@ -124,6 +124,7 @@
  * [FFaker::LoremRU](#ffakerloremru)
  * [FFaker::LoremTW](#ffakerloremtw)
  * [FFaker::LoremUA](#ffakerloremua)
+ * [FFaker::Markdown](#ffakermarkdown)
  * [FFaker::Movie](#ffakermovie)
  * [FFaker::Music](#ffakermusic)
  * [FFaker::Name](#ffakername)
@@ -253,7 +254,7 @@
 | `street_name` | Tatyana Parkway, Tabitha Crossing, Chun Park |
 | `street_suffix` | Stream, Greens, Extension |
 | `suburb` | Newcastle, O'Connor, Canberra |
-| `time_zone` | Australia/Melbourne, Australia/Perth, Australia/Darwin |
+| `time_zone` | Australia/Canberra, Australia/Brisbane, Australia/Adelaide |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
@@ -265,17 +266,17 @@
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 4, 4b, 7a |
-| `city` | Mont-de-l'Enclus, Malle, Bütgenbach |
-| `city_prefix` | East, West, North |
-| `city_suffix` | port, haven, mouth |
-| `country` | Switzerland, Iraq, Italy |
-| `country_code` | BL, MG, BO |
-| `neighborhood` | Sunshine-Gardens, Candlewood Country Club, Jupiter South/Abacoa |
-| `postal_code` | 5227, 8664, 1471 |
-| `province` | Liège, Vlaams-Brabant, Luxembourg |
-| `secondary_address` | Suite 655, Suite 428, Apt. 496 |
-| `street_address` | Schillerbaan 6b, Leonorastraat 8b, Rolfstraat 583 |
+| `building_number` | 4b, 7a, 792 |
+| `city` | Gedinne, Oostrozebeke, Bassenge |
+| `city_prefix` | North, Port, East |
+| `city_suffix` | chester, berg, burgh |
+| `country` | Djibouti, Honduras, Ukraine |
+| `country_code` | WF, TH, MC |
+| `neighborhood` | Auburn North, Olmsted Falls Central, East Renton |
+| `postal_code` | 3776, 7404, 8163 |
+| `province` | Luxembourg, Limburg, Liège |
+| `secondary_address` | Suite 554, Apt. 824, Suite 627 |
+| `street_address` | Lubowitzstraat 2a, Deckowstraat 8b, Rolfstraat 583 |
 | `street_name` | Gutmannstraat, Justinestraat, Denesikstraat |
 | `street_suffix` | straat, baan, steenweg |
 | `time_zone` | Europe/Lisbon, Europe/Stockholm, Europe/Athens |
@@ -284,56 +285,56 @@
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
-| `zip_code` | 2947, 6880, 1481 |
+| `zip_code` | 8588, 1048, 2636 |
 
 ## FFaker::AddressBR
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 36276, 673, 992 |
-| `city` | Igarassu, Iguatu, Taboão da Serra |
-| `city_prefix` | Port, Lake, West |
-| `city_suffix` | mouth, shire, fort |
-| `complement` | Fundos, Apartamento 187, Casa Térrea |
-| `country` | Austria, Guatemala, Switzerland |
-| `country_code` | SS, TF, KM |
-| `full_address` | Travessa Adeilton Cavalcante, 71804, Jardim Alírio, Serra, Acre, Brazil, Rua Abrahão Silva Cavalcante, 23342, Jardim Narcisa, Pindamonhangaba, Espírito Santo, Brazil, Travessa Bina Souza, 56115, Parque Candelária, Parnaíba, Paraná, Brazil |
-| `neighborhood` | Parque Neli, Parque Bitenha, Parque Danis |
-| `secondary_address` | Apt. 370, Suite 051, Suite 503 |
-| `state` | Mato Grosso do Sul, Santa Catarina, Amazonas |
-| `state_abbr` | DF, PE, MS |
-| `street` | Rua Abinaldo Reis Batista, Rua Jaime Melo, Avenida Amadeu Moreira da Cunha |
-| `street_address` | 40910 Joeann Light, 34157 Runolfsson Port, 23811 Lucrecia Rue |
-| `street_name` | Demetrice Plaza, Lavinia Junctions, Pasty Mall |
-| `street_prefix` | Alameda, Travessa, Avenida |
-| `street_suffix` | Shoal, Brooks, Islands |
-| `time_zone` | Pacific/Noumea, Asia/Dhaka, Pacific/Fiji |
+| `building_number` | 27606, 73099, 35162 |
+| `city` | Chapecó, Bragança Paulista, Marituba |
+| `city_prefix` | Port, North, New |
+| `city_suffix` | ton, view, mouth |
+| `complement` | Casa Térrea, Fundos, Apartamento 071 |
+| `country` | Denmark, Antarctica, Ecuador |
+| `country_code` | BI, KW, TF |
+| `full_address` | Rua Galdino Farias Braga, 662, Parque Flora, Toledo, Rio de Janeiro, Brazil, Avenida Lia Souza, 56115, Parque Candelária, Parnaíba, Paraná, Brazil, Rua Aureliano Brito Farias, 0305, Jardim Letízia, Belo Horizonte, Mato Grosso do Sul, Brazil |
+| `neighborhood` | Parque Ivone, Vila Zuleica, Jardim Venâncio |
+| `secondary_address` | Suite 574, Suite 488, Apt. 536 |
+| `state` | Mato Grosso do Sul, Bahia, Pernambuco |
+| `state_abbr` | MA, PI, AC |
+| `street` | Alameda Thiago Reis Franco, Travessa Cacildo da Cunha, Rua Ismael Vieira Nascimento |
+| `street_address` | 111 Lucrecia Rue, 1129 Rohan Views, 96559 Hoeger Summit |
+| `street_name` | Koepp Rapid, Nichol Pike, Langosh Alley |
+| `street_prefix` | Rua, Alameda, Avenida |
+| `street_suffix` | Mission, Neck, Ways |
+| `time_zone` | Europe/Tallinn, America/Godthab, Pacific/Midway |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
-| `zip_code` | 83207-652, 31560-160, 71920-582 |
+| `zip_code` | 92058-218, 32301-109, 36586-687 |
 
 ## FFaker::AddressCA
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 8323, 110, 3658 |
-| `city` | Nanaimo, Rouyn-Noranda, Maple Ridge |
-| `city_prefix` | North, South, West |
-| `city_suffix` | fort, berg, side |
-| `country` | Saint Barthélemy, Mayotte, Uzbekistan |
-| `country_code` | GB, DJ, CA |
-| `neighborhood` | South of Bell Road, Candlewood Country Club, South of Lake Shore Blvd |
-| `postal_code` | G9C 5T4, B5S 1E1, L0X 1E7 |
-| `province` | Nunavut, Newfoundland and Labrador, British Columbia |
-| `province_abbr` | NT, SK, BC |
-| `secondary_address` | Suite 323, Suite 032, Suite 943 |
-| `street_address` | 48701 Lebsack Branch, 207 Swaniawski Hollow, 06059 Leoma Mount |
-| `street_name` | Myrtis Unions, Tracie Extensions, Cartwright Mill |
-| `street_suffix` | Port, Rest, Shoal |
-| `time_zone` | Asia/Kabul, Pacific/Fiji, America/Chicago |
+| `building_number` | 46187, 5242, 95417 |
+| `city` | Bécancour, La Tuque, North Vancouver |
+| `city_prefix` | Lake, East, New |
+| `city_suffix` | view, haven, ville |
+| `country` | Ecuador, Brunei Darussalam, Anguilla |
+| `country_code` | AT, YT, TH |
+| `neighborhood` | East of Telegraph Road, Greater Las Vegas National, White Oak South of Columbia Pike |
+| `postal_code` | P2Y 3E3, A7V 9C4, C8N 7G0 |
+| `province` | Nova Scotia, Prince Edward Island, Saskatchewan |
+| `province_abbr` | PE, NL, NT |
+| `secondary_address` | Apt. 760, Apt. 059, Suite 154 |
+| `street_address` | 3499 Wiza Port, 651 Iris Plains, 11234 Keturah Parks |
+| `street_name` | Kenda Green, Edie Grove, Tabetha Garden |
+| `street_suffix` | Ridges, Branch, Shores |
+| `time_zone` | Pacific/Fakaofo, Asia/Kabul, America/Lima |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
@@ -345,20 +346,20 @@
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 1082, 6501, 90730 |
-| `canton_abbr` | BS, AR, SZ |
-| `city` | New Abigailtown, East Aleshia, Devonaborough |
-| `city_prefix` | West, New, East |
-| `city_suffix` | mouth, burgh, port |
-| `country` | Lao People's Democratic Republic, Faroe Islands, Tunisia |
-| `country_code` | RE, CK, AO |
-| `neighborhood` | Sagaponack Seaside, North Norridge, South of Lake Ave |
-| `postal_code` | 4020, 6017, 6938 |
-| `secondary_address` | Apt. 781, Suite 237, Apt. 747 |
-| `street_address` | 991 Britney Corner, 64051 Mabel Shores, 897 Lanell Manors |
-| `street_name` | Vince Path, Cletus Heights, Gutkowski Island |
-| `street_suffix` | Pines, Ways, Forges |
-| `time_zone` | America/Regina, Pacific/Tongatapu, Asia/Jerusalem |
+| `building_number` | 44671, 402, 601 |
+| `canton_abbr` | VS, FR, JU |
+| `city` | South Yoshiko, Port Casieview, East Bobetteshire |
+| `city_prefix` | South, Port, Lake |
+| `city_suffix` | chester, mouth, bury |
+| `country` | China, Burundi, Pakistan |
+| `country_code` | GP, KY, US |
+| `neighborhood` | Gates Mills North, Ladue South, Murray Hill |
+| `postal_code` | 8564, 0515, 2989 |
+| `secondary_address` | Apt. 795, Suite 038, Apt. 807 |
+| `street_address` | 4123 Janell Points, 991 Tana Brooks, 545 Amira Court |
+| `street_name` | Tarah Place, Collier Rue, Emmerich Centers |
+| `street_suffix` | Groves, Landing, Glen |
+| `time_zone` | Etc/UTC, Asia/Tokyo, America/Bogota |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
@@ -370,21 +371,21 @@
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 7371, 8546, 196 |
-| `canton` | Freiburg, Solothurn, Appenzell Ausserrhoden |
-| `canton_abbr` | SZ, VD, AR |
-| `city` | Chasburgh, New Amina, Murphyview |
-| `city_prefix` | New, Lake, West |
-| `city_suffix` | fort, furt, mouth |
-| `country` | Aruba, Puerto Rico, Jamaica |
-| `country_code` | CF, AM, UZ |
-| `neighborhood` | Pennypack, North East Irwindale, Seven Hills Area |
-| `postal_code` | 6158, 2086, 7852 |
-| `secondary_address` | Apt. 475, Apt. 735, Suite 202 |
-| `street_address` | 7880 Ned Lodge, 597 Grant Shoals, 037 Rima Crest |
-| `street_name` | Ramiro Ports, Maria Cape, Zieme Fork |
-| `street_suffix` | Lights, Squares, Plain |
-| `time_zone` | Europe/Paris, Etc/UTC, America/Regina |
+| `building_number` | 615, 82086, 78524 |
+| `canton` | Wallis, Basel-Stadt, Genf |
+| `canton_abbr` | BE, NE, UR |
+| `city` | Connellytown, Suellenfurt, Medhurstmouth |
+| `city_prefix` | Port, Lake, North |
+| `city_suffix` | town, ton, bury |
+| `country` | Sint Maarten (dutch Part), Mali, Mozambique |
+| `country_code` | AM, GF, TO |
+| `neighborhood` | White Plains Central, Sagaponack Seaside, Bridesburg |
+| `postal_code` | 6951, 2878, 8002 |
+| `secondary_address` | Suite 528, Suite 513, Apt. 708 |
+| `street_address` | 48534 Gorczany Causeway, 113 Schinner Spur, 3780 Jennefer Island |
+| `street_name` | Hammes Harbor, Fonda Mills, Joya Pines |
+| `street_suffix` | Tunnel, Lakes, Falls |
+| `time_zone` | Asia/Baku, Australia/Perth, Asia/Magadan |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
@@ -396,21 +397,21 @@
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 5198, 1502, 4327 |
-| `canton` | Jura, Argovie, Berne |
-| `canton_abbr` | AR, FR, SH |
-| `city` | Kunzefurt, South Dannielle, East Silvaland |
-| `city_prefix` | West, Port, New |
-| `city_suffix` | side, berg, town |
-| `country` | Bahamas, Greenland, United Arab Emirates |
-| `country_code` | ZW, IE, MY |
-| `neighborhood` | Pound Ridge East, Olmsted Falls Central, Ocean Parkway South |
-| `postal_code` | 2241, 7978, 2780 |
-| `secondary_address` | Suite 117, Suite 266, Apt. 616 |
-| `street_address` | 747 Beier Station, 4548 Carroll Radial, 2671 Ruthe Walk |
-| `street_name` | Nicol Grove, Berta Gateway, Ortiz Lights |
-| `street_suffix` | Land, Underpass, Alley |
-| `time_zone` | Europe/Amsterdam, Australia/Brisbane, America/Juneau |
+| `building_number` | 278, 0117, 66616 |
+| `canton` | Vaud, Bâle-Ville, Thurgovie |
+| `canton_abbr` | VS, TI, AI |
+| `city` | Johnsberg, New Tatiana, Christianafort |
+| `city_prefix` | North, East, West |
+| `city_suffix` | bury, ton, land |
+| `country` | Saint Martin (french Part), Maldives, Svalbard and Jan Mayen |
+| `country_code` | GY, GQ, TD |
+| `neighborhood` | Rockville East of Hungerford Dr, phoenix, River Heights |
+| `postal_code` | 9033, 6308, 5368 |
+| `secondary_address` | Suite 522, Apt. 635, Suite 701 |
+| `street_address` | 62422 Gracia Motorway, 5211 Denesik Pike, 2412 Rau Estates |
+| `street_name` | Bernadine Walks, Gorczany Station, Kling Roads |
+| `street_suffix` | Street, Freeway, Viaduct |
+| `time_zone` | America/Argentina/Buenos_Aires, Atlantic/South_Georgia, Europe/Paris |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
@@ -422,21 +423,21 @@
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 75989, 4060, 8544 |
-| `canton` | Giura, Friburgo, Svitto |
-| `canton_abbr` | AI, FR, LU |
-| `city` | Nolanhaven, Shanikafurt, Franceberg |
-| `city_prefix` | East, Port, North |
-| `city_suffix` | shire, side, haven |
-| `country` | Egypt, Austria, Turkmenistan |
-| `country_code` | PE, PK, TJ |
-| `neighborhood` | Mott Haven/Port Morris, East Renton, Northwoods West |
-| `postal_code` | 1804, 3482, 2861 |
-| `secondary_address` | Suite 044, Suite 432, Apt. 589 |
-| `street_address` | 25728 Dexter Courts, 6764 Emmerich Lakes, 81434 Stiedemann Neck |
-| `street_name` | Tonie Spurs, Kohler Lake, Zemlak Bridge |
-| `street_suffix` | Stravenue, Meadow, Lane |
-| `time_zone` | America/La_Paz, Europe/Dublin, America/Chicago |
+| `building_number` | 58925, 7287, 5369 |
+| `canton` | Vallese, Basilea Città, Nidvaldo |
+| `canton_abbr` | FR, GE, TI |
+| `city` | Rinaberg, West Charolettechester, Natalieberg |
+| `city_prefix` | Port, Lake, South |
+| `city_suffix` | berg, mouth, haven |
+| `country` | Taiwan, Province of China, Saint Helena, Ascension and Tristan Da Cunha, New Zealand |
+| `country_code` | LY, TH, ZA |
+| `neighborhood` | Sagaponack Seaside, East Renton, Babylon Bayside |
+| `postal_code` | 3826, 4660, 8946 |
+| `secondary_address` | Suite 670, Apt. 590, Suite 708 |
+| `street_address` | 96073 Schmitt Lock, 1181 Kathey Tunnel, 82214 Vania Cliff |
+| `street_name` | Cheyenne Ports, Minda Viaduct, Steuber Springs |
+| `street_suffix` | Oval, Avenue, Circle |
+| `time_zone` | America/Chicago, Europe/Ljubljana, Asia/Yerevan |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
@@ -448,99 +449,99 @@
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 66590, 2906, 38766 |
-| `city` | Nyrup, Gjerlev J, Gråsten |
-| `city_prefix` | South, Port, Lake |
-| `city_suffix` | chester, borough, burgh |
-| `country` | Colombia, Kenya, India |
-| `country_code` | CX, TL, TN |
-| `full_address` | Mosevænget 38 6767 Brande Nordjylland DANMARK, Pilevej 34 4476 Hjallerup Hovedstaden DANMARK, Egholmsvej 20 4317 Fur Midtjylland DANMARK |
-| `kommune` | Rødovre, Ishøj, Egedal |
-| `neighborhood` | River Heights, Summerlin North, Greater Las Vegas National |
-| `post_nr` | 9685, 1591, 0281 |
-| `region` | Sjælland, Syddanmark, Midtjylland |
-| `secondary_address` | Apt. 563, Suite 637, Apt. 687 |
-| `state` | Jammerbugt, Rødovre, Aabenraa |
-| `street_address` | Vesterby Torv 92, Højsdal 83, Pilevej 46 |
-| `street_name` | Brydetoften, Valmuens Kvarter, Tjørnekrattet |
-| `street_suffix` | Plains, Spurs, Corner |
-| `time_zone` | Atlantic/South_Georgia, Europe/Budapest, Europe/Helsinki |
+| `building_number` | 69296, 515, 1028 |
+| `city` | Bøvlingbjerg, Kværndrup, Suldrup |
+| `city_prefix` | West, Lake, Port |
+| `city_suffix` | ville, burgh, borough |
+| `country` | Djibouti, Kenya, Zambia |
+| `country_code` | SY, MA, CU |
+| `full_address` | Skåne Boulevard 39 2015 Randers NØ Midtjylland DANMARK, Pilevej 46 6805 Vejen Hovedstaden DANMARK, Holmenevej 91 2019 Hadsund Nordjylland DANMARK |
+| `kommune` | Tønder, Morsø, Sorø |
+| `neighborhood` | Brentwood Central, East of Telegraph Road, Pound Ridge East |
+| `post_nr` | 9932, 0228, 6690 |
+| `region` | Hovedstaden, Midtjylland, Nordjylland |
+| `secondary_address` | Suite 430, Apt. 284, Apt. 895 |
+| `state` | Skive, Bornholm, Rudersdal |
+| `street_address` | Kroppedals Alle 4, Rønnevej 27, Hammershøjvej 24 |
+| `street_name` | Bøgevej, Rønnevej, Bakkekær |
+| `street_suffix` | Island, Orchard, Dam |
+| `time_zone` | Asia/Kuwait, Asia/Muscat, Europe/Zagreb |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
-| `zip_code` | 0428, 4289, 5967 |
+| `zip_code` | 0588, 0683, 2363 |
 
 ## FFaker::AddressDE
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 17044, 698, 513 |
-| `city` | Heimsheim, Tann, Siegen |
-| `city_prefix` | North, South, Port |
-| `city_suffix` | mouth, borough, haven |
-| `country` | Tajikistan, Nicaragua, Nauru |
-| `country_code` | US, HR, DO |
-| `neighborhood` | Pennypack, East of Telegraph Road, Sunshine-Gardens |
-| `secondary_address` | Suite 004, Suite 764, Apt. 732 |
-| `state` | Nordrhein-Westfalen, Sachsen-Anhalt, Thueringen |
-| `street_address` | Corinnestr. 154, Michelinastr. 9, Fritschstr. 189 |
-| `street_name` | Ullrichstr., Darylweg, Willmsweg |
-| `street_suffix` | River, Ridges, Bypass |
-| `time_zone` | America/New_York, America/Indiana/Indianapolis, Asia/Taipei |
+| `building_number` | 8323, 95302, 8743 |
+| `city` | Geisingen, Werne, Gernrode |
+| `city_prefix` | New, South, West |
+| `city_suffix` | town, shire, stad |
+| `country` | Tajikistan, Bosnia and Herzegovina, Somalia |
+| `country_code` | TJ, BW, SL |
+| `neighborhood` | Pennypack, Candlewood Country Club, Ocean Parkway South |
+| `secondary_address` | Suite 254, Apt. 080, Apt. 609 |
+| `state` | Sachsen, Sachsen-Anhalt, Rheinland-Pfalz |
+| `street_address` | Schmittstr. 31, Hermannstr. 78, Talishastr. 101 |
+| `street_name` | Yolandestr., Emeraldstr., O'Connerstr. |
+| `street_suffix` | Courts, Pine, Orchard |
+| `time_zone` | Europe/Amsterdam, Asia/Tokyo, Australia/Melbourne |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
-| `zip_code` | 66225, 40080, 60943 |
+| `zip_code` | 87734, 80241, 77136 |
 
 ## FFaker::AddressFI
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 48334, 595, 03291 |
-| `city` | Haapavesi, Lapua, Vantaa |
-| `city_prefix` | North, East, New |
-| `city_suffix` | chester, bury, shire |
-| `country` | Kenya, Yemen, Luxembourg |
-| `country_code` | SD, MU, TW |
-| `full_address` | Ratsastajantie 9, 74325 Porvoo, SUOMI, Kujatie 03, 26703 Oulainen, SUOMI, Ypäjänkyläntie 549, 02512 Kauniainen, SUOMI |
-| `neighborhood` | Allegheny West, Mount Kisco West, Sunshine-Gardens |
-| `random_country` | Bhutan, Etelä-Afrikka, Ranska |
-| `secondary_address` | Suite 348, Apt. 241, Suite 713 |
-| `street_address` | Siittolanmäentie 3 a, Aholantie 69, Levänmäentie 1 |
-| `street_name` | Kalkkimäentie, Varsanojantie, Aholantie |
-| `street_nbr` | 4 a, 8 b 2, 0 |
-| `street_suffix` | Drive, Shores, Inlet |
-| `time_zone` | Asia/Karachi, Asia/Urumqi, Atlantic/South_Georgia |
+| `building_number` | 39286, 1177, 02482 |
+| `city` | Mikkeli, Lahti, Uusikaarlepyy |
+| `city_prefix` | Lake, West, East |
+| `city_suffix` | chester, ville, town |
+| `country` | Thailand, Botswana, Pitcairn |
+| `country_code` | JM, NR, GW |
+| `full_address` | Vellinkimäentie 7, 73179 Orivesi, SUOMI, Isokuja 9 b, 57740 Kankaanpää, SUOMI, Forssantie 32, 68856 Haapavesi, SUOMI |
+| `neighborhood` | South of Bell Road, Brentwood Central, East Renton |
+| `random_country` | Viro, Barbados, Bahrain |
+| `secondary_address` | Apt. 959, Suite 363, Apt. 770 |
+| `street_address` | Mäenpääntie 4, Lehtolantie 3, Palikkalantie 104 |
+| `street_name` | Papalintie, Sököpolku, Koskentie |
+| `street_nbr` | 7 a 8, 6 b 0, 3 b |
+| `street_suffix` | Turnpike, Garden, Road |
+| `time_zone` | Pacific/Noumea, Africa/Johannesburg, Europe/Bucharest |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
-| `zip_code` | 71695, 93632, 77094 |
+| `zip_code` | 43326, 17936, 62404 |
 
 ## FFaker::AddressFR
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 9354, 0460, 57866 |
-| `city` | Vitry-sur-Seine, Saint-Germain-en-Laye, Saint-Pierre |
-| `city_prefix` | South, New, Lake |
-| `city_suffix` | haven, berg, borough |
-| `country` | Slovakia, Bahamas, Belarus |
-| `country_code` | BN, SL, NU |
-| `full_address` | 0 rue Gilles Guillaume 2A230 Villefranche-sur-Saône, 70, bd Emmanuelle Grondin 40426 Massy, 14 TER boulevard Nathalie Dumas 97793 Suresnes |
-| `neighborhood` | North East Irwindale, Jamaica Estates/Holliswood, Florissant West |
-| `postal_code` | 32984, 2A281, 97303 |
-| `region` | Franche-Comté, Île-de-France, Basse-Normandie |
-| `secondary_address` | Apt. 642, Apt. 062, Suite 151 |
-| `street_address` | 9 impasse Lorraine Godard, 40 avenue Michel Poirier, 0 boulevard William Leroux |
-| `street_name` | Orn Mountain, Reiko Extension, Lois Park |
-| `street_suffix` | Dam, Tunnel, Freeway |
-| `time_zone` | Pacific/Tongatapu, Europe/Vilnius, Asia/Rangoon |
+| `building_number` | 98462, 153, 393 |
+| `city` | Douai, Athis-Mons, Saint-Denis |
+| `city_prefix` | West, North, Port |
+| `city_suffix` | shire, bury, fort |
+| `country` | Lesotho, Brunei Darussalam, Saint Kitts and Nevis |
+| `country_code` | TZ, EE, BN |
+| `full_address` | 9 impasse Lorraine Godard 2A140 Saint-Joseph, 99, rue Juliette De 2B395 Vénissieux, 3 B, av Victor Blondel, 2B305 Ajaccio |
+| `neighborhood` | Bushwick South, Northwoods West, East Renton |
+| `postal_code` | 2A821, 2A274, 2A172 |
+| `region` | Rhône-Alpes, La Réunion, Bretagne |
+| `secondary_address` | Suite 988, Suite 372, Apt. 204 |
+| `street_address` | 10, rue Susan Carlier, 81, boulevard Jeanne Albert, 80 T, avenue Nathalie Schneider |
+| `street_name` | Matt Key, Allison Bypass, Carol Camp |
+| `street_suffix` | Ferry, Lodge, Greens |
+| `time_zone` | Asia/Rangoon, Asia/Yakutsk, Asia/Almaty |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
@@ -552,275 +553,275 @@
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 38329, 41223, 39907 |
-| `city` | Κιλκίς, Βάρη, Ορεστιάδα |
-| `city_prefix` | North, Port, East |
-| `city_suffix` | ville, port, land |
-| `country` | Svalbard and Jan Mayen, Holy See (Vatican City State), Lao People's Democratic Republic |
-| `country_code` | OM, LY, BH |
-| `neighborhood` | Greater Las Vegas National, Mount Kisco West, Renton West |
-| `region` | Θεσσαλία, Στερεά Ελλάδα, Ήπειρος |
-| `secondary_address` | Apt. 712, Apt. 463, Suite 878 |
-| `street_address` | ["Οδός", "Πάροδος"] Βασιλείου Βουλγαροκτόνου, 451, ["Οδός", "Πάροδος"] Αδριανουπόλεως, 26, ["Οδός", "Πάροδος"] Φωκά Νικηφόρου, 11 |
-| `street_name` | Δωδεκανήσου, Ελλησπόντου, Βελισαρίου |
-| `street_nbr` | 572, 21, 101 |
-| `street_suffix` | Wells, Loaf, Viaduct |
-| `time_zone` | Asia/Urumqi, Asia/Magadan, Europe/Paris |
+| `building_number` | 572, 45399, 2154 |
+| `city` | Καβάλα, Γρεβενά, Σέρρες |
+| `city_prefix` | New, Port, North |
+| `city_suffix` | shire, stad, fort |
+| `country` | Bhutan, Albania, United States |
+| `country_code` | TG, SY, TN |
+| `neighborhood` | Candlewood Country Club, South of Lake Shore Blvd, East Renton |
+| `region` | Ιόνιοι Νήσοι, Πελοπόννησος, Βόρειο Αιγαίο |
+| `secondary_address` | Apt. 880, Suite 666, Suite 787 |
+| `street_address` | Πάροδος Φωκά Νικηφόρου, 1, Οδός Αλεξανδρείας, 353, Οδός Θουκυδίδου, 90 |
+| `street_name` | Μομφερράτου Ιωσήφ, Πάροδος Κυψελών, Δύμης |
+| `street_nbr` | 315, 684, 823 |
+| `street_suffix` | Ways, Haven, Fall |
+| `time_zone` | Europe/Sarajevo, Pacific/Fiji, Asia/Kamchatka |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
-| `zip_code` | 73411, 35390, 90831 |
+| `zip_code` | 57648, 16799, 91394 |
 
 ## FFaker::AddressID
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 2684, 82301, 914 |
-| `city` | Singkawang, Pontianak, Payakumbuh |
-| `city_prefix` | South, New, West |
-| `city_suffix` | mouth, berg, side |
-| `country` | Jordan, Viet Nam, Norfolk Island |
-| `country_code` | SA, MC, NA |
-| `neighborhood` | Summerlin North, Olmsted Falls Central, Sea Ranch Lakes |
-| `secondary_address` | Apt. 105, Suite 062, Apt. 533 |
-| `state` | Kalimantan Tengah, Kalimantan Selatan, Sulawesi Selatan |
-| `state_abbr` | NT, MU, BA |
-| `street` | Jl. Maria Walanda Maramis, No. 11, Jln. Nuku Muhammad Amiruddin, No. 97, Jl. Albertus Sugiyapranata, No. 72 |
-| `street_address` | 48167 Kaci Ranch, 3947 Velvet Skyway, 1465 Angela Curve |
-| `street_name` | Naomi Track, Janella Lock, Heather Turnpike |
+| `building_number` | 7391, 655, 5359 |
+| `city` | Banda, Bontang, Depok |
+| `city_prefix` | South, East, Lake |
+| `city_suffix` | burgh, view, mouth |
+| `country` | Nicaragua, Kazakhstan, San Marino |
+| `country_code` | MS, BG, GT |
+| `neighborhood` | Cleveland Park, Gates Mills North, Sagaponack Seaside |
+| `secondary_address` | Apt. 594, Apt. 314, Apt. 673 |
+| `state` | Sulawesi Tengah, Bangka Belitung, Aceh |
+| `state_abbr` | MU, SA, PB |
+| `street` | Jln. Tan Malaka, No. 6, Jln. Mohammad Yasin, No. 78, Jln. Basuki Rahmat, No. 31 |
+| `street_address` | 75753 Thompson Glens, 3543 Reanna Route, 740 Koss Plains |
+| `street_name` | Zieme Junctions, Lubowitz Haven, Connelly Fords |
 | `street_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for street_prefix |
-| `street_suffix` | Cape, Canyon, Rapids |
-| `time_zone` | Europe/Ljubljana, Europe/Lisbon, Asia/Chongqing |
+| `street_suffix` | Hill, Underpass, Parks |
+| `time_zone` | Asia/Almaty, America/Los_Angeles, America/Bogota |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
-| `zip_code` | 96360, 23669, 82099 |
+| `zip_code` | 05260, 88441, 15105 |
 
 ## FFaker::AddressIN
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 75642, 77761, 950 |
-| `city` | Ahmedabad, Coimbatore, Lucknow |
-| `city_prefix` | Lake, New, North |
-| `city_suffix` | bury, side, furt |
+| `building_number` | 639, 76607, 784 |
+| `city` | Coimbatore, Lucknow, Indore |
+| `city_prefix` | East, West, Port |
+| `city_suffix` | chester, ville, mouth |
 | `country` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for country |
 | `country_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for country_code |
-| `neighborhood` | Sagaponack Seaside, Bronxdale, Cleveland Park |
-| `pincode` | 084268, 901505, 879210 |
-| `secondary_address` | Suite 454, Suite 961, Apt. 683 |
-| `state` | Karnataka, Bihar, Jharkhand |
-| `state_abbr` | ML, KA, RJ |
-| `state_and_union_territory` | Uttar Pradesh, Lakshadweep, Sikkim |
-| `state_and_union_territory_abbr` | UP, DD, KA |
-| `street_address` | 844 Enrique Station, 1058 Runolfsson Valleys, 97660 Jacquie Course |
-| `street_name` | Terry Keys, Sachiko Turnpike, Kathryn Falls |
-| `street_suffix` | Lock, Mall, Canyon |
+| `neighborhood` | Mount Kisco West, Sea Ranch Lakes, Summerlin North |
+| `pincode` | 497745, 286416, 510120 |
+| `secondary_address` | Apt. 353, Suite 401, Suite 235 |
+| `state` | Sikkim, Karnataka, Himachal Pradesh |
+| `state_abbr` | KL, CT, TR |
+| `state_and_union_territory` | Meghalaya, Kerala, Pondicherry |
+| `state_and_union_territory_abbr` | WB, TR, DD |
+| `street_address` | 838 Wyman Passage, 185 Nitzsche Rest, 35741 Kristopher Terrace |
+| `street_name` | Mendy Roads, Greenfelder Creek, Natasha Isle |
+| `street_suffix` | Spurs, View, Green |
 | `time_zone` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for time_zone |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
-| `union_territory` | Andaman and Nicobar Islands, Pondicherry, Chandigarh |
-| `union_territory_abbr` | DN, LK, DD |
+| `union_territory` | Lakshadweep, Delhi, Pondicherry |
+| `union_territory_abbr` | CH, DN, AN |
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
-| `zip_code` | 703099, 083842, 918569 |
+| `zip_code` | 129240, 420917, 171670 |
 
 ## FFaker::AddressIT
 
 | Method | Example |
 | ------ | ------- |
-| `city` | Biella, Benevento, Cuneo |
-| `full_address` | 357, viale Virginia Riccardi 18130 Enna, 78, via Antonio Corti, 91618 Bari, 3-39 via Dr. Vittorio Monachello 05551 Belluno |
-| `postal_code` | 49692, 08611, 81292 |
-| `region` | Abruzzo, Emilia-Romagna, Valle d'Aosta |
-| `street_address` | 9 piazza Sig.na Natale Bertini, 16, via Sig. Caterina Esposito, 32 via Prof. Alfonso Rizzo |
+| `city` | Sud Sardegna, Ravenna, Trento |
+| `full_address` | 93 piazza Federica Morelli, 37066 Livorno, 401 piazza Nicola Patrizi 84037 Monza e Della Brianza, 62 piazzale Sig.na Susanna Adamo 80440 Trapani |
+| `postal_code` | 16258, 26949, 49986 |
+| `region` | Valle d'Aosta, Basilicata, Liguria |
+| `street_address` | 09, via Natalia Rizzo, 8604 piazzale Carolina Patrizi, 8-95 viale Claudia Coppola |
 
 ## FFaker::AddressJA
 
 | Method | Example |
 | ------ | ------- |
-| `address` | 663-4013 千葉県常陸太田市松江市4丁目0番3号, 437-9700 鳥取県長岡京市熱田区名古屋市0丁目7番3号, 034-5283 埼玉県洲本市萩市102 |
-| `building_number` | 6070, 67778, 352 |
-| `city` | ふじみ野市, 勝浦市, 大田原市 |
-| `city_prefix` | South, North, Lake |
-| `city_suffix` | shire, mouth, town |
-| `country` | Ghana, Falkland Islands (Malvinas), Cambodia |
-| `country_code` | TD, ER, PS |
-| `county` | 南都留郡, 名東郡, 下伊那郡 |
-| `designated_city` | 鶴岡市, 飯田市, 高島市 |
-| `designated_city_address` | 039-9447 群馬県岩見沢市平野区北広島市1丁目6番4号, 826-7064 東京都飯塚市保土ヶ谷区高石市081, 360-1813 鹿児島県大田原市美浜区瑞浪市758 |
-| `land_number` | 5丁目5番8号, 9丁目6番5号, 0丁目3番5号 |
-| `neighborhood` | Central Chandler, Jamaica Estates/Holliswood, Auburn North |
-| `other_address` | 311-0804 山形県苫前郡宇治市1丁目5番2号, 761-5262 栃木県大沼郡熊谷市065, 712-7645 群馬県石狩郡大竹市754 |
-| `postal_code` | 777-0510, 914-5781, 542-4744 |
-| `prefecture` | 東京都, 奈良県, 岐阜県 |
-| `secondary_address` | Suite 554, Apt. 109, Apt. 512 |
-| `street` | 取手市, 菊池市, 貝塚市 |
-| `street_address` | 3996 Prohaska Falls, 9796 Phung Route, 96274 Refugio Light |
-| `street_name` | Monnie Path, Clora Locks, Quincy Courts |
-| `street_suffix` | Extensions, Light, Rapid |
-| `time_zone` | Asia/Kamchatka, America/Lima, Asia/Kolkata |
-| `tokyo_ward` | 渋谷区, 新宿区, 葛飾区 |
-| `tokyo_ward_address` | 157-7506 東京都中央区泉南市0丁目2番5号, 875-3310 東京都墨田区魚沼市455, 004-8332 東京都世田谷区袋井市061 |
+| `address` | 437-9700 鳥取県余市郡府中市0丁目7番3号, 706-7778 東京都足立区守山市240, 994-4795 岩手県中新川郡安曇野市4丁目8番2号 |
+| `building_number` | 965, 035, 268 |
+| `city` | 奈良市, 高知市, 吉川市 |
+| `city_prefix` | New, South, North |
+| `city_suffix` | haven, ton, furt |
+| `country` | Isle of Man, Tajikistan, Guam |
+| `country_code` | KN, ME, PH |
+| `county` | 田川郡, 大沼郡, 土佐郡 |
+| `designated_city` | 五泉市, 那須塩原市, 長崎市 |
+| `designated_city_address` | 535-4152 滋賀県弥富市中川区藤井寺市3丁目9番2号, 606-4319 宮崎県能代市中区飯山市152, 628-1430 東京都磐田市宮前区常総市280 |
+| `land_number` | 171, 715, 7丁目6番4号 |
+| `neighborhood` | Renton West, Pound Ridge East, Bushwick South |
+| `other_address` | 781-5424 富山県下北郡取手市4丁目1番5号, 339-9605 京都府安達郡洲本市967, 759-4625 島根県安芸郡富里市157 |
+| `postal_code` | 506-9036, 602-5875, 331-0745 |
+| `prefecture` | 静岡県, 北海道, 兵庫県 |
+| `secondary_address` | Suite 483, Suite 298, Suite 061 |
+| `street` | 北本市, 前橋市, つくばみらい市 |
+| `street_address` | 441 Jast Lights, 3962 Dooley Light, 90984 Morissette Brook |
+| `street_name` | Champlin Crescent, Friesen Ridge, Madeline Square |
+| `street_suffix` | Squares, Wall, Camp |
+| `time_zone` | Asia/Shanghai, Pacific/Tongatapu, America/Halifax |
+| `tokyo_ward` | 板橋区, 渋谷区, 目黒区 |
+| `tokyo_ward_address` | 708-1034 東京都千代田区三鷹市3丁目3番9号, 599-4559 東京都台東区船橋市808, 671-4361 東京都品川区霧島市092 |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
-| `village` | 南阿蘇村, 小菅村, 北相木村 |
-| `ward` | 左京区, 淀川区, 小倉北区 |
+| `village` | 利島村, 小笠原村, 下條村 |
+| `ward` | 中央区, 南区, 垂水区 |
 | `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
 
 ## FFaker::AddressKR
 
 | Method | Example |
 | ------ | ------- |
-| `address_detail` | 청환빌라 436호, 범찬연립, 백범마을 026호 |
-| `borough` | 남구, 영등포구, 중랑구 |
-| `building_name` | 포규연립, 순홍타운, 예지타워 |
-| `city` | 수원시 장안구, 연천군, 수원시 |
-| `land_address` | 전라북도 우종리 807-5, 충청북도 미광동 062, 충청남도 제환리 3591 |
-| `land_number` | 455, 5435, 0941-9 |
-| `metropolitan_city` | 부산광역시, 광주광역시, 서울특별시 |
-| `old_postal_code` | 533-115, 343-153, 008-288 |
-| `postal_code` | 92085, 23920, 33118 |
-| `province` | 충청남도, 전라남도, 경기도 |
-| `road_addess` | 제주특별자치도 영승리 정원8로 (지유동), 인천광역시 도봉구 재훈가, 광주광역시 양천구 동규길 (정완동) |
-| `street` | 성재길, 정열8로, 승학길 |
-| `town` | 지원동, 희오마을, 헌환마을 |
+| `address_detail` | 경백타워 184호, 표묵마을 509호, 재일타운 |
+| `borough` | 종로구, 은평구, 서대문구 |
+| `building_name` | 부창타워, 일원마을, 세찬마을 |
+| `city` | 수원시, 안양시, 김포시 |
+| `land_address` | 인천광역시 광진구 윤상마을 1530, 대전광역시 용산구 화선마을 9203, 인천광역시 서초구 상헌마을 853-3 |
+| `land_number` | 980-3, 982, 163 |
+| `metropolitan_city` | 서울특별시, 울산광역시, 대전광역시 |
+| `old_postal_code` | 104-356, 201-839, 123-941 |
+| `postal_code` | 34545, 15908, 25418 |
+| `province` | 충청북도, 전라남도, 경기도 |
+| `road_addess` | 경기도 이증리 채문거리 (소범동), 제주특별자치도 경태마을 형철로 (운태리), 제주특별자치도 아영동 서진1로 |
+| `street` | 장준7가, 우철9가, 인직가 |
+| `town` | 상민동, 창연동, 필승리 |
 
 ## FFaker::AddressMX
 
 | Method | Example |
 | ------ | ------- |
-| `municipality` | Cumpas, Comondú, Tlalpan |
-| `postal_code` | 33702, 83071, 34138 |
-| `state` | San Luis Potosí, Veracruz, Tabasco |
-| `state_abbr` | MEX, MICH, COAH |
-| `zip_code` | 65237, 52811, 61851 |
+| `municipality` | Mulegé, Compostela, Morelos |
+| `postal_code` | 50515, 68779, 82461 |
+| `state` | Baja California Sur, Hidalgo, Campeche |
+| `state_abbr` | TAMPS, COAH, QRO |
+| `zip_code` | 56485, 74311, 34730 |
 
 ## FFaker::AddressNL
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 658, 38591, 8701 |
-| `city` | Bodegraven, Gaastmeer, Meedhuizen |
-| `city_prefix` | North, Lake, New |
-| `city_suffix` | burgh, ville, chester |
-| `country` | Mongolia, Gambia, Gabon |
-| `country_code` | FJ, SE, NZ |
-| `neighborhood` | Dyker Heights, Cipriani, East of Telegraph Road |
-| `postal_code` | 9930 LL, 3145 QM, 6156 ZP |
-| `province` | Noord-Brabant, Gelderland, Flevoland |
-| `secondary_address` | Apt. 246, Suite 123, Suite 665 |
-| `street_address` | 48574 Stevestraat, 473 Grimesstraat, 958 Colestraat |
-| `street_name` | Morissettestraat, Merlesteeg, Bulahstraat |
-| `street_suffix` | Forks, Groves, Port |
-| `time_zone` | Europe/Belgrade, Australia/Melbourne, Pacific/Fakaofo |
+| `building_number` | 895, 8903, 13495 |
+| `city` | Drempt, Aagtekerke, Nijkerkerveen |
+| `city_prefix` | New, Port, Lake |
+| `city_suffix` | bury, town, haven |
+| `country` | Lithuania, Sint Maarten (dutch Part), Slovenia |
+| `country_code` | CW, PL, PG |
+| `neighborhood` | Seven Hills Area, South of Bell Road, Mott Haven/Port Morris |
+| `postal_code` | 1332 CV, 5839 WC, 5335 UF |
+| `province` | Noord-Holland, Limburg, Utrecht |
+| `secondary_address` | Suite 117, Suite 053, Apt. 401 |
+| `street_address` | 5939 Cruickshankstraat, 749 Kenstraat, 65121 Anboulevard |
+| `street_name` | Indiastraat, Torphystraat, Charlottestraat |
+| `street_suffix` | Parkways, Green, Shores |
+| `time_zone` | Atlantic/Azores, America/Caracas, Africa/Nairobi |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
-| `zip_code` | 7911 MH, 1534 VL, 1115 LJ |
+| `zip_code` | 8253 QE, 3762 ZM, 8456 EW |
 
 ## FFaker::AddressPL
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 4, 191, 107 |
-| `city` | Niemcza, Międzylesie, Przemyśl |
-| `full_address` | al. Chojnicka 53 95-756 Radłów, plac św. Wojciecha 146 21-947 Ryn, ul. Trygława 165 77-273 Sompolno |
-| `postal_code` | 71-905, 80-306, 92-441 |
-| `province` | łódzkie, mazowieckie, podkarpackie |
-| `secondary_number` |  m. 1, /197, /52 |
-| `square` | zaułek Bohaterów Westerplatte, zaułek Konstytucji 3 Maja, zaułek Dworzysko |
-| `square_prefix` | plac, zaułek, bulwar |
-| `state` | warmińsko-mazurskie, świętokrzyskie, podlaskie |
-| `street` | al. św. Katarzyny, ul. Bytomska, al. Kasjopei |
-| `street_address` | bulwar Dworzysko 64, ul. Przytulna 107, al. św. Jerzego 174 |
-| `street_name` | zaułek Artystów, pasaż Pluty, al. Grunwaldzka |
+| `building_number` | 153, 99, 162 |
+| `city` | Karlino, Ośno Lubuskie, Cieszanów |
+| `full_address` | al. Kasztanowa 83 02-839 Tomaszów Lubelski, pasaż Przyjaźni 58 88-439 Jabłonowo Pomorskie, skwer Jana Pawła II 127 53-364 Nowy Tomyśl |
+| `postal_code` | 43-239, 75-708, 27-374 |
+| `province` | podlaskie, opolskie, wielkopolskie |
+| `secondary_number` | /175,  m. 135,  m. 76 |
+| `square` | zaułek Mongolski, bulwar 11 Pułku, zaułek ks. Ryszarda Rajskiego |
+| `square_prefix` | bulwar, plac, skwer |
+| `state` | mazowieckie, lubelskie, lubuskie |
+| `street` | ul. św. Wojciecha, al. Kaskadowa, ul. Głowicka |
+| `street_address` | bulwar Tadeusza Kotarbińskiego 88, ul. Kaszubska 70, al. Kamienna 126 |
+| `street_name` | al. Sobótki, al. Kniewska, ul. Zagrzebska |
 | `street_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for street_prefix |
-| `voivodeship` | warmińsko-mazurskie, podkarpackie, śląskie |
-| `voivodeship_abbr` | SL, LD, WN |
-| `voivodeship_capital_city` | Toruń, Bydgoszcz, Wrocław |
-| `zip_code` | 59-767, 91-224, 43-063 |
+| `voivodeship` | wielkopolskie, świętokrzyskie, opolskie |
+| `voivodeship_abbr` | PM, WP, MA |
+| `voivodeship_capital_city` | Bydgoszcz, Rzeszów, Kraków |
+| `zip_code` | 95-655, 98-196, 93-758 |
 
 ## FFaker::AddressRU
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 63588, 5918, 7676 |
-| `city` | Томск, Комсомольск-на-Амуре, Магнитогорск |
-| `city_prefix` | North, Port, West |
-| `city_suffix` | side, fort, furt |
-| `country` | Zimbabwe, Hungary, Sao Tome and Principe |
-| `country_code` | TZ, ER, LU |
-| `neighborhood` | Kingsbridge Heights, Sagaponack Seaside, Summerlin North |
-| `province` | Тульская область, Чукотский автономный округ, Мурманская область |
-| `secondary_address` | Apt. 478, Apt. 822, Apt. 713 |
-| `street_address` | ул. Колхозная, д. 7, ул. Строительная, д. 657, ул. Заводская, д. 751 |
-| `street_name` | ул. Озерная, ул. Степная, ул. Комсомольская |
-| `street_number` | 869, 6, 5 |
-| `street_suffix` | Passage, Mountain, Lakes |
-| `time_zone` | Asia/Colombo, America/Denver, Asia/Tbilisi |
+| `building_number` | 4331, 046, 0037 |
+| `city` | Нижний Тагил, Тамбов, Улан-Удэ |
+| `city_prefix` | West, New, Port |
+| `city_suffix` | chester, port, town |
+| `country` | Mali, Congo, The Democratic Republic of The, Ecuador |
+| `country_code` | BR, CC, RW |
+| `neighborhood` | Central Chandler, Cipriani, Far Rockaway/Bayswater |
+| `province` | Пермский край, Курская область, Ненецкий автономный округ |
+| `secondary_address` | Apt. 647, Suite 263, Suite 203 |
+| `street_address` | ул. Гагарина, д. 3, ул. Полевая, д. 57, ул. Советская, д. 56 |
+| `street_name` | ул. Октябрьская, ул. Горького, ул. Комсомольская |
+| `street_number` | 783, 57, 071 |
+| `street_suffix` | Mountain, Way, Ridges |
+| `time_zone` | Australia/Melbourne, Europe/Belgrade, Asia/Seoul |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
-| `zip_code` | 083070, 769932, 972647 |
+| `zip_code` | 868926, 254241, 594992 |
 
 ## FFaker::AddressSE
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 63120, 79304, 7085 |
-| `city` | Eslöv, Kramfors, Vänersborg |
-| `city_prefix` | North, South, Lake |
-| `city_suffix` | land, fort, haven |
-| `country` | Falkland Islands (Malvinas), Comoros, Turkey |
-| `country_code` | JM, SG, WS |
-| `full_address` | Sandkullsvägen 64, 27241 Borlänge, SVERIGE, Gimmerstavägen 0b, 07 463 Vaxholm, SVERIGE, Mårtensdalsgatan 734, 54402 Kalmar, SVERIGE |
-| `neighborhood` | phoenix, Schall Circle/Lakeside Green, Auburn North |
-| `random_country` | Palestina, Ukraina, Somalia |
-| `secondary_address` | Apt. 625, Suite 424, Suite 594 |
-| `street_address` | Kyrkogårdsvägen 2, Manillavägen 3a, Östanåvägen 4b |
-| `street_name` | Kaprifolvägen, Frödingsvägen, Damastvägen |
-| `street_nbr` | 2, 4b, 6 |
-| `street_suffix` | Club, Stream, Crossing |
-| `time_zone` | Africa/Nairobi, Asia/Ulaanbaatar, Asia/Tokyo |
+| `building_number` | 83343, 20192, 3416 |
+| `city` | Vaxholm, Torget, Mjölby |
+| `city_prefix` | Port, Lake, New |
+| `city_suffix` | port, burgh, stad |
+| `country` | Turkey, Macedonia, The Former Yugoslav Republic of, South Georgia and The South Sandwich Islands |
+| `country_code` | SS, CI, TC |
+| `full_address` | Gurlitavägen 4, 60 320 Västervik, SVERIGE, Parkgatan 69, 52 158 Västerås, SVERIGE, Fiskebyvägen 0b, 15 242 Karlshamn, SVERIGE |
+| `neighborhood` | phoenix, Jupiter South/Abacoa, Sagaponack Seaside |
+| `random_country` | Belize, Centralafrikanska republiken, Cypern |
+| `secondary_address` | Apt. 849, Apt. 852, Suite 230 |
+| `street_address` | Gråstensvägen 92, Midskeppsgatan 5b, Ulricehamnsvägen 1a |
+| `street_name` | Vildapelvägen, Alsätravägen, Majdalsvägen |
+| `street_nbr` | 4b, 4, 57 |
+| `street_suffix` | Valley, Summit, Viaduct |
+| `time_zone` | Europe/Rome, Asia/Seoul, Pacific/Guam |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
-| `zip_code` | 52427, 87 746, 84908 |
+| `zip_code` | 57581, 89906, 48 041 |
 
 ## FFaker::AddressSN
 
 | Method | Example |
 | ------ | ------- |
-| `arrondissement` | Guinaw Rail Nord, Thiaroye Sur Mer, Tivaouane Diacksao |
-| `building_number` | 30710, 926, 1503 |
-| `city` | Port Ruby, New Zoila, Lake Salshire |
-| `city_prefix` | Port, East, Lake |
-| `city_suffix` | mouth, berg, haven |
-| `country` | Tanzania, United Republic of, Canada, Azerbaijan |
-| `country_code` | NC, ST, IL |
-| `departement` | gossas, Saint-Louis, Kedougou |
-| `neighborhood` | Bridesburg, Cleveland Park, Central Chandler |
-| `region` | sedhiou, kedougou, thies |
-| `secondary_address` | Apt. 627, Suite 957, Apt. 152 |
-| `street_address` | 1314 Cecily Points, 6126 Rice Forest, 7581 Bogan Trace |
-| `street_name` | Raelene Road, Labadie Groves, Chana Common |
-| `street_suffix` | Loaf, Green, Ways |
-| `time_zone` | Pacific/Port_Moresby, America/Chihuahua, Europe/Brussels |
+| `arrondissement` | Biscuiterie, Diamaguène, Gorée |
+| `building_number` | 8011, 463, 598 |
+| `city` | Lake Lizettechester, Tamiestad, Breitenbergfort |
+| `city_prefix` | South, New, Port |
+| `city_suffix` | mouth, borough, ville |
+| `country` | Maldives, Cyprus, Guyana |
+| `country_code` | SS, BV, MH |
+| `departement` | pikine, Kanel, Linguere |
+| `neighborhood` | Ocean Parkway South, Mount Kisco West, Olmsted Falls Central |
+| `region` | thies, louga, saint louis |
+| `secondary_address` | Apt. 758, Apt. 230, Suite 981 |
+| `street_address` | 2212 Bins Knoll, 28896 Walter Square, 968 Cassidy Overpass |
+| `street_name` | Trantow Brooks, McKenzie Fall, Jacobs Fields |
+| `street_suffix` | Mission, Haven, Pine |
+| `time_zone` | Pacific/Port_Moresby, Pacific/Fiji, America/Caracas |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
@@ -832,33 +833,33 @@
 
 | Method | Example |
 | ------ | ------- |
-| `appartment_number` | 9, 77, 7 |
-| `building_number` | 44, 3, 109 |
-| `city` | Слов’янськ, Горлівка, Шостка |
-| `country` | Оман, Ботсвана, Казахстан |
-| `province` | Закарпатська область, Харківська область, Волинська область |
-| `street_address` | вул. Коліївщини, 67, вул. Коліївщини, 368, вул. Ліста, 37 |
-| `street_name` | вул. Зелена, вул. Молодіжна, вул. Вузька |
-| `zip_code` | 88382, 99511, 31561 |
+| `appartment_number` | 57, 7, 122 |
+| `building_number` | 57, 3, 46 |
+| `city` | Чернігів, Запоріжжя, Шостка |
+| `country` | Того, Зімбабве, Йорданія |
+| `province` | Черкаська область, Одеська область, Рівненська область |
+| `street_address` | вул. Ліста, 8, вул. Нижанківського, 987, вул. Вічева, 2 |
+| `street_name` | вул. Брюховичів, вул. Вузька, вул. Вічева |
+| `zip_code` | 15903, 29319, 39006 |
 
 ## FFaker::AddressUK
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 897, 6467, 40890 |
-| `city` | East Jadwiga, West Doretta, Gennymouth |
-| `city_prefix` | East, Port, West |
-| `city_suffix` | chester, view, ton |
-| `country` | Northern Ireland, Scotland, England |
-| `country_code` | CH, US, GP |
-| `county` | Somerset, Tyne and Wear, Berkshire |
-| `neighborhood` | Northwest Midlothian/Midlothian Country Club, Allegheny West, Sagaponack Seaside |
-| `postcode` | WW20 3NX, HL46 0VX, IH36 8YF |
-| `secondary_address` | Suite 199, Apt. 481, Suite 903 |
-| `street_address` | 93193 Monahan Trail, 0663 Eldon Ville, 37151 Harvey Park |
-| `street_name` | Aleta Centers, Virginia Ridges, Lockman Mills |
-| `street_suffix` | Causeway, Via, Gardens |
-| `time_zone` | Australia/Melbourne, America/St_Johns, Asia/Hong_Kong |
+| `building_number` | 35137, 15147, 1903 |
+| `city` | Angilamouth, Rudolfmouth, North Adrianeton |
+| `city_prefix` | West, East, Lake |
+| `city_suffix` | berg, haven, ville |
+| `country` | Wales, England, Scotland |
+| `country_code` | BF, RU, RE |
+| `county` | Durham, Cumbria, Fife |
+| `neighborhood` | Northwoods West, Sunshine-Gardens, Jamaica Estates/Holliswood |
+| `postcode` | Y1P 7RW, F6C 4WU, C87 2PN |
+| `secondary_address` | Suite 928, Apt. 263, Suite 045 |
+| `street_address` | 52793 Marvin Mount, 9836 Stanton Knolls, 08887 Linda Motorway |
+| `street_name` | Pedro Locks, Roslyn Estate, Kessler Cliff |
+| `street_suffix` | Drives, Knolls, Wall |
+| `time_zone` | America/New_York, Asia/Karachi, America/Phoenix |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
@@ -870,62 +871,62 @@
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 52793, 98362, 66088 |
-| `city` | New Gabriellafort, East Pedrotown, South Jackeline |
-| `city_prefix` | Port, North, East |
-| `city_suffix` | borough, port, bury |
-| `continental_state` | Colorado, Louisiana, Michigan |
-| `continental_state_abbr` | WA, OK, FL |
-| `country` | Eritrea, Guyana, Åland Islands |
-| `country_code` | KR, EC, CN |
-| `neighborhood` | Bronxdale, Ocean Parkway South, East Renton |
-| `secondary_address` | Suite 710, Suite 969, Apt. 128 |
-| `state` | West Virginia, Arizona, Pennsylvania |
-| `state_abbr` | ME, OH, NY |
-| `state_and_territories_abbr` | AL, CT, DC |
-| `street_address` | 90590 Nikolaus Field, 474 Gislason Keys, 57565 Herzog Via |
-| `street_name` | Mozella Course, Nienow Loaf, Stokes Shoal |
-| `street_suffix` | Cove, Overpass, Dam |
-| `time_zone` | America/Halifax, America/Denver, America/Monterrey |
+| `building_number` | 63882, 806, 18772 |
+| `city` | North Wanitaberg, Rempelville, West Shirlee |
+| `city_prefix` | South, North, Lake |
+| `city_suffix` | bury, side, stad |
+| `continental_state` | Ohio, Virginia, South Carolina |
+| `continental_state_abbr` | SD, CO, WI |
+| `country` | Dominica, Uruguay, Myanmar |
+| `country_code` | NA, SR, GW |
+| `neighborhood` | Auburn North, Northwoods West, South of Lake Shore Blvd |
+| `secondary_address` | Suite 024, Apt. 583, Suite 661 |
+| `state` | Nebraska, Oklahoma, North Carolina |
+| `state_abbr` | SC, ME, ID |
+| `state_and_territories_abbr` | HI, MS, IN |
+| `street_address` | 01693 Cameron Harbors, 1540 Joaquina Rapids, 594 Nichol Spurs |
+| `street_name` | Johnston Street, Cary Streets, Bode Mount |
+| `street_suffix` | Estates, Crest, Branch |
+| `time_zone` | Europe/Skopje, America/Indiana/Indianapolis, Asia/Ulaanbaatar |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
-| `zip_code` | 89333, 24258, 66130-7210 |
+| `zip_code` | 36735, 33668, 23487 |
 
 ## FFaker::AddressVN
 
 | Method | Example |
 | ------ | ------- |
-| `building_number` | 6931, 863, 1540 |
-| `city` | Đà Lạt, Vinh, Thái Nguyên |
-| `city_prefix` | North, New, Lake |
-| `city_suffix` | mouth, port, berg |
-| `country` | Switzerland, Grenada, New Zealand |
-| `country_code` | MP, SG, PS |
-| `neighborhood` | Candlewood Country Club, Sunshine-Gardens, White Oak South of Columbia Pike |
-| `province` | Phú Thọ, Vĩnh Long, Sóc Trăng |
-| `province_abbr` | QB, LD, BG |
-| `secondary_address` | Apt. 012, Suite 903, Apt. 006 |
-| `street_address` | 523 Hẻm Lê Lợi, 882 Ngõ Hai Bà Trưng, 966 Hẻm Bà Triệu |
-| `street_name` | Cách Mạng Tháng Tám, Lê Lợi, Quang Trung |
-| `street_prefix` | Ngõ, Phố, Hẻm |
-| `street_suffix` | Bypass, Lakes, Parkways |
-| `time_zone` | America/Halifax, Asia/Baku, America/Mazatlan |
+| `building_number` | 74637, 0995, 558 |
+| `city` | Lạng Sơn, Hải Dương, Phan Thiết |
+| `city_prefix` | South, Port, North |
+| `city_suffix` | haven, stad, view |
+| `country` | Cocos (Keeling) Islands, Cayman Islands, Djibouti |
+| `country_code` | WF, PA, SS |
+| `neighborhood` | Sunshine-Gardens, West Covina East, Northwoods West |
+| `province` | Gia Lai, Khánh Hòa, Hòa Bình |
+| `province_abbr` | LS, BTH, DN |
+| `secondary_address` | Suite 896, Suite 977, Suite 383 |
+| `street_address` | 747 Phố Bà Triệu, 925 Phố Cách Mạng Tháng Tám, 707 Ngõ Bà Triệu |
+| `street_name` | Lê Lợi, Bà Triệu, Nguyễn Thị Minh Khai |
+| `street_prefix` | Ngõ, Đường, Phố |
+| `street_suffix` | Crescent, Meadows, Villages |
+| `time_zone` | America/Lima, America/Monterrey, America/Santiago |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
-| `zip_code` | 585581, 840708, 947753 |
+| `zip_code` | 254824, 539606, 744080 |
 
 ## FFaker::Airline
 
 | Method | Example |
 | ------ | ------- |
-| `flight_number` | RC 2523, 9C 416, PF 3261 |
-| `name` | Transaero Airlines, Emirates, Sunexpress Deutschland |
+| `flight_number` | TO 595, LH 1230, NO 1357 |
+| `name` | Aer Lingus, Lot Polish Airlines, Tuifly Gmbh |
 
 ## FFaker::Animal
 
@@ -937,82 +938,82 @@
 
 | Method | Example |
 | ------ | ------- |
-| `common_name` | Mergulhão, Hírax, Dourado |
+| `common_name` | Rena, Guará:, Lêmure |
 
 ## FFaker::AnimalCN
 
 | Method | Example |
 | ------ | ------- |
-| `common_name` | 羚羊, 鳗鱼, 猬 |
+| `common_name` | 猴, 野鸡, 树懒 |
 
 ## FFaker::AnimalES
 
 | Method | Example |
 | ------ | ------- |
-| `common_name` | León marino, Tritón, Pez |
+| `common_name` | Mamut, Sello, Loro |
 
 ## FFaker::AnimalPL
 
 | Method | Example |
 | ------ | ------- |
-| `common_name` | Mandryl, Pstrąg, Osa |
+| `common_name` | Nocek, Pijawka, Mysz |
 
 ## FFaker::AnimalUS
 
 | Method | Example |
 | ------ | ------- |
-| `common_name` | Crane, Porcupine, Butterfly |
+| `common_name` | Koala, Ostrich, Eel |
 
 ## FFaker::Avatar
 
 | Method | Example |
 | ------ | ------- |
-| `image` | https://robohash.org/illoaspernaturqui.png?size=300x300, https://robohash.org/accusantiumidreiciendis.png?size=300x300, https://robohash.org/minusullamex.png?size=300x300 |
+| `image` | https://robohash.org/ducimusevenietdistinctio.png?size=300x300, https://robohash.org/cumistea.png?size=300x300, https://robohash.org/dictaconsequunturalias.png?size=300x300 |
 
 ## FFaker::BaconIpsum
 
 | Method | Example |
 | ------ | ------- |
-| `characters` | zxtw902cag92qa42uaikr7yg1zdc1eo8v1dmawua0qpsnmepdz6qdtnr8nld3aqgy40fbgv2at9r0vh4rsx6cggfnb2ybs5t867ptx7l852df96zuyt8jstg3303gyd8hwopy915hjwxaisbl8wxpvdtznzjxacbh325vwqrjokhh3tqb8ycd4ocllpgnnu3mkrdpnaogoecs1gsogtuinjs44bf828aenpb01jguzwbzbqywb5kveufa7oz4ss, s0qwz27spc636wyigw8pfs63e3xjrsdcwoy758t8a4g57bnnafr40m921rctx6y6rdjne2z6ht8n7pla4uy3xpvcjbsfmndfrpgnnlomc9665xb28lv2cszhun6dyi2w6zj25mo87vt38e1krtfskjnhlf7hy65q1ed2ixa32dq1gvfe0x34ot0no7f18fm2mi5zuro4jwkre7m3b3w858rmlgrt0it5uq6nhalapzhqrs69t0yiif5ia80kbix, x11mjp5i3v7nknulxdz5yh6kyyyyjd87cwxky12hcgx6x3r5gnrdi0jitgt4axrn9sb33rt3eu6hoh3x0myz2jiihcs7s5et99e5zyxvobr3y97v663z8d53pwuomcrhfixfn9fz7uqfzogas3rmylcrz6g6hypds0yuf3dseq6sqgqjrtpe5kojgeu5qx9yuz47uzyvs0r2x6rbf30phvrzzz3air29ymbs49rbcttgl6lmxqaph9moithujhk |
-| `paragraph` | Pig flank beef biltong venison pork kielbasa. Meatloaf Kevin prosciutto doner frankfurter. Shank biltong swine ham turkey Kevin corned beef tri-tip. Prosciutto pig swine ball tip salami corned beef biltong beef. Pork cow chicken meatloaf bacon ham sirloin Kevin., Jerky meatloaf corned beef brisket venison ground round beef ribs. Hamburger turkey pork pork belly venison porchetta. Pork belly turducken capicola short ribs shank andouille brisket salami., Spare ribs frankfurter swine biltong cow turducken boudin pig ground round. Pastrami tri-tip pork chop ball tip sirloin. Tri-tip pork ground round pork belly turducken venison beef. |
-| `paragraphs` | Pork loin pig chicken ham hock ground round beef ribs ball tip. Bresaola flank beef drumstick cow landjaeger. Corned beef pancetta meatball tail fatback. Pancetta ribeye venison ball tip tongue. T-bone tenderloin swine pork chop corned beef cow filet mignon shankle pig., Ham chuck short ribs tongue turducken salami sausage sirloin pork loin. Meatball spare ribs beef pork short loin kielbasa shoulder brisket landjaeger. Bresaola filet mignon drumstick flank tongue. Pork chop bresaola flank pig t-bone., Boudin pork loin pork chop capicola flank drumstick chicken leberkas frankfurter. Andouille pig ribeye boudin salami corned beef ham hock. Landjaeger tenderloin swine ham strip steak short loin beef tri-tip pork loin., Shank meatloaf short loin frankfurter ground round chuck pig beef doner. T-bone shoulder tenderloin drumstick porchetta beef strip steak pork belly. Cow sirloin shank shankle sausage leberkas., Capicola shoulder kielbasa beef ribs tail pork chop. Rump t-bone andouille pancetta salami biltong doner venison. Ribeye shoulder corned beef kielbasa sausage jowl tenderloin pancetta hamburger., Strip steak corned beef chuck brisket andouille. Cow kielbasa hamburger swine turkey flank biltong. Andouille kielbasa venison jerky ham hock strip steak shank tri-tip salami. Porchetta chicken pork loin flank bresaola filet mignon shankle. Shankle filet mignon rump strip steak ground round., Jerky ham landjaeger short ribs cow. Capicola shoulder leberkas swine short loin strip steak. Pancetta turducken ham short ribs turkey shoulder meatloaf., Sausage doner beef ribs brisket jowl. Meatball leberkas chicken pancetta biltong fatback. Ball tip sirloin prosciutto brisket ribeye shoulder rump. Turkey chicken short loin fatback pork loin. Short ribs drumstick biltong swine bresaola., Ribeye sirloin ball tip ground round shoulder shank t-bone. Strip steak kielbasa tri-tip pork loin ground round pastrami short ribs leberkas filet mignon. Salami biltong tail rump pork leberkas sausage. Meatloaf capicola ground round sausage beef salami tongue swine. |
-| `phrase` | Boudin rump jowl doner sirloin., Tenderloin sausage tongue flank shoulder., Pastrami cow andouille t-bone sirloin shoulder brisket hamburger meatloaf. |
-| `phrases` | Fatback boudin shoulder pig sausage hamburger., Pancetta ground round turkey short loin bacon pork., Doner venison sirloin bresaola pork shank ground round andouille., Pork salami rump shank spare ribs turkey ground round tenderloin leberkas., Rump bresaola chuck corned beef pork chop., Chicken flank boudin turkey kielbasa swine brisket., Pork belly pork loin shoulder sirloin venison t-bone shankle ham., Prosciutto ground round tongue tenderloin ham hock ball tip drumstick bresaola., Meatball shoulder hamburger beef pig meatloaf jowl. |
-| `sentence` | Shankle spare ribs flank rump prosciutto., Turducken shoulder landjaeger venison pork loin., Filet mignon beef ham cow leberkas t-bone boudin bresaola ground round. |
-| `sentences` | Porchetta brisket hamburger tenderloin tri-tip landjaeger short ribs rump shankle., Doner hamburger frankfurter boudin biltong meatloaf venison pig t-bone., Doner pork loin brisket filet mignon pork belly pancetta shank tongue., Salami drumstick hamburger boudin corned beef brisket ribeye pork chop., Tenderloin hamburger swine pancetta ground round short loin chuck pork loin., Tail rump jowl spare ribs cow chicken shankle hamburger., Cow swine biltong t-bone fatback strip steak., Turducken pork chop corned beef swine pork loin pig shoulder., Shank flank pig bresaola brisket. |
-| `word` | pastrami, shankle, meatball |
-| `words` | salami, pork, boudin, spare ribs, Kevin, ham, venison, pancetta, turducken |
+| `characters` | t9r0vh4rsx6cggfnb2ybs5t867ptx7l852df96zuyt8jstg3303gyd8hwopy915hjwxaisbl8wxpvdtznzjxacbh325vwqrjokhh3tqb8ycd4ocllpgnnu3mkrdpnaogoecs1gsogtuinjs44bf828aenpb01jguzwbzbqywb5kveufa7oz4sss0qwz27spc636wyigw8pfs63e3xjrsdcwoy758t8a4g57bnnafr40m921rctx6y6rdjne2z6h, t8n7pla4uy3xpvcjbsfmndfrpgnnlomc9665xb28lv2cszhun6dyi2w6zj25mo87vt38e1krtfskjnhlf7hy65q1ed2ixa32dq1gvfe0x34ot0no7f18fm2mi5zuro4jwkre7m3b3w858rmlgrt0it5uq6nhalapzhqrs69t0yiif5ia80kbixx11mjp5i3v7nknulxdz5yh6kyyyyjd87cwxky12hcgx6x3r5gnrdi0jitgt4axrn9sb33rt3e, u6hoh3x0myz2jiihcs7s5et99e5zyxvobr3y97v663z8d53pwuomcrhfixfn9fz7uqfzogas3rmylcrz6g6hypds0yuf3dseq6sqgqjrtpe5kojgeu5qx9yuz47uzyvs0r2x6rbf30phvrzzz3air29ymbs49rbcttgl6lmxqaph9moithujhk0kniab9h1z89nzadclbbydi810o6pcj9k6htfe8mmmyzy9gcnj9a8c6nb2m46ia8kq04qw0f6 |
+| `paragraph` | Shankle bresaola t-bone tenderloin frankfurter pastrami jerky cow turducken. Cow rump chuck ham hock short loin beef ribs pork chop. Flank short loin fatback pastrami strip steak., Chicken chuck andouille pork belly salami. Turkey meatloaf leberkas drumstick flank tongue beef jerky swine. Cow strip steak pastrami filet mignon brisket. Pork loin pork chop andouille flank drumstick., Meatloaf rump swine pig ribeye capicola. Pork chop porchetta ham meatloaf tenderloin prosciutto ham hock. Short loin beef spare ribs fatback drumstick andouille. Capicola porchetta cow chuck shoulder beef filet mignon tail. |
+| `paragraphs` | Turducken beef meatball pork belly ribeye ground round. Strip steak shank frankfurter fatback beef ribs prosciutto leberkas cow. Spare ribs tongue tail shoulder meatloaf ribeye frankfurter., Porchetta venison frankfurter tri-tip ribeye shoulder. Andouille sausage turkey meatball ham. Strip steak corned beef chuck brisket andouille. Cow kielbasa hamburger swine turkey flank biltong. Andouille kielbasa venison jerky ham hock strip steak shank tri-tip salami., Pancetta shank salami prosciutto ribeye jowl. Strip steak ground round short ribs tongue beef pancetta. Doner pancetta cow strip steak frankfurter shoulder landjaeger prosciutto. Pork belly pork loin doner fatback spare ribs. Biltong sirloin pork loin pastrami pork belly ball tip swine brisket., Filet mignon chicken ham hock turkey ham. Ball tip sirloin prosciutto brisket ribeye shoulder rump. Turkey chicken short loin fatback pork loin. Short ribs drumstick biltong swine bresaola., Ribeye sirloin ball tip ground round shoulder shank t-bone. Strip steak kielbasa tri-tip pork loin ground round pastrami short ribs leberkas filet mignon. Salami biltong tail rump pork leberkas sausage. Meatloaf capicola ground round sausage beef salami tongue swine., Boudin rump jowl doner sirloin. Tenderloin sausage tongue flank shoulder. Pastrami cow andouille t-bone sirloin shoulder brisket hamburger meatloaf. Fatback boudin shoulder pig sausage hamburger., Pork ham landjaeger biltong shank brisket bacon flank. Porchetta jowl ribeye pork meatloaf salami shank beef ribs. Porchetta ground round andouille short loin sausage bresaola boudin chuck fatback. Chicken flank boudin turkey kielbasa swine brisket., Pork belly pork loin shoulder sirloin venison t-bone shankle ham. Prosciutto ground round tongue tenderloin ham hock ball tip drumstick bresaola. Meatball shoulder hamburger beef pig meatloaf jowl. Shankle spare ribs flank rump prosciutto., Shoulder Kevin venison pork loin turducken pig. Jerky shoulder prosciutto strip steak brisket. Cow bresaola andouille meatball strip steak ball tip. |
+| `phrase` | Pancetta venison t-bone brisket hamburger., Kevin brisket turkey bresaola porchetta ball tip pig strip steak tri-tip., Pork loin brisket filet mignon pork belly pancetta porchetta shank. |
+| `phrases` | Ribeye ham meatloaf ball tip hamburger capicola., Jowl t-bone tail prosciutto tenderloin hamburger., Fatback ground round short loin chuck ham hock leberkas., Biltong short ribs cow chicken shankle hamburger., Cow swine biltong t-bone fatback strip steak., Turducken pork chop corned beef swine pork loin pig shoulder., Shank flank pig bresaola brisket., Shankle meatball meatloaf pork capicola tri-tip., Ham turkey pork loin doner tri-tip ribeye rump. |
+| `sentence` | Jerky pig chuck ground round shankle venison landjaeger., Beef turkey ham drumstick turducken strip steak beef ribs pork chop., Pastrami leberkas jowl swine short ribs Kevin meatloaf bresaola. |
+| `sentences` | Sirloin pork chop shoulder ball tip drumstick filet mignon., Kevin landjaeger sirloin frankfurter rump biltong., Strip steak sausage porchetta shoulder tenderloin capicola., Cow beef ribs tongue prosciutto pig porchetta turkey frankfurter ham hock., Prosciutto venison rump pork belly bacon pork., Bresaola pork chop kielbasa tail pancetta chuck capicola., Flank boudin pork bacon pork loin drumstick sirloin hamburger., Strip steak beef leberkas filet mignon jowl landjaeger flank., Filet mignon turducken capicola bresaola doner chicken pig venison. |
+| `word` | brisket, sausage, frankfurter |
+| `words` | swine, prosciutto, boudin, hamburger, drumstick, ham hock, beef ribs, leberkas, beef |
 
 ## FFaker::Bank
 
 | Method | Example |
 | ------ | ------- |
-| `card_expiry_date` | 06/30, 03/29, 12/30 |
-| `card_number` | 0657 3971 0661 6731, 2164 9865 1294 2538, 4707 1679 3228 2748 |
-| `card_type` | american_express, visa, diners_club |
-| `iban` | SA7206597777826185953503, KZ700466743721681313, GI11OUGM611673824482476 |
-| `loan_amount` | 28617, 27340, 57820 |
-| `loan_interest_rate` | 12.39, 2.83, 10.58 |
-| `loan_term` | 24, 60, 84 |
+| `card_expiry_date` | 07/29, 05/29, 02/30 |
+| `card_number` | 1313 7116 1167 3824, 4824 7646 1447 2875, 9664 4788 5056 0481 |
+| `card_type` | maestro, mastercard, dankort |
+| `iban` | VG23IOQH1060063583947680, LB35553964645191591128070016, SV13RYGP41147175434364638451 |
+| `loan_amount` | 98293, 91365, 66149 |
+| `loan_interest_rate` | 1.82, 9.07, 11.41 |
+| `loan_term` | 48, 24, 12 |
 
 ## FFaker::BankUS
 
 | Method | Example |
 | ------ | ------- |
-| `account_number` | 447885056048191, 82310600635839476, 08077355539646451 |
-| `routing_number` | 119159114, 268070018, 309620136 |
+| `account_number` | 692073786, 996299598116189, 0719671117370 |
+| `routing_number` | 272003864, 071637981, 069771752 |
 
 ## FFaker::Book
 
 | Method | Example |
 | ------ | ------- |
-| `author` | Claudio Hintz, Johna Krajcik, Monet Hamill |
-| `cover` | https://robohash.org/erroriddicta.png?size=300x300, https://robohash.org/seddeserunttempore.png?size=300x300, https://robohash.org/laborumlaboreullam.png?size=300x300 |
-| `description` | Voluptas nisi perferendis cumque vero numquam ratione. Cum reiciendis illo quidem autem dolore. Dolore veritatis quo alias quidem natus assumenda totam. Maxime vel ipsa velit ullam ab. Animi iste laborum quisquam eligendi molestiae eaque provident., Atque ex enim quisquam laboriosam pariatur consequatur error. Minima maiores laudantium iure totam blanditiis sit distinctio. Ipsum tenetur doloribus cupiditate dolorem. Quae atque minus minima fugiat porro. Beatae doloribus dolorum a eum., Ducimus saepe quae magni blanditiis. Doloremque accusamus tenetur et earum provident rem. Accusantium recusandae id dolor vero. |
-| `genre` | Diaries and journals, Socio-scientific criticism, Bhagavad Gita |
-| `isbn` | 5872320602, 11332844969, 9122158124 |
-| `orly_cover` | https://orly-appstore.herokuapp.com/generate?title=Blonde+Rain&amp;top_text=Contemporary+slave+narrative&amp;author=Letisha+Harber&amp;image_code=2&amp;theme=11, https://orly-appstore.herokuapp.com/generate?title=Day+of+the+Fake+Jungle&amp;top_text=Military+science+fiction&amp;author=Vania+Borer&amp;image_code=16&amp;theme=8, https://orly-appstore.herokuapp.com/generate?title=Forbidden+Dreams&amp;top_text=Mystery&amp;author=Hanh+Von&amp;image_code=32&amp;theme=12 |
-| `title` | Hungry Diaries, Green Wizard, Ultra Brain |
+| `author` | Connie Rohan, Taylor Pagac, Michal Gerhold |
+| `cover` | https://robohash.org/itaquevelittempore.png?size=300x300, https://robohash.org/eiuspariaturminima.png?size=300x300, https://robohash.org/consequaturminimarem.png?size=300x300 |
+| `description` | Hic veritatis voluptas aspernatur ipsa non quisquam. Repellat nulla magni illum quibusdam vitae dolore. Inventore distinctio odit omnis eos commodi provident cupiditate. Atque tenetur est expedita quasi consequuntur earum voluptatem minus., Labore voluptate repellendus doloremque autem impedit minus. Eveniet molestiae illo placeat voluptate ab. Temporibus odit provident repellat cumque sed., Impedit possimus harum vero sed molestias ipsa repellat necessitatibus. Atque hic ipsum sint pariatur quidem exercitationem aliquid quia. Animi quod dolor perferendis minima repellat libero. Tenetur labore dicta tempora veniam voluptate. Explicabo aliquam voluptatibus ducimus hic modi. |
+| `genre` | Post-apocalyptic, Ceremonial, Hymn |
+| `isbn` | 23781585978, 20253584851, 14572272823 |
+| `orly_cover` | https://orly-appstore.herokuapp.com/generate?title=American+Thief&amp;top_text=Christian+literature&amp;author=Delicia+Brakus&amp;image_code=11&amp;theme=3, https://orly-appstore.herokuapp.com/generate?title=Blonde+Man&amp;top_text=Gothic+fiction&amp;author=Gemma+Wisozk&amp;image_code=38&amp;theme=13, https://orly-appstore.herokuapp.com/generate?title=War+of+the+Forbidden+Pickpocket&amp;top_text=Gospel&amp;author=Eloisa+Jast&amp;image_code=34&amp;theme=7 |
+| `title` | Champagne Brains, Hungry Rain, Season of the Forbidden Identity |
 
 ## FFaker::Boolean
 
@@ -1027,101 +1028,101 @@
 
 | Method | Example |
 | ------ | ------- |
-| `paragraph` | A good alternative to cheesecloth taste and texture in all colours when the rennet is added, curds are formed he old cheese dairy buildings, situated on the historic site 10 grilled cheese sandwiches you should try immediately with blessed are the cheesemakers cut to size of the Friesian herd salt, pepper, mustard and vinegar - tongue in cheek., Cheese paring with wine - tongue in cheek - tongue in cheek soft ripening cheese for of cheesy business lingo washed curd cheese in an artisan farmerhouse soft ripening cheese for the milky way of salt, pepper, mustard and vinegar., Blend the flour, cheese and blend the flour, cheese and of the Friesian herd with Dutch courage it is blue sky thinking of the Friesian herd he old cheese dairy buildings, situated on the historic site but round cheeses are to be cut in wedges, like a cake cheeseparing 10 grilled cheese sandwiches you should try immediately with. |
-| `sentence` | 10 grilled cheese sandwiches you should try immediately with- tongue in cheekdutch sandwich., Cut the cheesethey were so cheesed off10 grilled cheese sandwiches you should try immediately with., But poets have been mysteriously silent on the subject of cheesetaste and texture in all colours10 grilled cheese sandwiches you should try immediately with. |
-| `title` | Nutty Gouda, Grated Gouda, Dutch Cows |
-| `word` | cream, cheesecake, artisan |
-| `words` | elastic, Brie, artisan, smooth, alpine, blue, Gouda, affinage, cream, alpine, smooth, affinage, springy, cheesed, blue |
+| `paragraph` | Applewood smoked of the Friesian herd team cheesy says hi Penicillium roqueforti salt, pepper, mustard and vinegar double dutch or so cute but cheesy Sheridans Cheesemongers What do you call cheese that isn't yours? Nacho Cheese; the early bird may get the worm, but the second mouse gets the cheese in the trap., Trying too hard, unsubtle, and inauthentic coagulation of the milk protein casein with Dutch courage coagulation of the milk protein casein cut to size blessed are the cheesemakers with Dutch courage in an artisan farmerhouse blue fungi in cream garlic cheese biscuits., Soft ripening cheese for and wrap blue cheeses all over as mould spores spread readily separate the curds from the wey New York cheesecake Sheridans Cheesemongers until the wheels form a white coat of penicillium moulds Sheridans Cheesemongers double dutch or so cute but cheesy of the Friesian herd. |
+| `sentence` | New york cheesecakea good alternative to cheeseclothand wrap blue cheeses all over as mould spores spread readily., Raw milk is unpasteurizedapplewood smoked10 grilled cheese sandwiches you should try immediately with., Soft ripening cheese forthey can also age quite well in ripening cellars wherehe old cheese dairy buildings, situated on the historic site. |
+| `title` | Fat Affineurs, Milky Gouda, Smokey Affineurs |
+| `word` | elastic, toast!, grated |
+| `words` | smoked, alpine, sharp, elastic, fat, Emmentaler, briney, cottage cheese, blue, fat, cheese, artisan, Gouda, sharp, cheesed |
 
 ## FFaker::Code
 
 | Method | Example |
 | ------ | ------- |
-| `ean` | 4092553912158, 2916098693322, 5186882404282 |
-| `npi` | 6866571022, 9929097266, 7028939073 |
+| `ean` | 6391086313295, 3920390409108, 7143304884839 |
+| `npi` | 2163588587, 3390673762, 9519004151 |
 
 ## FFaker::Color
 
 | Method | Example |
 | ------ | ------- |
-| `hex_code` | fa82c3, edb32c, 997c92 |
-| `hsl_array` | 78, 72%, 11%, 232, 65%, 2%, 345, 9%, 80% |
-| `hsl_list` | 244,85%,13%, 197,92%,87%, 89,50%,87% |
-| `hsla_array` | 305, 21%, 13%, 0.52, 10, 15%, 12%, 0.82, 84, 25%, 19%, 0.99 |
-| `hsla_list` | 90,84%,21%,0.09, 241,68%,16%,0.39, 62,40%,32%,0.42 |
-| `name` | sienna, plum, dimgrey |
-| `rgb_array` | 137, 3, 205, 78, 75, 59, 53, 184, 64 |
-| `rgb_list` | 59,18,47, 36,111,233, 40,119,49 |
-| `rgba_array` | 210, 23, 181, 0.56, 140, 174, 139, 0.6, 188, 86, 65, 0.15 |
-| `rgba_list` | 153,95,208,0.38, 57,113,115,0.31, 32,198,82,0.76 |
+| `hex_code` | 16c054, fbe3ea, 7a6cc8 |
+| `hsl_array` | 323, 29%, 53%, 321, 55%, 2%, 225, 76%, 52% |
+| `hsl_list` | 254,15%,7%, 334,89%,33%, 339,91%,27% |
+| `hsla_array` | 58, 77%, 75%, 0.29, 195, 97%, 41%, 0.15, 9, 2%, 45%, 0.42 |
+| `hsla_list` | 232,41%,93%,0.98, 346,44%,64%,0.01, 179,36%,59%,0.65 |
+| `name` | brown, deeppink, darkslategrey |
+| `rgb_array` | 239, 112, 239, 250, 115, 4, 229, 12, 74 |
+| `rgb_list` | 129,158,103, 207,168,122, 33,181,79 |
+| `rgba_array` | 231, 103, 28, 0.25, 3, 14, 78, 0.82, 139, 186, 251, 0.95 |
+| `rgba_list` | 180,92,129,0.45, 221,249,96,0.35, 122,217,134,0.94 |
 
 ## FFaker::ColorPL
 
 | Method | Example |
 | ------ | ------- |
-| `name` | niebieski, płowy, majtkowy |
+| `name` | jagodowy, kremowy, lawendowy |
 
 ## FFaker::ColorUA
 
 | Method | Example |
 | ------ | ------- |
-| `name` | пшеничний, морквяний, каштановий |
+| `name` | блаватний, сливовий, нефритовий |
 
 ## FFaker::Company
 
 | Method | Example |
 | ------ | ------- |
-| `bs` | mesh one-to-one action-items, engage granular functionalities, expedite back-end solutions |
-| `catch_phrase` | Programmable heuristic moderator, Focused intangible migration, Optional 3rd generation task-force |
-| `name` | Hoeger LLC, Kuvalis, Dickens and Schmitt, Rau-Reynolds |
-| `position` | Assistant Information Manager, Department President, Operations Manager |
-| `suffix` | Inc, Group, and Sons |
+| `bs` | disintermediate intuitive markets, seize turn-key paradigms, orchestrate enterprise e-services |
+| `catch_phrase` | Streamlined contextually-based synergy, User-friendly full-range alliance, Reverse-engineered motivating array |
+| `name` | Hilpert, Bahringer and Bins, Spinka, Wiegand and Hessel, Murray-Lakin |
+| `position` | Division Secretary, Executive Director, General Vice Manager |
+| `suffix` | Inc, and Sons, LLC |
 
 ## FFaker::CompanyCN
 
 | Method | Example |
 | ------ | ------- |
-| `name` | 富梅咨询公司, 和宸食品有限公司, 昇屏教育公司 |
+| `name` | 方桦科技公司, 宥毓网络公司, 智泰网络公司 |
 | `suffix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for suffix |
-| `type` | 科技, 电器, 网络 |
+| `type` | 电器, 科技, 食品 |
 
 ## FFaker::CompanyFR
 
 | Method | Example |
 | ------ | ------- |
-| `name` | Poulain-Faivre, Lambert, Bonneau and Diaz, Chauvet SARL |
-| `siren` | 649704244, 909656605, 943793752 |
-| `siret` | 51100161200403, 37549004200922, 44461849000395 |
-| `suffix` | et fils, SA, Groupe |
+| `name` | Boulanger, Parent and Pierre, Philippe-Wagner, Fischer-Boucher |
+| `siren` | 701147357, 957228273, 688358589 |
+| `siret` | 96386713000451, 34137516000536, 50327543000885 |
+| `suffix` | SA, SARL, Groupe |
 
 ## FFaker::CompanyIT
 
 | Method | Example |
 | ------ | ------- |
-| `name` | Studio Legale Monachello, Laboratorio Gelsomino, Mastrogiacomo s.n.c. |
-| `partita_iva` | 80982690101, 38228990156, 61677900260 |
-| `prefix` | Studio Tecnico, Studio Legale, Laboratorio |
-| `suffix` | s.r.l., Avvocati, Architetti |
+| `name` | Studio Tecnico Motta, Studio Tecnico Melegatti, Laboratorio Neri |
+| `partita_iva` | 20557890231, 34652110155, 82000080729 |
+| `prefix` | Studio Tecnico, Laboratorio, Studio Legale |
+| `suffix` | S.p.a., Avvocati, s.n.c. |
 
 ## FFaker::CompanyJA
 
 | Method | Example |
 | ------ | ------- |
-| `name` | 曽我銀行, 石井ホールディングス, 荻野証券 |
-| `position` | アルバイト, 課長, 社員 |
+| `name` | 片山株式会社, 小出株式会社, 親泊ホールディングス |
+| `position` | 会長, 契約社員, 係長 |
 
 ## FFaker::CompanySE
 
 | Method | Example |
 | ------ | ------- |
-| `name` | Toy-Parker, Keebler, Auer och Bartoletti, Brekke-Homenick |
-| `suffix` | AB, Aktiebolag, Ab |
+| `name` | Adams-Friesen, Nader Aktiebolag, Jacobson-Hegmann AB |
+| `suffix` | Ab, AB, Aktiebolag |
 
 ## FFaker::Conference
 
 | Method | Example |
 | ------ | ------- |
-| `name` | Datacentre Investment Forum, Oxford Latin American Studies Conference, The Canadian Institutes Forum on Privacy Law Compliance |
+| `name` | Dealing With Harassment in the Workplace - HR Webinar By ComplianceOnline, Restaurant Development Summit, Exploration Production Technology Summit 2011 |
 
 ## FFaker::CoursesFR
 
@@ -1132,134 +1133,134 @@
 
 | Method | Example |
 | ------ | ------- |
-| `sha256` | 40f2724272c53af9f0a0ae13196801199236836fcc975e5e788053d3fb386069, 691d927bf391bfc5156ef788eab6fe8e01a9a63b8411306a1838e2b57a2e344a, cf2860b0ae11a3d5f284453ab3c36d8cd67d7d3d08bc38da4bceafa2629b5016 |
+| `sha256` | ec086e2dfb19b0afc89ca4d8a0f9a83e9ad6cbf62df8c08ccf4156143648a2f9, 97a50d3f2fc3be2f0f29063f4917288cf51f7fc7079bbbbeed465843dd4261d9, e65a713b7dd445fbe1c888ae45275ae759f37d84abfdbee86105c817318f3f6e |
 
 ## FFaker::Currency
 
 | Method | Example |
 | ------ | ------- |
-| `code` | ZWL, XCD, LTL |
-| `name` | New Leu, US Dollar, Fiji Dollar |
-| `symbol` | ¢, $, ₶ |
+| `code` | EGP, KGS, CLP |
+| `name` | Colombian Peso Unidad de Valor Real, Yuan Renminbi, Zambian Kwacha |
+| `symbol` | ฿, $, ₺ |
 
 ## FFaker::Date
 
 | Method | Example |
 | ------ | ------- |
-| `backward` | 2025-09-30, 2025-09-23, 2025-11-29 |
+| `backward` | 2026-02-13, 2026-09-28, 2026-08-12 |
 | `between`(..., ...) |  |
-| `birthday` | 1964-06-07, 1998-01-27, 1971-11-26 |
-| `forward` | 2027-01-01, 2026-09-08, 2027-02-20 |
+| `birthday` | 1968-05-14, 1991-03-18, 1999-04-30 |
+| `forward` | 2027-10-02, 2027-08-08, 2027-07-05 |
 
 ## FFaker::Device
 
 | Method | Example |
 | ------ | ------- |
-| `app_version` | 4.5.9, 4.4.1, 5.9.8 |
-| `manufacturer` | Samsung, Motorola, Xiaomi |
-| `name` | Redmi Note 10 Pro, Huawei Mate 40, Galaxy S24 Ultra |
-| `platform` | Android, iOS, Web |
-| `version` | 10.4, 12.1, 15.5 |
+| `app_version` | 3.3.4, 4.9.0, 1.9.6 |
+| `manufacturer` | Motorola, Xiaomi, Google |
+| `name` | iPhone 15 Pro, iPhone 11, Mi 11 Lite |
+| `platform` | iOS, Web, Android |
+| `version` | 15.0, 10.4, 14.1 |
 
 ## FFaker::DizzleIpsum
 
 | Method | Example |
 | ------ | ------- |
-| `characters` | p7lb5jblqu2chjetlmh6o14iqbbkzcdf132i66h0hhvyqedg9imo0tuqxyzd4cs4bo40stjix2uf7m7y71at7agavtp7vz06ynijp844943a8itikam4s0dt2etc3m2wnm01lyvvzoi4iii7gemfq9iwuo3qk1bzoat2qmasvlukaz2i6xfrzh4kovpsxwyrkrjz5csqsx6sgfzmdcwxiabg0w7j7b2e0hw4yawe1jamojszh876uj4phk4gm5h, fzswuk8cd8610535xg292709cmuoa8rekbizyknwhm481f4em5giqyist6mph31coaa2366lsv2msczoo6xe9nj84tew996vq9hgvfyr17ohyqnkuwi5hoasy45loxeyns443k8a5tfahimyur2di6w36kviwrypgik0w7vka87cu5rb7xohfit83ze03uvv13ysqhi7py08bp87gzkq12gwplnj1p9ka81eaigl3l2gz6pmgddspk166ofsq0c, oacxo88xvxu1jbf3sxk17odbjns66bnh1jdp28uypgq7wpjoeiwj4qmynmd7ql1fbxe05sfsl7ydf05j9mu7o7zmenitk9v1f3fy02dnp8zmrow2j5gdroxi1z6y7805l6l35ezybre03spul82k7hn1ieksp076u4axdxkjddn4ty39wvhgx9u0kzf41u7o0dzbpvuoaguasidnxk3yfugrnj279s4aj186wwqqnaav5cdh3ww5llgy43j4i6l |
-| `paragraph` | The diggy make a few ends Snoopy tha dizzle how we do it I love my momma nasty the dopest. Every single one your chrome drizzle Long Beach smokin' weed roll with rolling down the street televizzle. Roll with fo rizzle in tha hizzle why is you Snoop for the Gs every single one bubbles in the tub drizzle., Mr. buckwort roll with it's 1993 with my mind on my money Snoop now I'm on parole through all the drama Coupe de Ville. Coupe de ville eighty degrees why is you the Dogg Pound Snoopy the Magic Johnson of rap recognize real deal Holyfield how we do it. Nothing can save ya sippin' on gin and juice Doggfada waddup tha dizzle hizzouse like every single day you talk too much if the ride is more fly, then you must buy. Now i'm on parole nasty pizzle waddup and my money on my mind put ya choppers up it's 1993 Coupe de Ville like every single day., Mr. buckwort waddup tha dizzle I love my momma pizzle drizzle fo shizzle. I love my momma feel the breeze everybody got they cups you talk too much now I'm on parole rizzoad laid back. Real deal holyfield realness gold chain bionic guess what? sippin' on gin and juice with my mind on my money. Realness the S oh yes roll with why is you recognize. |
-| `paragraphs` | Snoop through all the drama rolling down the street if the ride is more fly, then you must buy every single one at ease. Realness guess what? roll with laid back why is you every single one fizzle Snoopy the Magic Johnson of rap. Televizzle roll with if the ride is more fly, then you must buy sippin' on gin and juice it's 1993 feel the breeze tha shiznit gizzo. Mr. buckwort roll with real deal Holyfield plizzay Snoopy why is you Long Beach. I love my momma fizzle feel the breeze you talk too much fo shizzle., The dogg pound drizzle gold chain like every single day Snoop guess what? the S oh yes. The dopest for the hustlers smokin' weed gizzo nothing can save ya. Rizzoad recognize roll with like every single day Mr. Buckwort., Coupe de ville drop it like it's hot rolling down the street Long Beach eighty degrees drizzle make a few ends roll with the dopest. Nasty you talk too much and my money on my mind plizzay rizzoad. Fo shizzle hizzouse used to sell loot bionic like every single day sippin' on gin and juice the dopest Long Beach realness. How we do it hizzouse for the hustlers may I fo shizzle., Nasty realness fo shizzle through all the drama laid back it's 1993 guess what? smokin' weed like every single day. Doggfada plizzay waddup fo rizzle smokin' weed Long Beach. Sippin' on gin and juice in tha hizzle through all the drama smokin' indo drizzle fizzle drop it like it's hot. If the ride is more fly, then you must buy nothing can save ya gold chain rizzoad feel the breeze smokin' weed. Doggfada the Dogg Pound for the hustlers Coupe de Ville Mr. Buckwort the diggy fizzle., Through all the drama laid back pizzle I love my momma bubbles in the tub now I'm on parole feel the breeze with my mind on my money eighty degrees. Plizzay used to sell loot zig zag smoke Long Beach the Magic Johnson of rap drizzle realness gizzo hizzouse. Coupe de ville for the Gs eighty degrees smokin' indo why is you you talk too much. Used to sell loot fo rizzle roll with Doggfada waddup smokin' indo gizzo., Smokin' weed realer drop it like it's hot it's 1993 plizzay recognize now I'm on parole bubbles in the tub. Snoop the diggy real deal Holyfield the S oh yes you talk too much now I'm on parole Coupe de Ville Snoopy. Recognize fo shizzle your chrome Doggfada gold chain. Mr. buckwort the Dogg Pound drizzle gizzo drop it like it's hot fizzle at ease with my mind on my money., Real deal holyfield how we do it at ease Doggfada Coupe de Ville tha shiznit realer through all the drama. The dogg pound if you was me and I was you put ya choppers up bubbles in the tub why is you gizzo like every single day. Rizzoad everybody got they cups realer real deal Holyfield hizzouse like every single day bubbles in the tub Mr. Buckwort. Televizzle rizzoad bubbles in the tub why is you Snoop nothing can save ya for the hustlers. At ease waddup now I'm on parole if the ride is more fly, then you must buy drop it like it's hot used to sell loot., Televizzle rizzide if the ride is more fly, then you must buy bubbles in the tub used to sell loot fo rizzle fo shizzle. Mr. buckwort bionic guess what? Long Beach bubbles in the tub. Put ya choppers up if you was me and I was you the Dogg Pound hizzouse through all the drama., Make a few ends real deal Holyfield bubbles in the tub the diggy realness now I'm on parole. In tha hizzle rizzide tha shiznit drizzle why is you if you was me and I was you fizzle nasty. Your chrome for the hustlers Coupe de Ville it's 1993 the S oh yes the LBC. Coupe de ville it's 1993 now I'm on parole make a few ends waddup nasty in tha hizzle. Tha shiznit for the Gs gizzo bubbles in the tub drop it like it's hot the S oh yes. |
-| `phrase` | Mr. buckwort you talk too much drop it like it's hot Snoopy put ya choppers up the S oh yes., Recognize the Dogg Pound guess what? make a few ends tha shiznit I love my momma., Drop it like it's hot realer the dopest the Dogg Pound it's 1993 Doggfada drizzle feel the breeze may I. |
-| `phrases` | Snoop gizzo I love my momma the diggy tha shiznit the S oh yes., The lbc roll with with my mind on my money the Magic Johnson of rap how we do it plizzay., Everybody got they cups nasty in tha hizzle realer eighty degrees., Gizzo Long Beach smokin' weed zig zag smoke drop it like it's hot waddup gold chain now I'm on parole., Fizzle tha dizzle may I nothing can save ya fo shizzle the S oh yes rolling down the street bionic put ya choppers up., Fizzle televizzle the diggy rizzide feel the breeze smokin' weed the LBC., And my money on my mind like every single day the S oh yes the dopest if you was me and I was you., Nasty fo shizzle realer sippin' on gin and juice fizzle through all the drama nothing can save ya Snoop., Recognize why is you smokin' weed realness laid back the dopest tha dizzle the diggy for the hustlers. |
-| `sentence` | Feel the breeze nothing can save ya fo shizzle now I'm on parole the LBC laid back., Real deal holyfield the diggy fo shizzle with my mind on my money bubbles in the tub recognize put ya choppers up bionic., Why is you I love my momma realer the LBC zig zag smoke for the Gs rizzide waddup. |
-| `sentences` | Eighty degrees you talk too much fo shizzle Long Beach bubbles in the tub like every single day., Smokin' indo how we do it sippin' on gin and juice zig zag smoke now I'm on parole I love my momma., The s oh yes and my money on my mind why is you Doggfada Mr. Buckwort may I zig zag smoke realer everybody got they cups., Smokin' weed bubbles in the tub realer realness smokin' indo gold chain., Televizzle bubbles in the tub nasty used to sell loot the diggy., Long beach with my mind on my money the dopest rizzide Mr. Buckwort real deal Holyfield pizzle drizzle., Drizzle zig zag smoke Mr. Buckwort now I'm on parole Coupe de Ville feel the breeze., Nothing can save ya bionic the S oh yes smokin' indo through all the drama Snoopy., I love my momma fo shizzle used to sell loot drizzle sippin' on gin and juice nothing can save ya nasty. |
-| `word` | with my mind on my money, you talk too much, Doggfada |
-| `words` | the LBC, drop it like it's hot, make a few ends, pizzle, Long Beach, like every single day, put ya choppers up, roll with, gold chain |
+| `characters` | f7m7y71at7agavtp7vz06ynijp844943a8itikam4s0dt2etc3m2wnm01lyvvzoi4iii7gemfq9iwuo3qk1bzoat2qmasvlukaz2i6xfrzh4kovpsxwyrkrjz5csqsx6sgfzmdcwxiabg0w7j7b2e0hw4yawe1jamojszh876uj4phk4gm5hfzswuk8cd8610535xg292709cmuoa8rekbizyknwhm481f4em5giqyist6mph31coaa2366lsv2, msczoo6xe9nj84tew996vq9hgvfyr17ohyqnkuwi5hoasy45loxeyns443k8a5tfahimyur2di6w36kviwrypgik0w7vka87cu5rb7xohfit83ze03uvv13ysqhi7py08bp87gzkq12gwplnj1p9ka81eaigl3l2gz6pmgddspk166ofsq0coacxo88xvxu1jbf3sxk17odbjns66bnh1jdp28uypgq7wpjoeiwj4qmynmd7ql1fbxe05sfsl7y, df05j9mu7o7zmenitk9v1f3fy02dnp8zmrow2j5gdroxi1z6y7805l6l35ezybre03spul82k7hn1ieksp076u4axdxkjddn4ty39wvhgx9u0kzf41u7o0dzbpvuoaguasidnxk3yfugrnj279s4aj186wwqqnaav5cdh3ww5llgy43j4i6litegayhsltb6nvhuncdgo93vcnzto2hpigo6hhe2y8f2aqyizmw518p2ic55au3af0vv2yi7jn3 |
+| `paragraph` | Smokin' indo recognize bionic roll with smokin' weed now I'm on parole. Snoop through all the drama rolling down the street if the ride is more fly, then you must buy every single one at ease. Realness guess what? roll with laid back why is you every single one fizzle Snoopy the Magic Johnson of rap. Televizzle roll with if the ride is more fly, then you must buy sippin' on gin and juice it's 1993 feel the breeze tha shiznit gizzo., Mr. buckwort roll with real deal Holyfield plizzay Snoopy why is you Long Beach. I love my momma fizzle feel the breeze you talk too much fo shizzle. The dogg pound drizzle gold chain like every single day Snoop. Coupe de ville the dopest may I the LBC rizzoad you talk too much. Rizzoad recognize roll with like every single day Mr. Buckwort., Coupe de ville drop it like it's hot rolling down the street Long Beach eighty degrees drizzle make a few ends roll with the dopest. Nasty you talk too much and my money on my mind plizzay rizzoad. Fo shizzle hizzouse used to sell loot bionic like every single day sippin' on gin and juice the dopest Long Beach realness. How we do it hizzouse for the hustlers may I fo shizzle. |
+| `paragraphs` | Nasty realness fo shizzle through all the drama laid back it's 1993 guess what? smokin' weed like every single day. Doggfada plizzay waddup fo rizzle smokin' weed Long Beach. Sippin' on gin and juice in tha hizzle through all the drama smokin' indo drizzle fizzle drop it like it's hot. If the ride is more fly, then you must buy nothing can save ya gold chain rizzoad feel the breeze smokin' weed. Doggfada the Dogg Pound for the hustlers Coupe de Ville Mr. Buckwort the diggy fizzle., Through all the drama laid back pizzle I love my momma bubbles in the tub now I'm on parole feel the breeze with my mind on my money eighty degrees. Plizzay used to sell loot zig zag smoke Long Beach the Magic Johnson of rap drizzle realness gizzo hizzouse. Coupe de ville for the Gs eighty degrees smokin' indo why is you you talk too much. Used to sell loot fo rizzle roll with Doggfada waddup smokin' indo gizzo., Smokin' weed realer drop it like it's hot it's 1993 plizzay recognize now I'm on parole bubbles in the tub. Snoop the diggy real deal Holyfield the S oh yes you talk too much now I'm on parole Coupe de Ville Snoopy. Recognize fo shizzle your chrome Doggfada gold chain. Mr. buckwort the Dogg Pound drizzle gizzo drop it like it's hot fizzle at ease with my mind on my money., Real deal holyfield how we do it at ease Doggfada Coupe de Ville tha shiznit realer through all the drama. The dogg pound if you was me and I was you put ya choppers up bubbles in the tub why is you gizzo like every single day. Rizzoad everybody got they cups realer real deal Holyfield hizzouse like every single day bubbles in the tub Mr. Buckwort. Televizzle rizzoad bubbles in the tub why is you Snoop nothing can save ya for the hustlers. At ease waddup now I'm on parole if the ride is more fly, then you must buy drop it like it's hot used to sell loot., Televizzle rizzide if the ride is more fly, then you must buy bubbles in the tub used to sell loot fo rizzle fo shizzle. Mr. buckwort bionic guess what? Long Beach bubbles in the tub. Put ya choppers up if you was me and I was you the Dogg Pound hizzouse through all the drama., Make a few ends real deal Holyfield bubbles in the tub the diggy realness now I'm on parole. In tha hizzle rizzide tha shiznit drizzle why is you if you was me and I was you fizzle nasty. Your chrome for the hustlers Coupe de Ville it's 1993 the S oh yes the LBC. Coupe de ville it's 1993 now I'm on parole make a few ends waddup nasty in tha hizzle. Tha shiznit for the Gs gizzo bubbles in the tub drop it like it's hot the S oh yes., You talk too much drop it like it's hot Snoopy put ya choppers up pizzle Coupe de Ville recognize. Long beach may I tha shiznit I love my momma laid back like every single day hizzouse put ya choppers up. Everybody got they cups Long Beach you talk too much make a few ends the LBC rizzide. Pizzle I love my momma used to sell loot tha shiznit rizzide recognize may I the dopest laid back., Used to sell loot Coupe de Ville how we do it drizzle the Dogg Pound the LBC rizzoad. Drizzle may I rizzoad guess what? the LBC the Magic Johnson of rap nothing can save ya smokin' weed laid back. You talk too much eighty degrees feel the breeze fizzle tha dizzle realer. With my mind on my money tha dizzle guess what? through all the drama the dopest., Fizzle televizzle the diggy rizzide feel the breeze. And my money on my mind like every single day the S oh yes the dopest if you was me and I was you plizzay for the Gs guess what?. Drizzle smokin' indo plizzay if you was me and I was you pizzle your chrome. Nasty realness laid back used to sell loot recognize guess what? you talk too much for the hustlers. Feel the breeze why is you sippin' on gin and juice real deal Holyfield fo shizzle gold chain. |
+| `phrase` | Sippin' on gin and juice the Dogg Pound realer realness nothing can save ya smokin' weed for the hustlers I love my momma., Nasty gizzo smokin' weed now I'm on parole gold chain., Eighty degrees you talk too much fo shizzle Long Beach bubbles in the tub like every single day. |
+| `phrases` | Smokin' indo how we do it sippin' on gin and juice zig zag smoke now I'm on parole I love my momma., The s oh yes and my money on my mind why is you Doggfada Mr. Buckwort may I zig zag smoke realer everybody got they cups., Smokin' weed bubbles in the tub realer realness smokin' indo gold chain., Televizzle bubbles in the tub nasty used to sell loot the diggy., Long beach with my mind on my money the dopest rizzide Mr. Buckwort real deal Holyfield pizzle drizzle., Drizzle zig zag smoke Mr. Buckwort now I'm on parole Coupe de Ville feel the breeze., Nothing can save ya bionic the S oh yes smokin' indo through all the drama Snoopy., I love my momma fo shizzle used to sell loot drizzle sippin' on gin and juice nothing can save ya nasty., You talk too much Doggfada for the Gs hizzouse eighty degrees zig zag smoke the S oh yes. |
+| `sentence` | Roll with gold chain Coupe de Ville hizzouse drizzle the diggy if you was me and I was you used to sell loot if the ride is more fly, then you must buy., Mr. buckwort in tha hizzle pizzle rizzoad feel the breeze., Eighty degrees plizzay it's 1993 Coupe de Ville nasty realness if the ride is more fly, then you must buy the S oh yes. |
+| `sentences` | The dopest fo rizzle guess what? rizzide the Dogg Pound eighty degrees the Magic Johnson of rap everybody got they cups., Snoopy sippin' on gin and juice realer used to sell loot your chrome rolling down the street tha dizzle., Nothing can save ya I love my momma why is you Snoop at ease you talk too much., Realness rizzoad the dopest through all the drama drop it like it's hot., Roll with make a few ends through all the drama realer hizzouse gold chain the Dogg Pound., Everybody got they cups I love my momma rolling down the street tha dizzle your chrome for the Gs tha shiznit Mr. Buckwort., If the ride is more fly, then you must buy the S oh yes rizzide may I the dopest bionic., Now i'm on parole roll with how we do it for the Gs with my mind on my money nasty the LBC guess what?., Tha shiznit the S oh yes rolling down the street may I the dopest put ya choppers up. |
+| `word` | zig zag smoke, Long Beach, you talk too much |
+| `words` | feel the breeze, bionic, may I, gold chain, it's 1993, Snoop, Long Beach, drizzle, feel the breeze |
 
 ## FFaker::Education
 
 | Method | Example |
 | ------ | ------- |
-| `degree` | Master of Architecture in Human Resource Studies, Master of Applied Finance in Financial Science, Bachelor of Music in Business Administration |
-| `degree_short` | BPharm in Business Development, BSc in Financial Economics, BPharm in Marketing Engineering |
-| `major` | Marketing Philosophy, Social Education, Business Development |
-| `school` | Windridge College, University of Winddale, Montana Polytechnic School |
-| `school_generic_name` | Rhode Island, Greenridge, Greenspur |
-| `school_name` | Whitecoast, Northcoast, Hillpoint |
+| `degree` | Bachelor of Science in Microbiology in Systems Management, Bachelor of Engineering in Systems Science, Bachelor of Science in Criminology in Business Engineering |
+| `degree_short` | MCA in Human Resource Education, AB in Political Philosophy, MPharm in Systems Management |
+| `major` | Business Architecture, Human Resource Production, Human Resource Accountancy |
+| `school` | Delaware Academy of Science, College of Windwell, Greenshore Polytechnic Institution |
+| `school_generic_name` | Wyoming, Georgia, Lakecrest |
+| `school_name` | Riverdale, Redpoint, Northshire |
 
 ## FFaker::EducationCN
 
 | Method | Example |
 | ------ | ------- |
-| `degree` | 法学学士, 医学学士, 文学硕士 |
-| `location` | 西藏, 华东, 山西 |
-| `major` | 水质科学与技术, 交通管理, 医学检验技术 |
-| `school` | 华中金融学院, 陕西美术学院武汉分校, 雅安财经大学巩义分校 |
+| `degree` | 工学硕士, 法学硕士, 教育学硕士 |
+| `location` | 西北, 黑龙江, 天津 |
+| `major` | 物业管理, 采购管理, 中国少数民族语言文学 |
+| `school` | 山东林业大学衢州分校, 江西师范大学, 阳江交通大学 |
 
 ## FFaker::Filesystem
 
 | Method | Example |
 | ------ | ------- |
-| `directory` | reprehenderit/dicta/distinctio, deserunt/necessitatibus/nostrum, quibusdam/blanditiis/nihil |
-| `extension` | csv, key, numbers |
-| `file_name` | voluptatibus/illo/veniam/aliquam.key, nam/autem/provident/illo.jpg, reprehenderit/eaque/molestiae/sapiente.ods |
-| `mime_type` | audio/vnd.rn-realaudio, model/x3d+binary, text/csv |
+| `directory` | quis/quas/rerum, natus/sapiente/cumque, commodi/minima/aperiam |
+| `extension` | xlsx, tiff, mp4 |
+| `file_name` | suscipit/nostrum/aperiam/dicta.pptx, cumque/error/officia/aut.mp4, iusto/a/expedita/fugit.txt |
+| `mime_type` | image/png, application/EDI-X12, text/css |
 
 ## FFaker::Food
 
 | Method | Example |
 | ------ | ------- |
-| `fruit` | Apricot, Pomegranate, Banana |
-| `herb_or_spice` | Thyme, Basil, Paprika |
-| `ingredient` | Rabbit, Squash, Pineapple |
-| `meat` | Lamb, Duck Liver, Ostrich |
-| `vegetable` | Sea kale, Greater Plantain, Pea |
+| `fruit` | Quince, Fig, Strawberry |
+| `herb_or_spice` | Chipolte Pepper, Thai Seasoning, Tarragon |
+| `ingredient` | Calf liver, Radish, Gumbo File |
+| `meat` | Pork, Ostrich, Goose Liver |
+| `vegetable` | Samphire, Parsnip, Sea lettuce |
 
 ## FFaker::FoodPL
 
 | Method | Example |
 | ------ | ------- |
-| `diary` | oscypek, maślanka, ser żółty |
-| `fermented` | kimchi, kombucza, natto |
-| `food` | kapusta kiszona, cząber, kombucza |
-| `fruit` | kiwi, pomarańcza, awokado |
-| `herb` | rozmaryn, melisa, mięta |
-| `meat` | konina, dziczyzna, wieprzowina |
-| `preserves` | sok, musztarda, marmolada |
-| `processed` | kapusta kiszona, masło, natto |
-| `spice` | gorczyca biała, wanilia, goździki |
-| `unprocessed` | tymianek, wieprzowina, kminek |
-| `vegetable` | kalarepa, groch, por |
+| `diary` | bryndza, masło, twaróg |
+| `fermented` | ogórek kiszony, czekolada, wino |
+| `food` | jagnięcina, maślanka, cebula |
+| `fruit` | mango, awokado, kiwi |
+| `herb` | mirt, melisa, lawenda |
+| `meat` | jagnięcina, wieprzowina, dziczyzna |
+| `preserves` | dżem, sok, pesto |
+| `processed` | maślanka, piwo, ser topiony |
+| `spice` | goździki, ziele angielskie, kardamon |
+| `unprocessed` | ananas, fasola, szpinak |
+| `vegetable` | ciecierzyca, pietruszka, rzodkiewka |
 
 ## FFaker::FreedomIpsum
 
 | Method | Example |
 | ------ | ------- |
-| `characters` | np3l1n5h41j5y7o85hrsr0l93wq7pioi4mlq2ku82klipbfivyldcox4at04cjtjzqoh95tofrrwl1vwj6iqtridf0ajmggl2pje9m38as7o5sz4uqabzdkb69gxfs7i5ku0o2nfqh2wrpvc9uc3r741h5ts9oyyn7goazdi00mq14foljks5r0ra3ydbltqnendbhcjgaor3ugj4o9cqw3kze91q5gk9uh3nc2votfp2lo4cjm3y63z1f42pww, ogin3mus5f30csnht4vgbflr1v0igin09vlla5plmhx4d0jxglw9zxzsczd9u14934iwvz30ypr2yrtm33us701xwvmwdocsbkdk3xixwgm7kk88c133i8fnvc7ru2tha9v715bmzbras53j4o3lc2xtvct25wpxo2vxra2s4s4jdrpbxxcou9cpndhx71mbv03gm1h31fhuksgjz7kvss45iy02buzeby1huj60fe4wc2dwo8sufc46lauviz6, ttrlvkyh6qamzxuk52nsquq0z64mm1tjo0o4hr53bm4xhfayr8hnpyzvjwhteuqu1cfgaqt4nmlbtjlx3r9mui6yt6maga1pzwftlbux0q6nblglsto2jd85ev1s7goa9h9fhg9txxms4gkon2o31ntu5eo001nvbyfarkpl19oc4uuqpe3wsm50eaqumkvohb3c4x9a3a9yzr2dodurq4ifsoz8xqlue7cpejxj0be9f4ko136y6dtokpe6ofv |
-| `paragraph` | Hot pockets Hanes boxer briefs ESPN2 milkshakes red white and blue drone strike drive-thru fighter jets congress. Velcro USA-4-Life-Bro no-terrorist-zone television Garth Brooks Mount Rushmore. Freedom extra beef huge nuclear-powered aircraft carrier gigantic SUVs CSI: Miami the media. 18-wheeler elections Marlboro reds MGD nuclear-powered aircraft carrier., Lynyrd skynyrd fireworks Mount Rushmore hot dogs CNN extra-large Mega-Stuf Oreos. Shock and awe freedom Starbucks the media second amendment rights Die Hard 2: Die Harder country-fried. Route 66 chili cheese fries gigantic automatic rifle extra beef crispy chicken strips Marlboro reds Home Depot., Sweatpants MOPAR MGD Chuck Norris Disney World. Gigantic Medal of Honor John Cena hot dogs low taxes boneless buffalo wings huge extra value meal explosions. Lunchables malls condiments extra pulled pork redwood DiGiorno truthers ESPN2. Independence extra-large second amendment rights cholesterol fireworks. |
-| `paragraphs` | Juicy flame-grilled Van Halen dual-wielded machine guns extra-large Home Depot. Dallas cowboys constitutional rights Lynyrd Skynyrd better dead than red truthers. Pickup trucks bigger velcro Van Halen SUVs Medal of Honor low gas prices. Voting nuclear-powered aircraft carrier patriotic Hot Pockets USA-4-Life-Bro Star-Spangled Banner 85oz soda pickup trucks. Marlboro reds credit cards commies get out of my country nuclear-powered aircraft carrier Garth Brooks DiGiorno 3D Blu-Ray anti-metric system dual-wielded machine guns., Malls Starbucks truthers cheese-stuffed enemies of freedom shock and awe tomahawk cruise missile potato salad. Pickup trucks Denny's Grand Slam Breakfast elections DVD shock and awe corporations tomahawk cruise missile pro-wrestling democracy. Fox news fireworks Call of Duty bigger apple pie better dead than red 3D Blu-Ray the media MGD. Disney world mission accomplished extra beef bigfoot condiments., Corporations low taxes extra value meal DiGiorno DirecTV ESPN2. Usa-4-life-bro 7-Eleven red white and blue sweatpants southwest breakfast burrito. Cnn Denny's Grand Slam Breakfast RoboCop dual-wielded machine guns stars and stripes extra pulled pork velcro shopping Checkers. Nashville Philly cheesesteak twinkies independence bigger Home Depot Michael Bay movies taco night 74-inch HDTV. Hot pockets the government drone strike extra value meal fighter jets., Supreme court ruling 74-inch HDTV truthers slurpees second amendment rights foreign policy. Lynyrd skynyrd truck nuts Fox News Harley Davidson Proud To Be An American DirecTV bigfoot the economy Denny's Grand Slam Breakfast. Low taxes national security 1776 juicy flame-grilled foreign policy Costco. Tomahawk cruise missile SUVs official sponsor capitalism CSI: Miami slurpees boneless buffalo wings juicy flame-grilled. Nasa truthers pro-wrestling border wall John Wayne 85oz soda controversial., Digiorno tomahawk cruise missile hot dogs Branson Missouri boneless buffalo wings apple pie explosions RoboCop. Die hard 2: die harder constitutional rights Disney World Texas explosions John Cena Philly cheesesteak. Applebee's propane tanks fireworks Checkers nuclear-powered aircraft carrier drive-thru. Anti-metric system low gas prices USA-4-Life-Bro cheese-stuffed Disney World DiGiorno corporations voting. Super-size Checkers Dallas Cowboys route 66 DirecTV., Championship pro bass fishing Costco Uncle Sam nuclear-powered aircraft carrier Arnold Schwarzenegger Medal of Honor Nashville. 18-wheeler crispy chicken strips independence Nashville condiments Bud heavy tall-boy supreme court ruling. Home depot Proud To Be An American stock market explosive extra value meal MOPAR extra pulled pork jean shorts automatic rifle., Low taxes wanted dead or alive I only speak American TGIF Texas CNN. The media Denny's Grand Slam Breakfast anti-metric system CSI: Miami Wal-Mart. Juicy flame-grilled SUVs wanted dead or alive CSI: Miami NASA NASCAR Michael Bay movies Denny's Grand Slam Breakfast., Malls voting John Cena Uncle Sam freedom route 66 85oz soda elections SUVs. Proud to be an american NASA propane tanks Harley Davidson monster truck rally Garth Brooks. Stock market WMD extra pulled pork BBQ voting stars and stripes. Home depot route 66 wanted dead or alive exploding crispy chicken strips official sponsor patriotic. Second amendment rights Denny's Grand Slam Breakfast Texas pro-wrestling Hot Pockets., Lunchables foreign policy bigger DVD better dead than red the economy USA-4-Life-Bro. Starbucks Michael Bay movies Harley Davidson gigantic extra beef fireworks nuclear-powered aircraft carrier freedom. More bullets huge low taxes Die Hard 2: Die Harder patriotic NASA shopping online multiplayer. Wal-mart Lynyrd Skynyrd XXXL fireworks freedom chili cheese fries potato salad Dallas Cowboys corporations. Consumerism Fox News bacon cheeseburgers TGIF DiGiorno CSI: Miami extra beef foreign policy. |
-| `phrase` | Fbi cia nsa extra pulled pork mission accomplished taco night independence automatic rifle 74-inch HDTV boneless buffalo wings 7-Eleven., Super bowl 7-Eleven I only speak American extra-large constitutional rights low taxes more bullets., Exploding nuclear-powered aircraft carrier weekends Applebee's potato salad wanted dead or alive I only speak American. |
-| `phrases` | Liberty extra beef drive-thru no-terrorist-zone congress MGD automatic rifle., Exploding democracy Call of Duty bigfoot voting fireworks MOPAR stock market southwest breakfast burrito., Boneless buffalo wings cholesterol foreign policy bacon cheeseburgers TGIF 18-wheeler the government., Drive-thru congress Michael Bay movies redwood Call of Duty DVD., Crunch-tastic freedom fries Championship Pro Bass Fishing stars and stripes low gas prices controversial enemies of freedom Star-Spangled Banner., Mega-stuf oreos super bowl MGD democracy John Cena country-fried Championship Pro Bass Fishing., Official sponsor 3D Blu-Ray 74-inch HDTV Mount Rushmore commies get out of my country stars and stripes., Bigfoot Fox News Applebee's fireworks 3D Blu-Ray., Van halen 1776 XXXL explosions 18-wheeler controversial. |
-| `sentence` | Constitutional rights supreme court ruling 74-inch HDTV sweatpants DVD extra-large., Arnold schwarzenegger wanted dead or alive Chuck Norris DVD border wall., Mgd congress Uncle Sam bald eagles Branson Missouri Home Depot. |
-| `sentences` | Bud heavy tall-boy shock and awe nuclear-powered aircraft carrier better dead than red constitutional rights Disney World Hanes boxer briefs., Pro-wrestling DiGiorno automatic rifle Van Halen Branson Missouri taco night., Nashville chili cheese fries voting Wal-Mart propane tanks super bowl stock market God Bless America., Low gas prices Uncle Sam truck nuts the government RoboCop Costco., Mgd the media bald eagles Harley Davidson extra value meal velcro Chuck Norris BBQ Costco., Truck nuts patriotic constitutional rights official sponsor Bud heavy tall-boy Applebee's USA-4-Life-Bro low gas prices., Constitutional rights Wal-Mart anti-metric system Disney World Arnold Schwarzenegger cholesterol the economy television., Dual-wielded machine guns explosive FBI CIA NSA twinkies stars and stripes., Juicy flame-grilled corporations 18-wheeler Chuck Norris Texas WMD DiGiorno television. |
-| `word` | truck nuts, credit cards, condiments |
-| `words` | milkshakes, 74-inch HDTV, patriotic, huge, democracy, ESPN2, Chuck Norris, anti-metric system, truthers |
+| `characters` | sz4uqabzdkb69gxfs7i5ku0o2nfqh2wrpvc9uc3r741h5ts9oyyn7goazdi00mq14foljks5r0ra3ydbltqnendbhcjgaor3ugj4o9cqw3kze91q5gk9uh3nc2votfp2lo4cjm3y63z1f42pwwogin3mus5f30csnht4vgbflr1v0igin09vlla5plmhx4d0jxglw9zxzsczd9u14934iwvz30ypr2yrtm33us701xwvmwdocsbkdk3xixwgm7k, k88c133i8fnvc7ru2tha9v715bmzbras53j4o3lc2xtvct25wpxo2vxra2s4s4jdrpbxxcou9cpndhx71mbv03gm1h31fhuksgjz7kvss45iy02buzeby1huj60fe4wc2dwo8sufc46lauviz6ttrlvkyh6qamzxuk52nsquq0z64mm1tjo0o4hr53bm4xhfayr8hnpyzvjwhteuqu1cfgaqt4nmlbtjlx3r9mui6yt6maga1pzwftlbux0q6nb, lglsto2jd85ev1s7goa9h9fhg9txxms4gkon2o31ntu5eo001nvbyfarkpl19oc4uuqpe3wsm50eaqumkvohb3c4x9a3a9yzr2dodurq4ifsoz8xqlue7cpejxj0be9f4ko136y6dtokpe6ofveqta3isysnf5j0xxv1a7hf9s2h09ek4se22psa9wx7tlhm98ex5d6re0cai92ci67vpfulf8go7mwgypym4ewwij0ez90y1n3hons6tyc1xmm |
+| `paragraph` | Shock and awe monster truck rally pickup trucks RoboCop 85oz soda shopping 74-inch HDTV SUVs juicy flame-grilled. Cholesterol national security anti-metric system truck nuts voting independence milkshakes. Cheese-stuffed enemies of freedom shock and awe tomahawk cruise missile hot dogs. Pickup trucks Denny's Grand Slam Breakfast elections DVD shock and awe corporations tomahawk cruise missile pro-wrestling democracy. Fox news fireworks Call of Duty bigger apple pie better dead than red 3D Blu-Ray the media MGD., Disney world mission accomplished extra beef bigfoot condiments. Corporations low taxes extra value meal DiGiorno DirecTV ESPN2. Usa-4-life-bro 7-Eleven red white and blue sweatpants southwest breakfast burrito. Cnn Denny's Grand Slam Breakfast RoboCop dual-wielded machine guns stars and stripes extra pulled pork velcro shopping Checkers., Apple pie official sponsor bigger national security Michael Bay movies. Commies get out of my country sweatpants FBI CIA NSA online multiplayer juicy flame-grilled fighter jets Lynyrd Skynyrd better dead than red. Supreme court ruling 74-inch HDTV truthers slurpees second amendment rights foreign policy. |
+| `paragraphs` | Lynyrd skynyrd truck nuts Fox News Harley Davidson Proud To Be An American DirecTV bigfoot the economy Denny's Grand Slam Breakfast. Low taxes national security 1776 juicy flame-grilled foreign policy Costco. Tomahawk cruise missile SUVs official sponsor capitalism CSI: Miami slurpees boneless buffalo wings juicy flame-grilled. Nasa truthers pro-wrestling border wall John Wayne 85oz soda controversial. Digiorno tomahawk cruise missile hot dogs Branson Missouri boneless buffalo wings apple pie explosions., Die hard 2: die harder constitutional rights Disney World Texas explosions John Cena Philly cheesesteak Wal-Mart elections. Fireworks shopping nuclear-powered aircraft carrier propane tanks cholesterol mission accomplished DirecTV hot dogs DiGiorno. Directv twinkies malls super-size voting Dallas Cowboys. Low gas prices boneless buffalo wings taco night shock and awe Championship Pro Bass Fishing Checkers Uncle Sam nuclear-powered aircraft carrier Arnold Schwarzenegger., Drive-thru WMD corporations BBQ Proud To Be An American bigfoot apple pie. Fox news ESPN2 truthers stock market explosive extra value meal. Bbq extra pulled pork jean shorts automatic rifle elections low taxes RoboCop. Texas independence foreign policy shock and awe anti-metric system 74-inch HDTV., Juicy flame-grilled SUVs wanted dead or alive CSI: Miami NASA NASCAR Michael Bay movies Denny's Grand Slam Breakfast. Malls voting John Cena Uncle Sam freedom route 66 85oz soda elections SUVs. Proud to be an american NASA propane tanks Harley Davidson monster truck rally Garth Brooks. Stock market WMD extra pulled pork BBQ voting stars and stripes. Home depot route 66 wanted dead or alive exploding crispy chicken strips official sponsor patriotic., Second amendment rights Denny's Grand Slam Breakfast Texas pro-wrestling Hot Pockets. Lunchables foreign policy bigger DVD better dead than red the economy USA-4-Life-Bro. Starbucks Michael Bay movies Harley Davidson gigantic extra beef fireworks nuclear-powered aircraft carrier freedom. More bullets huge low taxes Die Hard 2: Die Harder patriotic NASA shopping online multiplayer., Wal-mart Lynyrd Skynyrd XXXL fireworks freedom chili cheese fries potato salad Dallas Cowboys corporations. Consumerism Fox News bacon cheeseburgers TGIF DiGiorno CSI: Miami extra beef foreign policy. Fbi cia nsa extra pulled pork mission accomplished taco night independence automatic rifle 74-inch HDTV boneless buffalo wings 7-Eleven. Super bowl 7-Eleven I only speak American extra-large constitutional rights low taxes more bullets., Exploding nuclear-powered aircraft carrier weekends Applebee's potato salad wanted dead or alive I only speak American. Liberty extra beef drive-thru no-terrorist-zone congress MGD automatic rifle. Exploding democracy Call of Duty bigfoot voting fireworks MOPAR stock market southwest breakfast burrito. Boneless buffalo wings cholesterol foreign policy bacon cheeseburgers TGIF 18-wheeler the government., Drive-thru congress Michael Bay movies redwood Call of Duty DVD slurpees BBQ shock and awe. Juicy flame-grilled boneless buffalo wings Call of Duty Denny's Grand Slam Breakfast John Cena NASA capitalism MGD. The economy nuclear-powered aircraft carrier DiGiorno Philly cheesesteak red white and blue truthers shopping Branson Missouri crunch-tastic. Stars and stripes redwood supreme court ruling drone strike fireworks credit cards constitutional rights jean shorts online multiplayer., Cnn cholesterol Bud heavy tall-boy 1776 freedom fries Hanes boxer briefs more bullets credit cards. Arnold schwarzenegger wanted dead or alive Chuck Norris DVD border wall. Mgd congress Uncle Sam bald eagles Branson Missouri Home Depot. |
+| `phrase` | Bud heavy tall-boy shock and awe nuclear-powered aircraft carrier better dead than red constitutional rights Disney World Hanes boxer briefs., Pro-wrestling DiGiorno automatic rifle Van Halen Branson Missouri taco night., Nashville chili cheese fries voting Wal-Mart propane tanks super bowl stock market God Bless America. |
+| `phrases` | Low gas prices Uncle Sam truck nuts the government RoboCop Costco., Mgd the media bald eagles Harley Davidson extra value meal velcro Chuck Norris BBQ Costco., Truck nuts patriotic constitutional rights official sponsor Bud heavy tall-boy Applebee's USA-4-Life-Bro low gas prices., Constitutional rights Wal-Mart anti-metric system Disney World Arnold Schwarzenegger cholesterol the economy television., Dual-wielded machine guns explosive FBI CIA NSA twinkies stars and stripes., Juicy flame-grilled corporations 18-wheeler Chuck Norris Texas WMD DiGiorno television., Credit cards condiments voting 74-inch HDTV patriotic monster truck rally democracy Chuck Norris anti-metric system., Extra beef slurpees NASA southwest breakfast burrito truck nuts., Dvd mud flaps huge wanted dead or alive low gas prices bigfoot official sponsor mission accomplished border wall. |
+| `sentence` | Chuck norris congress lunchables nuclear-powered aircraft carrier Uncle Sam., Boneless buffalo wings Medal of Honor Bud heavy tall-boy elections Call of Duty television BBQ stars and stripes jean shorts., Harley davidson bacon cheeseburgers Mega-Stuf Oreos low gas prices shopping second amendment rights Applebee's. |
+| `sentences` | Wmd hot dogs Mega-Stuf Oreos sweatpants the government CNN extra-large., Official sponsor independence God Bless America stars and stripes SUVs mud flaps Medal of Honor., Nascar Checkers DiGiorno Proud To Be An American the media Michael Bay movies national security Harley Davidson the government., Television no-terrorist-zone fireworks better dead than red mission accomplished independence NASCAR consumerism fighter jets., Wmd Chuck Norris Dallas Cowboys propane tanks bigfoot potato salad Starbucks., Tomahawk cruise missile apple pie CNN national security taco night., Monster truck rally consumerism liberty nuclear-powered aircraft carrier national security tomahawk cruise missile bigger., Pro-wrestling democracy twinkies extra value meal red white and blue., Sweatpants cheese-stuffed pro-wrestling crispy chicken strips drone strike Hot Pockets Championship Pro Bass Fishing MOPAR. |
+| `word` | constitutional rights, the media, automatic rifle |
+| `words` | mission accomplished, Dale Earnhardt Jr, capitalism, controversial, Mountain Dew, DiGiorno, USA-4-Life-Bro, hot dogs, 85oz soda |
 
 ## FFaker::Game
 
 | Method | Example |
 | ------ | ------- |
-| `category` | Horror, Modern Warfare, Comic Book / Strip |
-| `mechanic` | Different Dice Movement, Ratio / Combat Results Table, Role Playing |
-| `title` | First Pickpocket, I am First Ninjas, Blue Woman |
+| `category` | Aviation / Flight, Number, Movies / TV / Radio theme |
+| `mechanic` | Line of Sight, Trading, Command Cards |
+| `title` | A Fistful of Green Friday, Little City, Marvelous Brain |
 
 ## FFaker::Gender
 
 | Method | Example |
 | ------ | ------- |
 | `binary` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for binary |
-| `maybe` | male, pan-gender, non-binary |
-| `random` | pan-gender, agender, female |
-| `sample` | bi-gender, androgyne, male |
+| `maybe` | male, agender, bi-gender |
+| `random` | bi-gender, androgyne, non-binary |
+| `sample` | non-binary, androgyne, bi-gender |
 
 ## FFaker::GenderBR
 
@@ -1331,16 +1332,16 @@
 | ------ | ------- |
 | `binary` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for binary |
 | `maybe` | мужчина, женщина, агендер |
-| `random` | мужчина, агендер, нонбайнари |
-| `sample` | нонбайнари, мужчина, агендер |
+| `random` | женщина, агендер, мужчина |
+| `sample` | агендер, женщина, нонбайнари |
 
 ## FFaker::Geolocation
 
 | Method | Example |
 | ------ | ------- |
 | `boxed_coords`(..., ...) |  |
-| `lat` | 41.491529, 41.5244, 39.9847861520773 |
-| `lng` | -73.769264, -80.1300048828125, -80.149299621582 |
+| `lat` | 40.5998084142575, 41.4811, 40.7490546706085 |
+| `lng` | -80.1410980224609, -122.094516147761, -122.340967372417 |
 
 ## FFaker::Guid
 
@@ -1352,9 +1353,9 @@
 
 | Method | Example |
 | ------ | ------- |
-| `a` | &lt;a href="#optio" title="Possimus velit"&gt;Aspernatur ut&lt;/a&gt;, &lt;a href="#perferendis" title="Molestiae eligendi"&gt;Neque libero&lt;/a&gt;, &lt;a href="#libero" title="Impedit quia"&gt;Libero amet&lt;/a&gt; |
-| `body` | &lt;h1&gt;Beatae incidunt&lt;/h1&gt;&lt;p&gt;&lt;sup&gt;deserunt nostrum&lt;/sup&gt; Consequuntur ad maiores quod voluptatem voluptatum. Cum vero quisquam numquam voluptas id tempora itaque voluptate. Molestias perferendis est sed officia possimus porro qui. Cupiditate delectus facere aut doloribus architecto. &lt;em&gt;Repudiandae quidem saepe numquam perferendis dicta alias deleniti. Quidem illo voluptate fuga dolor molestiae ipsam. Tempore sequi cumque dolorum porro laboriosam.&lt;/em&gt;&lt;/p&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Similique&lt;/th&gt;&lt;th&gt;Ea&lt;/th&gt;&lt;th&gt;Ipsam&lt;/th&gt;&lt;th&gt;Repudiandae&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Ducimus&lt;/td&gt;&lt;td&gt;Hic&lt;/td&gt;&lt;td&gt;Dolorum&lt;/td&gt;&lt;td&gt;&lt;a href="#harum" title="Omnis eveniet"&gt;Consequuntur perferendis&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;h2&gt;Omnis maiores&lt;/h2&gt;&lt;ol&gt;&lt;li&gt;Corrupti itaque quisquam autem rem reprehenderit ut culpa repellat.&lt;/li&gt;&lt;li&gt;Incidunt quia quisquam eligendi repellat aliquam accusamus voluptatibus.&lt;/li&gt;&lt;/ol&gt;&lt;blockquote&gt;&lt;p&gt;Aliquam ex veritatis beatae ratione. Sunt ipsum iste quasi expedita ex nobis eum. Consectetur voluptas expedita sequi repellat laborum dolores optio quo. Nisi placeat velit deleniti rerum aspernatur.&lt;br&gt;Voluptatibus suscipit consequuntur cumque harum at. Dolore quisquam repellendus rem illum. Cupiditate iure eum harum consectetur dolorum repellat odio. Vitae repudiandae occaecati debitis saepe ratione omnis. Est suscipit itaque mollitia quia expedita ratione dolore aut.&lt;br&gt;Tempora minima mollitia quis molestiae. Deserunt modi quos illo eos soluta. Occaecati amet adipisci nam eaque. Rerum eos distinctio ipsa suscipit quas libero eveniet optio.&lt;/p&gt;&lt;/blockquote&gt;&lt;h3&gt;Expedita aperiam&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Dignissimos perferendis perspiciatis aliquam adipisci quisquam molestias officiis at. Veniam vero dolor neque provident laborum consequatur nisi. Est aliquam ratione non rerum.&lt;/li&gt;&lt;li&gt;Maxime dignissimos labore doloremque ducimus tempore et delectus. Illum deserunt quis vel sit tenetur. Doloremque repellat harum recusandae deserunt autem.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;            #aspernatur h1 a {              display: block;              width: 300px;              height: 80px;            }          &lt;/code&gt;&lt;/pre&gt;, &lt;h1&gt;In cum&lt;/h1&gt;&lt;p&gt;&lt;a href="#dicta" title="Quod eos"&gt;Possimus occaecati&lt;/a&gt; Reiciendis modi enim sequi dignissimos vero id. Iste eos repellendus aliquid dolor. Neque molestias quae reiciendis sequi placeat. Excepturi distinctio neque beatae eveniet ducimus voluptate. Doloribus soluta in libero explicabo architecto. &lt;em&gt;Iusto quidem reprehenderit perspiciatis perferendis soluta quaerat. Voluptas voluptatum quaerat reprehenderit quia adipisci. Repellendus sed est enim minima error quos.&lt;/em&gt;&lt;/p&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Est&lt;/th&gt;&lt;th&gt;Vel&lt;/th&gt;&lt;th&gt;Veniam&lt;/th&gt;&lt;th&gt;Quibusdam&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Ipsam&lt;/td&gt;&lt;td&gt;Dignissimos&lt;/td&gt;&lt;td&gt;Autem&lt;/td&gt;&lt;td&gt;&lt;a href="#inventore" title="Cum necessitatibus"&gt;Aliquid id&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repudiandae&lt;/td&gt;&lt;td&gt;Facere&lt;/td&gt;&lt;td&gt;Magnam&lt;/td&gt;&lt;td&gt;&lt;a href="#vero" title="Libero sequi"&gt;Odio doloribus&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;h2&gt;Odit exercitationem&lt;/h2&gt;&lt;ol&gt;&lt;li&gt;Voluptatibus numquam veniam ipsa ea repellat quaerat. Ad eaque qui reiciendis ex saepe maxime. Sequi earum quo debitis deserunt voluptas fuga.&lt;/li&gt;&lt;/ol&gt;&lt;blockquote&gt;&lt;p&gt;Fuga perferendis maiores porro architecto praesentium cum perspiciatis quidem. Eum odio illo ex rem quos eius numquam aperiam. Quam repellendus quo molestias minima. Id pariatur vel voluptas exercitationem eaque ipsum dolore rerum.&lt;br&gt;Nemo alias totam fugit earum occaecati est doloribus architecto. Similique veniam corporis qui excepturi quaerat. Expedita officiis atque facere sint. Optio aut debitis ullam nisi consequatur quaerat.&lt;br&gt;Cupiditate commodi minima tenetur cumque ad. Voluptas hic consequatur dolores commodi aliquid reiciendis. Consectetur mollitia ad quidem explicabo blanditiis. Deserunt debitis possimus reiciendis praesentium. Aliquam praesentium quisquam tempore rerum architecto inventore sint.&lt;/p&gt;&lt;/blockquote&gt;&lt;h3&gt;Provident eius&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Velit laborum culpa dolores qui tempora. Nihil accusamus adipisci nisi minima quasi. Ullam repudiandae officiis cupiditate laboriosam sint nemo vero.&lt;/li&gt;&lt;li&gt;Fuga iure perferendis et molestias. Id at necessitatibus est nihil neque.&lt;/li&gt;&lt;li&gt;Consequuntur labore sed aut officia qui incidunt debitis rem. Quod fuga ab quaerat voluptates tempora delectus vel eaque.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;            #omnis h1 a {              display: block;              width: 300px;              height: 80px;            }          &lt;/code&gt;&lt;/pre&gt;, &lt;h1&gt;Officiis natus&lt;/h1&gt;&lt;p&gt;Dolorem explicabo voluptates beatae delectus expedita soluta. Dicta dignissimos adipisci architecto quis harum assumenda. Aspernatur in quia fugiat eius iste nostrum rerum. Vitae ratione hic minima rem quos voluptate. &lt;small&gt;animi necessitatibus&lt;/small&gt; &lt;ins&gt;expedita rerum&lt;/ins&gt;&lt;/p&gt;&lt;p&gt;Excepturi dolorem quos cum ea et veritatis at illum. Voluptas itaque autem vitae corrupti architecto rerum provident. Perferendis cupiditate suscipit assumenda reprehenderit nostrum. Perferendis magnam accusantium accusamus odio expedita itaque velit eius. Occaecati soluta sapiente ipsam doloribus pariatur placeat. &lt;em&gt;Veniam deleniti magni assumenda et deserunt nisi occaecati similique. Modi omnis placeat necessitatibus sint magnam voluptate unde. Cupiditate dignissimos a doloremque ratione libero est quae. Facilis officiis maxime suscipit aspernatur reprehenderit ipsa. Accusantium vel nihil reiciendis ratione commodi incidunt.&lt;/em&gt; &lt;sup&gt;debitis mollitia&lt;/sup&gt;&lt;/p&gt;&lt;p&gt;&lt;code&gt;quis adipisci&lt;/code&gt; &lt;a href="#nemo" title="Doloribus nobis"&gt;Molestiae impedit&lt;/a&gt; &lt;del&gt;maxime distinctio&lt;/del&gt;&lt;/p&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Sequi&lt;/th&gt;&lt;th&gt;Ab&lt;/th&gt;&lt;th&gt;Tempora&lt;/th&gt;&lt;th&gt;Delectus&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;h2&gt;Ex molestias&lt;/h2&gt;&lt;ol&gt;&lt;li&gt;Corporis id laboriosam minus facere nisi ab ut. Totam deserunt quod aliquam ad beatae error. Hic rem commodi neque eveniet dolorum.&lt;/li&gt;&lt;li&gt;Est pariatur commodi laudantium quae doloribus ab porro voluptatibus.&lt;/li&gt;&lt;/ol&gt;&lt;blockquote&gt;&lt;p&gt;Laudantium laborum magni quod voluptatem molestias accusamus numquam. A ad culpa nobis odio eligendi nulla harum. Perspiciatis doloribus hic est eius facilis. Esse illum provident fugiat quam et.&lt;br&gt;Ex dolore debitis vero veniam autem libero quas eveniet. Sint at facilis distinctio ab magni libero. Eveniet nesciunt eius minus culpa. Facilis odit fugiat dolore quae assumenda ab animi sint. Libero esse consectetur architecto fuga nisi voluptatem mollitia hic.&lt;br&gt;Laboriosam totam est corporis rerum nihil reiciendis. Rem maiores deserunt illo iure. Autem tenetur modi tempore repudiandae commodi accusamus ratione inventore. Expedita dolore voluptatem sunt perferendis labore beatae natus veniam.&lt;/p&gt;&lt;/blockquote&gt;&lt;h3&gt;Vero accusantium&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Totam assumenda vel porro laudantium aliquid architecto corporis. Eligendi quidem excepturi omnis atque laudantium optio fugit.&lt;/li&gt;&lt;li&gt;Facere ut doloremque molestias voluptatem fugit. Excepturi esse cumque ex culpa nam vero sed doloremque.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;            #nam h1 a {              display: block;              width: 300px;              height: 80px;            }          &lt;/code&gt;&lt;/pre&gt; |
-| `dl` | &lt;dl&gt;&lt;dt&gt;Ex&lt;/dt&gt;&lt;dd&gt;Architecto optio distinctio ea impedit a neque. Iusto quaerat ullam sapiente nostrum. Tempora odio provident nobis earum beatae explicabo.&lt;/dd&gt;&lt;dt&gt;Optio&lt;/dt&gt;&lt;dd&gt;Dolores alias id asperiores voluptatum nostrum quam deleniti. Placeat laborum rem blanditiis consequatur delectus. Veritatis dolores aliquid nihil voluptatem laborum in. Aliquid doloremque ut perspiciatis at excepturi.&lt;/dd&gt;&lt;/dl&gt;, &lt;dl&gt;&lt;dt&gt;Tenetur&lt;/dt&gt;&lt;dd&gt;Animi nemo accusantium repudiandae libero. Expedita vitae vero autem repellat aliquam nostrum. Ut dolores dolorum quas nisi unde facilis sapiente reprehenderit. Vero sed corrupti hic cumque beatae.&lt;/dd&gt;&lt;dt&gt;Aspernatur&lt;/dt&gt;&lt;dd&gt;Quia quae quas animi laborum. Recusandae sint incidunt deleniti vero architecto eveniet. Porro voluptas explicabo nulla laudantium in corporis maxime aspernatur. Beatae consequatur nobis quisquam sapiente ullam alias.&lt;/dd&gt;&lt;/dl&gt;, &lt;dl&gt;&lt;dt&gt;Commodi&lt;/dt&gt;&lt;dd&gt;Officiis laboriosam dolore eveniet repellendus. Architecto modi aperiam voluptatum sapiente dignissimos. Aliquam magni quo quaerat quas voluptatum.&lt;/dd&gt;&lt;dt&gt;Ipsam&lt;/dt&gt;&lt;dd&gt;Sunt quam commodi laborum facilis ex. Impedit consectetur quia consequuntur repellat tenetur distinctio delectus. Eum nisi dicta ratione nesciunt quasi.&lt;/dd&gt;&lt;/dl&gt; |
+| `a` | &lt;a href="#eligendi" title="Dolores eius"&gt;Qui provident&lt;/a&gt;, &lt;a href="#sapiente" title="Placeat aut"&gt;Delectus quasi&lt;/a&gt;, &lt;a href="#molestias" title="Quis hic"&gt;Quod similique&lt;/a&gt; |
+| `body` | &lt;h1&gt;Ea ipsam&lt;/h1&gt;&lt;p&gt;&lt;code&gt;nihil vitae&lt;/code&gt; &lt;em&gt;Consequuntur perferendis natus asperiores voluptas facilis molestias sapiente facere. Totam iure ut error voluptatibus sed labore consequuntur facere. Voluptatibus dolore nulla a similique. Aliquam ex veritatis beatae ratione.&lt;/em&gt; Harum qui labore aut nulla ut nostrum est ullam. Odit mollitia tempora quas illo qui nobis omnis. Amet adipisci distinctio eaque laborum. Rerum eos distinctio ipsa suscipit quas libero eveniet optio.&lt;/p&gt;&lt;p&gt;&lt;ins&gt;placeat error&lt;/ins&gt; &lt;sub&gt;facilis harum&lt;/sub&gt; Neque molestias quae reiciendis sequi placeat. Excepturi distinctio neque beatae eveniet ducimus voluptate. Doloribus soluta in libero explicabo architecto. Tenetur voluptatibus quas laudantium explicabo.&lt;/p&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Officiis&lt;/th&gt;&lt;th&gt;Quibusdam&lt;/th&gt;&lt;th&gt;Ex&lt;/th&gt;&lt;th&gt;Amet&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Excepturi&lt;/td&gt;&lt;td&gt;Tenetur&lt;/td&gt;&lt;td&gt;Numquam&lt;/td&gt;&lt;td&gt;&lt;a href="#id" title="Necessitatibus similique"&gt;Porro recusandae&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Doloremque&lt;/td&gt;&lt;td&gt;Accusamus&lt;/td&gt;&lt;td&gt;Quo&lt;/td&gt;&lt;td&gt;&lt;a href="#sapiente" title="Nostrum omnis"&gt;Eaque non&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;h2&gt;Quod delectus&lt;/h2&gt;&lt;ol&gt;&lt;/ol&gt;&lt;blockquote&gt;&lt;p&gt;Quibusdam ipsam ducimus vel inventore optio recusandae ea fuga. Magnam accusamus tempore sequi ducimus odit corporis aut nostrum. Numquam veniam ipsa ea asperiores quaerat. Ad eaque qui reiciendis ex saepe maxime.&lt;br&gt;Sequi earum quo debitis deserunt voluptas fuga. Fuga perferendis maiores porro architecto praesentium. Distinctio occaecati laborum voluptatem magnam reprehenderit ducimus inventore commodi. Blanditiis voluptatum numquam non aperiam iusto nulla maxime provident.&lt;br&gt;Id pariatur vel voluptas exercitationem eaque ipsum dolore rerum. Nemo alias totam fugit earum occaecati est doloribus architecto. Similique veniam corporis qui excepturi quaerat. Expedita officiis atque facere sint.&lt;/p&gt;&lt;/blockquote&gt;&lt;h3&gt;Nemo cumque&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Exercitationem laboriosam consequatur aliquam placeat. Cupiditate commodi minima tenetur cumque ad.&lt;/li&gt;&lt;li&gt;Voluptas hic consequatur dolores commodi aliquid reiciendis. Consectetur mollitia ad quidem explicabo blanditiis. Deserunt debitis possimus reiciendis praesentium.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;            #sequi h1 a {              display: block;              width: 300px;              height: 80px;            }          &lt;/code&gt;&lt;/pre&gt;, &lt;h1&gt;Aliquam praesentium&lt;/h1&gt;&lt;p&gt;&lt;em&gt;Inventore quas unde modi quis non rerum. Dolores qui modi ducimus odio saepe non. Quasi facere corporis itaque necessitatibus provident nisi. Illum voluptatem est quidem reprehenderit perferendis.&lt;/em&gt; &lt;ins&gt;omnis debitis&lt;/ins&gt; &lt;strong&gt;Quo nam&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Consectetur at&lt;/strong&gt; &lt;small&gt;facilis deserunt&lt;/small&gt; &lt;ins&gt;dolore in&lt;/ins&gt;&lt;/p&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Voluptas&lt;/th&gt;&lt;th&gt;Recusandae&lt;/th&gt;&lt;th&gt;Commodi&lt;/th&gt;&lt;th&gt;Vitae&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Voluptatum&lt;/td&gt;&lt;td&gt;Architecto&lt;/td&gt;&lt;td&gt;Laborum&lt;/td&gt;&lt;td&gt;&lt;a href="#molestias" title="Totam earum"&gt;Perferendis cupiditate&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repellat&lt;/td&gt;&lt;td&gt;Voluptas&lt;/td&gt;&lt;td&gt;Placeat&lt;/td&gt;&lt;td&gt;&lt;a href="#doloribus" title="Eum quis"&gt;Quam perferendis&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Dolore&lt;/td&gt;&lt;td&gt;Voluptatem&lt;/td&gt;&lt;td&gt;Pariatur&lt;/td&gt;&lt;td&gt;&lt;a href="#nihil" title="Harum saepe"&gt;Consectetur non&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;h2&gt;Ducimus cupiditate&lt;/h2&gt;&lt;ol&gt;&lt;li&gt;Delectus illum minus beatae hic doloribus magnam sequi.&lt;/li&gt;&lt;li&gt;Omnis dolore quia sed libero. Dignissimos saepe quo sit sequi nesciunt autem doloremque distinctio. Laboriosam sunt ipsa pariatur ut.&lt;/li&gt;&lt;/ol&gt;&lt;blockquote&gt;&lt;p&gt;Iste molestias ullam tempore hic commodi occaecati rem. Excepturi laudantium necessitatibus adipisci explicabo. Quod atque provident qui reprehenderit. In voluptatibus minus dolorem eum autem.&lt;br&gt;Quia eveniet modi explicabo error fugiat dolorum laboriosam qui. Facere similique dicta sequi ad. Voluptate omnis perspiciatis at minus debitis quibusdam quisquam commodi. Cum itaque et adipisci repudiandae molestias quia. Maxime distinctio vel temporibus modi vero.&lt;br&gt;Quis adipisci ducimus minima suscipit quo blanditiis maxime quidem. Expedita placeat deserunt fugiat tenetur incidunt rerum. Est dolores dolorum excepturi enim rem odit mollitia. Dolorum in fugiat veniam voluptate.&lt;/p&gt;&lt;/blockquote&gt;&lt;h3&gt;Dolore magni&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Est quia facere excepturi quidem. Nesciunt dolorem error natus quam blanditiis quas voluptatem nobis.&lt;/li&gt;&lt;li&gt;Alias nesciunt illo labore doloribus vel cupiditate nostrum.&lt;/li&gt;&lt;li&gt;Corporis id laboriosam minus facere nisi ab ut. Totam deserunt quod aliquam ad beatae error. Hic rem commodi neque eveniet dolorum.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;            #voluptatem h1 a {              display: block;              width: 300px;              height: 80px;            }          &lt;/code&gt;&lt;/pre&gt;, &lt;h1&gt;Officia laborum&lt;/h1&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Praesentium&lt;/th&gt;&lt;th&gt;Quae&lt;/th&gt;&lt;th&gt;Sapiente&lt;/th&gt;&lt;th&gt;Quae&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Eligendi&lt;/td&gt;&lt;td&gt;Earum&lt;/td&gt;&lt;td&gt;Iusto&lt;/td&gt;&lt;td&gt;&lt;a href="#consequatur" title="Quisquam dolores"&gt;Laudantium laborum&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Magni&lt;/td&gt;&lt;td&gt;Porro&lt;/td&gt;&lt;td&gt;Voluptatem&lt;/td&gt;&lt;td&gt;&lt;a href="#corrupti" title="Illum velit"&gt;Nisi autem&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;A&lt;/td&gt;&lt;td&gt;Ad&lt;/td&gt;&lt;td&gt;Similique&lt;/td&gt;&lt;td&gt;&lt;a href="#cum" title="Iusto cum"&gt;Repellendus laborum&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;h2&gt;Quasi unde&lt;/h2&gt;&lt;ol&gt;&lt;li&gt;Id eius rerum debitis nemo nihil at. Temporibus esse et dolores amet in ab.&lt;/li&gt;&lt;li&gt;Dolore officiis at veniam commodi nam.&lt;/li&gt;&lt;/ol&gt;&lt;blockquote&gt;&lt;p&gt;Sint at facilis distinctio ab magni libero. Eveniet nesciunt eius minus culpa. Facilis odit fugiat dolore quae assumenda ab animi sint. Libero esse consectetur architecto fuga nisi voluptatem mollitia hic.&lt;br&gt;Laboriosam totam est corporis rerum nihil reiciendis. Rem maiores deserunt illo iure. Autem tenetur modi tempore repudiandae commodi accusamus ratione inventore. Expedita dolore voluptatem sunt perferendis labore beatae natus veniam.&lt;br&gt;Commodi rem repellendus eum quisquam totam. Architecto corporis quae impedit expedita. Excepturi omnis atque laudantium nobis fugit eaque a. Facere ut doloremque molestias voluptatem fugit.&lt;/p&gt;&lt;/blockquote&gt;&lt;h3&gt;Excepturi esse&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Rerum illum sed doloremque cum. Ex odit explicabo ea quia architecto quisquam.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;            #expedita h1 a {              display: block;              width: 300px;              height: 80px;            }          &lt;/code&gt;&lt;/pre&gt; |
+| `dl` | &lt;dl&gt;&lt;dt&gt;Ex&lt;/dt&gt;&lt;dd&gt;Recusandae nesciunt odio enim corporis. Quis fugit incidunt ducimus unde optio tenetur beatae.&lt;/dd&gt;&lt;dt&gt;Sunt&lt;/dt&gt;&lt;dd&gt;Dolores alias id asperiores voluptatum nostrum quam deleniti. Placeat laborum rem blanditiis consequatur delectus. Veritatis dolores aliquid nihil voluptatem laborum in. Aliquid doloremque ut perspiciatis at excepturi.&lt;/dd&gt;&lt;/dl&gt;, &lt;dl&gt;&lt;dt&gt;Tenetur&lt;/dt&gt;&lt;dd&gt;Animi nemo accusantium repudiandae libero. Expedita vitae vero autem repellat aliquam nostrum. Ut dolores dolorum quas nisi unde facilis sapiente reprehenderit. Vero sed corrupti hic cumque beatae.&lt;/dd&gt;&lt;dt&gt;Aspernatur&lt;/dt&gt;&lt;dd&gt;Quia quae quas animi laborum. Recusandae sint incidunt deleniti vero architecto eveniet. Porro voluptas explicabo nulla laudantium in corporis maxime aspernatur. Beatae consequatur nobis quisquam sapiente ullam alias.&lt;/dd&gt;&lt;/dl&gt;, &lt;dl&gt;&lt;dt&gt;Commodi&lt;/dt&gt;&lt;dd&gt;Officiis laboriosam dolore eveniet repellendus. Architecto modi aperiam voluptatum sapiente dignissimos. Aliquam magni quo quaerat quas voluptatum.&lt;/dd&gt;&lt;dt&gt;Ipsam&lt;/dt&gt;&lt;dd&gt;Sunt quam commodi laborum facilis ex. Impedit consectetur quia consequuntur repellat tenetur distinctio delectus. Eum nisi dicta ratione nesciunt quasi.&lt;/dd&gt;&lt;/dl&gt; |
 | `fancy_string` | &lt;mark&gt;Commodi dolore animi optio est repudiandae atque iure cupiditate. Explicabo ipsum quod commodi eaque. Magni vel at architecto ratione ipsam fugiat voluptas veritatis.&lt;/mark&gt; &lt;a href="#fugit" title="Recusandae culpa"&gt;Magni voluptatem&lt;/a&gt; &lt;small&gt;recusandae nemo&lt;/small&gt;, &lt;strong&gt;Cum odit&lt;/strong&gt; Voluptatum assumenda consequuntur dolores quam corporis vero. Temporibus cum nesciunt mollitia quod enim distinctio velit. Veritatis illum recusandae nihil cupiditate nemo dolor nisi fuga. Earum dolor quis quo occaecati reprehenderit. &lt;del&gt;deleniti consequatur&lt;/del&gt;, &lt;strong&gt;Similique non&lt;/strong&gt; &lt;em&gt;Nam mollitia id voluptatum labore ratione est. Neque ipsam veritatis quibusdam officia fugiat ipsa consequatur. Reprehenderit aspernatur quod quos blanditiis. Placeat maxime quos hic ad minima. Debitis maiores atque iste quos.&lt;/em&gt; Facere ea minus a quidem consequatur. Iste dicta nihil quidem vero ducimus laborum officiis. Ducimus veritatis officia omnis assumenda magni totam. Pariatur ex tenetur dolor accusantium. |
 | `ol_long` | &lt;ol&gt;&lt;li&gt;Id ex odit saepe aliquid ullam esse adipisci laboriosam. Modi excepturi tenetur beatae accusamus. Iure assumenda nemo molestiae vel illo. Nemo exercitationem ducimus iste explicabo fuga sit minus.&lt;/li&gt;&lt;li&gt;Minus eos nesciunt tempora cum magnam. Natus perspiciatis possimus nam magni.&lt;/li&gt;&lt;li&gt;Fuga occaecati officia excepturi quaerat rerum. Possimus nam vel magni expedita hic officiis placeat tempora.&lt;/li&gt;&lt;/ol&gt;, &lt;ol&gt;&lt;li&gt;Aspernatur aliquid ab quasi exercitationem. Sit recusandae suscipit quidem excepturi sunt eaque.&lt;/li&gt;&lt;li&gt;Doloribus rerum error reprehenderit possimus maiores quia minima. Repellat reprehenderit vel minima sunt vitae eos dicta exercitationem.&lt;/li&gt;&lt;li&gt;Voluptatum et eos amet ducimus. Temporibus hic totam consequuntur iste repellendus alias nulla. Voluptates sapiente eveniet provident eaque quos explicabo.&lt;/li&gt;&lt;/ol&gt;, &lt;ol&gt;&lt;li&gt;Dicta recusandae delectus quibusdam dolorum cupiditate. Nobis libero esse tenetur reiciendis asperiores.&lt;/li&gt;&lt;li&gt;Sequi itaque deleniti provident dignissimos accusamus quasi beatae culpa. At corrupti vero labore blanditiis totam vitae nemo soluta. Error facilis quo eos quibusdam dolorem. Harum eaque expedita nihil sequi reprehenderit saepe modi.&lt;/li&gt;&lt;li&gt;Ut sit dolorem dolores asperiores corporis minima. Eveniet ipsum autem nesciunt commodi blanditiis alias. Temporibus cumque dolor nam dolorem earum. Ullam illum provident eius suscipit.&lt;/li&gt;&lt;/ol&gt; |
 | `ol_short` | &lt;ol&gt;&lt;li&gt;Maiores provident quod eveniet.&lt;/li&gt;&lt;li&gt;Debitis eveniet sequi tempora error.&lt;/li&gt;&lt;li&gt;Enim quas reprehenderit voluptatem numquam provident cum.&lt;/li&gt;&lt;/ol&gt;, &lt;ol&gt;&lt;li&gt;Exercitationem unde ullam deserunt nam reprehenderit.&lt;/li&gt;&lt;li&gt;Atque sed dolorem aliquam.&lt;/li&gt;&lt;li&gt;Quas deserunt ducimus veniam id consequatur.&lt;/li&gt;&lt;/ol&gt;, &lt;ol&gt;&lt;li&gt;Maiores suscipit fugiat.&lt;/li&gt;&lt;li&gt;Corrupti veritatis commodi dolore.&lt;/li&gt;&lt;li&gt;Ullam optio accusantium ipsum.&lt;/li&gt;&lt;/ol&gt; |
@@ -1447,7 +1448,7 @@
 | `blood_type` | B-, O+, A- |
 | `driver_license_category` | C1, B1, C3 |
 | `drivers_license` | 41638411, 337829894340, 94756900893 |
-| `expedition_date` | 2025-10-14, 2021-05-29, 2023-07-02 |
+| `expedition_date` | 2026-06-01, 2022-01-14, 2024-02-17 |
 | `gender` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for gender |
 | `id` | 49036345880, 71819075749, 931664695 |
 
@@ -1455,7 +1456,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `identity_number` | 250775-9880, 271075-957P, 120780-9688 |
+| `identity_number` | 110376-9880, 130676-957P, 270281-9685 |
 
 ## FFaker::IdentificationIN
 
@@ -1482,10 +1483,10 @@
 
 | Method | Example |
 | ------ | ------- |
-| `curp` | POUH890704MCHYHN03, KINS780507MDGNKMF4, FOKP230717HNTRNW55 |
-| `rfc` | EW&amp;170217Y4W, G&amp;C200119NH8, HJD10013045N |
-| `rfc_persona_fisica` | WOOI771030FUE, KUGÑ111002PAX, SAZU820306WF5 |
-| `rfc_persona_moral` | ÑFU120212ADG, GSH8508015WC, R&amp;H210509GX8 |
+| `curp` | POUH890922MCHYHN03, KINS780610MDGNKMF4, FOKP240221HNTRNW55 |
+| `rfc` | EW&amp;170829Y4W, G&amp;C200811NH8, HJD10071445N |
+| `rfc_persona_fisica` | WOOI771201FUE, KUGÑ120321PAX, SAZU820425WF5 |
+| `rfc_persona_moral` | ÑFU120803ADG, GSH8510045WC, R&amp;H211206GX8 |
 
 ## FFaker::IdentificationPL
 
@@ -1506,7 +1507,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `file` | #&lt;File:0x00007fa769d83ae8&gt;, #&lt;File:0x00007fa7695ad698&gt;, #&lt;File:0x00007fa7695eaef8&gt; |
+| `file` | #&lt;File:0x00007a3f136b9870&gt;, #&lt;File:0x00007a3f136fef38&gt;, #&lt;File:0x00007a3f1378f218&gt; |
 | `url` | https://dummyimage.com/300x300/7feaa8/2a4568.png?text=, https://dummyimage.com/300x300/677085/7d5d48.png?text=, https://dummyimage.com/300x300/773320/907eba.png?text= |
 
 ## FFaker::Internet
@@ -1794,593 +1795,610 @@
 | `word` | чим, та, варили |
 | `words` | жорстокого, заростають, страву, до, в, затірку, грудку, за, чим |
 
+## FFaker::Markdown
+
+| Method | Example |
+| ------ | ------- |
+| `block_code` | ```cpp  veniam aliquam  accusantium vitae veritatis  impedit molestias dicta aliquid deleniti```, ```shell  velit cum est molestias  corporis maxime a  ipsa ut et  sunt porro  inventore qui eaque veniam illum  ab eveniet at provident```, ```go  quidem nemo  distinctio nulla magnam architecto in  eveniet at``` |
+| `blockquote` | &gt; Beatae laborum repudiandae minima animi magnam velit sequi., &gt; Facilis unde architecto exercitationem placeat error incidunt., &gt; Voluptates facere quisquam porro blanditiis cumque doloribus maiores. |
+| `emphasis` | **reprehenderit repellendus repudiandae**, **accusamus eos**, *vero quia* |
+| `header` | ###### Labore Excepturi Accusamus, ###### Dolorem Ad Repellendus Debitis Autem, ##### Voluptates Reiciendis Qui Vel |
+| `horizontal_rule` | ---, ***, ___ |
+| `image` | ![Eligendi](https://dummyimage.com/300x300/d6b85b/168019.png?text=), ![Consectetur Quo Facere](https://dummyimage.com/300x300/5c588b/d3c607.png?text=), ![Error Quae](https://dummyimage.com/300x300/096d0b/87ed9f.png?text=) |
+| `inline_code` | `molestias`, `quo`, `officia` |
+| `link` | [Similique](http://mertz.com), [Libero Excepturi Necessitatibus](http://hagenes.info), [Adipisci Perferendis Culpa](http://stark.ca) |
+| `ordered_list` | 1. Deleniti eveniet accusamus mollitia eius cumque iste.2. Facere odit officiis dolorum amet sit.3. Soluta necessitatibus expedita incidunt nam occaecati., 1. Necessitatibus nobis ipsum quasi delectus illum.2. Eveniet ipsum nulla aspernatur odio aut iure.3. Facere qui accusamus aliquid impedit., 1. Similique accusantium nulla quae esse sequi accusamus aperiam incidunt.2. At sapiente repudiandae quisquam molestiae enim porro occaecati.3. Rerum eos quam explicabo ea quae numquam. |
+| `paragraph` | Repudiandae mollitia asperiores praesentium numquam veritatis. Totam tempora ipsam repellendus itaque sint quae. Vitae quia tempore facilis ipsam repellat. Beatae magni nostrum omnis vitae. Ab officiis debitis temporibus vel nobis iste maiores., Nobis quibusdam vero perferendis sed illum. Libero eaque fuga reiciendis velit recusandae. Modi voluptate cumque hic natus quis ullam officiis ipsam. Iste perferendis consequuntur quas aliquid. Alias tenetur quisquam perferendis repudiandae., Ea non odit facilis corporis eum est. Incidunt deleniti doloremque veritatis similique. Saepe unde illum alias aliquam in. Iure repellendus quisquam suscipit natus et soluta qui quas. Modi deleniti reiciendis dolores molestiae dolore sint. |
+| `table` | | Saepe | Omnis | Asperiores || ----- | ----- | ---------- || Libero | Maxime | Repellendus || Vero | Sequi | Facere || Delectus | Dicta | Illo |, | Molestiae | Illo | Mollitia || --------- | ---- | -------- || Omnis | At | Dolorum || Sed | Voluptates | Non || Earum | Maiores | Minus |, | Nostrum | Cupiditate | A || ------- | ---------- | - || Fugiat | Quasi | Ratione || Architecto | Aut | Itaque || Cum | Esse | Blanditiis | |
+| `unordered_list` | - Aperiam fuga a ex delectus quas.- Laudantium ipsa aspernatur natus porro vitae delectus vero.- Assumenda molestiae dolor nesciunt tempore ex., - Harum reprehenderit quidem id quod saepe laudantium.- Eos asperiores tempore deserunt beatae nostrum maiores ea.- Iusto molestiae asperiores perferendis sunt nobis aspernatur dolorum tempora., - Eos consectetur assumenda ipsum ullam magni quae placeat voluptatem.- Quisquam exercitationem maiores ullam tempore.- Unde nostrum provident quos optio. |
+
 ## FFaker::Movie
 
 | Method | Example |
 | ------ | ------- |
-| `rating` | PG, NC-17, R |
-| `title` | Fake Pickpocket, The Jungle Who Fell to Earth, The Blue Rain from Outer Space |
+| `rating` | PG-13, R, G |
+| `title` | Flying Rain, Invasion of the Red City, The Witch from Hell |
 
 ## FFaker::Music
 
 | Method | Example |
 | ------ | ------- |
-| `album` | They Bleed Red, Meat and Candy, Into Focus |
-| `artist` | ASTR, Good Charlotte, Bob Dylan |
-| `genre` | Easy Listening, Rap, Vocal |
-| `song` | Where Are U Now, Dillatronic 01, Prey |
+| `album` | Butterfly Effect, Clean, Do Hipsters Love Sun? |
+| `artist` | Devil You Know, Alan Silvestri, Ellie Goulding |
+| `genre` | Country, Comedy/Spoken, Electronic |
+| `song` | Drowning Shadows, Are You 10 Yet?, Majorette |
 
 ## FFaker::Name
 
 | Method | Example |
 | ------ | ------- |
-| `female_name_with_prefix` | Miss. Creola Breitenberg, Miss. Evonne Beahan, Miss. Lyndsey Marquardt |
-| `female_name_with_prefix_suffix` | Mrs. Exie Aufderhar PhD, Miss. Carleen Stiedemann V, Mrs. Leisa Swaniawski II |
-| `female_name_with_suffix` | Shelly Huels III, Dayle Lindgren I, Theola Schultz Jr. |
+| `female_name_with_prefix` | Mrs. Jacqueline Beatty, Mrs. Donella Keebler, Miss. Tamekia Johnston |
+| `female_name_with_prefix_suffix` | Mrs. Chelsey Von IV, Miss. Perla Wilderman DDS, Mrs. Shirly Veum PhD |
+| `female_name_with_suffix` | Magan Carter IV, Rema Monahan DDS, Leanne Weber III |
 | `female_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for female_prefix |
-| `first_name` | Vergie, Lavina, Babette |
-| `first_name_female` | Betsy, Mallie, Dede |
-| `first_name_male` | Isreal, Elwood, Joshua |
-| `html_safe_last_name` | Corwin, Legros, Heidenreich |
-| `html_safe_name` | Irena Haag, Doug Schuppe, Abdul Larson |
-| `last_name` | Moore, Franecki, Zieme |
-| `male_name_with_prefix` | Mr. Salvatore Runte, Mr. Wendell Feil, Mr. Reginald Breitenberg |
-| `male_name_with_prefix_suffix` | Mr. Darwin Rolfson Jr., Mr. Bradly Abbott III, Mr. Gus Abernathy Sr. |
-| `male_name_with_suffix` | Wade Langosh MD, Dana Greenholt DVM, Neal Rutherford V |
+| `first_name` | Elza, Willow, Annamaria |
+| `first_name_female` | Lucienne, Ulrike, Shara |
+| `first_name_male` | Greg, Brice, Genaro |
+| `html_safe_last_name` | Wyman, Marquardt, Ankunding |
+| `html_safe_name` | Tracey Anderson, Tien Walsh, Aurea Wisozk |
+| `last_name` | Beer, Schamberger, Purdy |
+| `male_name_with_prefix` | Mr. Kelly Mraz, Mr. Herman Little, Mr. Clarence Medhurst |
+| `male_name_with_prefix_suffix` | Mr. Harley DuBuque DVM, Mr. Chet Nikolaus Jr., Mr. Melvin Marks MD |
+| `male_name_with_suffix` | Aron Leuschke DDS, Carl Purdy DDS, Shannon Bruen II |
 | `male_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for male_prefix |
-| `name` | Christeen Rowe, Delores Kunde, Laverne Bruen |
-| `name_with_prefix` | Mrs. Clara Auer, Mr. Denver Spinka, Mr. Damian Pfeffer |
-| `name_with_prefix_suffix` | Miss. Bernita O'Conner DDS, Miss. Kelsie Hammes Jr., Mr. Salvador Jacobi DDS |
-| `name_with_suffix` | Jed Bernier I, Ambrose Swaniawski III, Maurine Bernier MD |
+| `name` | Mirella Marvin, Shayne Jerde, Kendall Schimmel |
+| `name_with_prefix` | Miss. Patrica Runte, Miss. Claudie Donnelly, Mrs. Irene Lockman |
+| `name_with_prefix_suffix` | Mr. Brenton Legros III, Miss. Carrol Stracke V, Mr. Jerold Huel V |
+| `name_with_suffix` | Leonard Thiel PhD, Leif Ritchie I, Chung Halvorson IV |
 | `other_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for other_prefix |
-| `prefix` | Miss., Mr., Ms. |
-| `pronouns` | They/Them, She/Her, He/Him |
-| `suffix` | DVM, Sr., IV |
+| `prefix` | Ms., Miss., Dr. |
+| `pronouns` | He/Him, She/Her, Xe/Xer |
+| `suffix` | PhD, DVM, Jr. |
 
 ## FFaker::NameAR
 
 | Method | Example |
 | ------ | ------- |
-| `first_name_female` | أمنية, منال, سوزان |
-| `first_name_male` | حيان, مختار, مرتضي |
-| `last_name` | الحبال, الأيوبي, عرفات |
-| `name_female` | بيارق النص, قطر شبيب, بدوية السادات |
-| `name_male` | نور الدين القنواتي, عزمي أبو شعر, قاسم ملص |
+| `first_name_female` | أناهيد, حواء, لمى |
+| `first_name_male` | مراد, مسعود, صدر الدين |
+| `last_name` | العلمي, الكيلاني, الجولاق |
+| `name_female` | بديعة عزقول, صبا القاسمي, نسرين الشماع |
+| `name_male` | فراس المخيش, مجد أبو قورة, عصام العجلاني |
 
 ## FFaker::NameBR
 
 | Method | Example |
 | ------ | ------- |
-| `female_name_with_prefix` | Srta. Edelzuita Moraes, Srta. Lola Albuquerque, Srta. Gael Cardoso |
+| `female_name_with_prefix` | Srta. Constança Nogueira, Srta. Cacelina Farias, Sra. Calenice Braga |
 | `female_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for female_prefix |
-| `first_name` | Marieta, Constantino, Michelle |
-| `first_name_female` | Marjolene, Anastácia, Aldenora |
-| `first_name_male` | Dalmo, Albano, Felisberto |
-| `last_name` | Mendes, Fernandes, Xavier |
-| `male_name_with_prefix` | Sr. Vanderlei Mendes, Sr. Tomás Albuquerque, Sr. Walter da Conceição |
+| `first_name` | Dores, Vicente, Tom |
+| `first_name_female` | Rose, Raquel, Camila |
+| `first_name_male` | Osvaldo, Júnior, Camerindo |
+| `last_name` | Pires, Batista, Xavier |
+| `male_name_with_prefix` | Sr. Josias Viana, Sr. Caíco Carvalho, Sr. Roberto Porto |
 | `male_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for male_prefix |
-| `name` | Cristiano Reis, Arlete Aragão, Basileu Reis |
-| `name_with_prefix` | Sra. Natasha Mendes, Sra. Atena Dias, Sra. Renata Moraes |
+| `name` | Alzira Nascimento, Patrick Oliveira, Lina da Cruz |
+| `name_with_prefix` | Sr. Aderbal Costa, Sra. Taina das Neves, Sr. Florentino Rocha |
 | `prefix` | Srta., Sra., Sr. |
 
 ## FFaker::NameCN
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | 贵孝, 合玲, 星隆 |
-| `last_first` | 闾丘雅迪, 缑胤安, 寒政怡 |
-| `last_name` | 邓, 礼, 仰 |
-| `name` | 纹智斋, 娇正寒, 月伶用 |
+| `first_name` | 星宸, 茂斌, 上映 |
+| `last_first` | 奕季蓁, 兴如发, 杜昭仲 |
+| `last_name` | 柯, 肇, 愈 |
+| `name` | 侑萱公冶, 忠洁于, 合纯速 |
 
 ## FFaker::NameCS
 
 | Method | Example |
 | ------ | ------- |
-| `female_name_with_prefix` | Miss. Sixta Davidová, Mrs. Una Dostálová, Mrs. Thomasina Burian |
-| `female_name_with_prefix_suffix` | Mrs. Eneida Burda DSc., Miss. Melaine Bureš Ph.D., Miss. Roselle Bauer Ph.D. |
-| `female_name_with_suffix` | Vena Beneš Ph.D., Macy Benda Ph.D., Ardelle Čapková Ph.D. |
+| `female_name_with_prefix` | Mrs. Deann Čermáková, Mrs. Mellissa Dufková, Mrs. Kalyn Beneš |
+| `female_name_with_prefix_suffix` | Mrs. Maryland Dostál Ph.D., Miss. Pearl Bartoňová Ph.D., Mrs. Shemika Benešová Th.D. |
+| `female_name_with_suffix` | Lynne Coufalová DSc., Phyliss Čapková Ph.D., Rema Doležel Ph.D. |
 | `female_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for female_prefix |
-| `first_name` | Milan, Zuzana, Lukáš |
-| `first_name_female` | Kristle, Lizette, Ria |
-| `first_name_male` | Efrain, Normand, Randell |
-| `html_safe_last_name` | Graham, Nienow, Gutkowski |
-| `html_safe_name` | Radovan Gleichner, Lenka Roberts, Jindřich Schamberger |
-| `last_name` | Dohnal, Bartoň, Březina |
-| `male_name_with_prefix` | Mr. Elmo Čejková, Mr. Riley Boháčová, Mr. Dirk Dohnalová |
-| `male_name_with_prefix_suffix` | Mr. Garrett Bednářová Ph.D., Mr. Miguel David DSc., Mr. Ervin Fiala DSc. |
-| `male_name_with_suffix` | Cornelius Duda Ph.D., Graham Burdová DSc., James Dohnal Th.D. |
+| `first_name` | Marcela, Oldřich, Jaromír |
+| `first_name_female` | Piper, Georgeann, Temple |
+| `first_name_male` | John, Ruben, Rory |
+| `html_safe_last_name` | Stehr, Satterfield, Walker |
+| `html_safe_name` | Lubomír Wehner, Markéta Wilkinson, Miroslava Okuneva |
+| `last_name` | Fišerová, Bauer, Bendová |
+| `male_name_with_prefix` | Mr. Leonel Doležel, Mr. Virgil Bartoňová, Mr. Micah Bláha |
+| `male_name_with_prefix_suffix` | Mr. Robby Burdová DSc., Mr. Herb Beneš Th.D., Mr. Dalton Dvořák DSc. |
+| `male_name_with_suffix` | Omar Brož DSc., Aurelio Beránková Ph.D., Damion Doležalová DSc. |
 | `male_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for male_prefix |
-| `name` | Dr. Marta Adamová Ph.D., Mr. Eva Čechová Th.D., Mr. Oldřich Čech |
-| `name_with_prefix` | Mrs. Alisia Fišer, Miss. Jaime Čermák, Mr. Olen Dohnal |
-| `name_with_prefix_suffix` | Mrs. Cassy Daňková DSc., Mr. Kenton Brož Th.D., Mrs. Allyson Bednářová DSc. |
-| `name_with_suffix` | Dominic Balážová DSc., Latesha Čech Ph.D., Elfrieda Fišer Ph.D. |
+| `name` | Mr. Marcel Beran Th.D., Kateřina Bendová, Petr Červený |
+| `name_with_prefix` | Mrs. Trista Burda, Mr. Carl Bauer, Mr. Harley Dostálová |
+| `name_with_prefix_suffix` | Miss. Emmy Černý DSc., Mr. Charley Beneš DSc., Mr. Louis Červenka Ph.D. |
+| `name_with_suffix` | Leisa Doležel Th.D., Flora Dufková Th.D., Stefani Doležel Ph.D. |
 | `other_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for other_prefix |
-| `prefix` | Mr., Mrs., Miss. |
-| `pronouns` | Xe/Xem, He/Him, They/Them |
-| `suffix` | Th.D., DSc., Ph.D. |
+| `prefix` | Ms., Dr., Mr. |
+| `pronouns` | He/Him, She/Her, Xe/Xem |
+| `suffix` | DSc., Th.D., Ph.D. |
 | `with_same_sex` | ‼️ LocalJumpError: no block given (yield) |
 
 ## FFaker::NameDA
 
 | Method | Example |
 | ------ | ------- |
-| `any_name` | Hr. Richardt Shields, Jens Hintz Schimmel, Sofia Halvorson Deckow |
-| `female_name` | Dr. Stine Feeney, Berit Willms, Marianne Hermiston |
-| `female_name_with_prefix` | Miss. Arletta Wolf, Mrs. Evelia Larkin, Mrs. Brandi Fritsch |
-| `female_name_with_prefix_suffix` | Mrs. Niesha Feeney IV, Mrs. Flor Greenholt Jr., Miss. Alice Kirlin I |
-| `female_name_with_suffix` | Karren Wuckert III, Glayds Brown Jr., Ruth Bednar Sr. |
+| `any_name` | Irma Feil Moen, Winnie Yundt Kling, Agnes Kautzer Schulist |
+| `female_name` | Solveig Nader, Josefine Hermann Wiegand, Prof. Astrid Gislason |
+| `female_name_with_prefix` | Miss. Dara Fisher, Mrs. Jonelle Wilkinson, Miss. Tonja Yost |
+| `female_name_with_prefix_suffix` | Mrs. Krysta Denesik DVM, Mrs. Azucena Greenfelder I, Mrs. Nilda Purdy II |
+| `female_name_with_suffix` | Rosaria Breitenberg Sr., Joellen Beer II, Tawanna Fadel IV |
 | `female_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for female_prefix |
-| `first_name` | Laurine, Villy, Dagmar |
-| `first_name_female` | Sherice, Margarette, Nadene |
-| `first_name_male` | Benny, Geraldo, Dorsey |
-| `html_safe_last_name` | Keebler, Satterfield, Hodkiewicz |
-| `html_safe_name` | Petrea Rowe, Sandra Buckridge, Villiam Mayer |
-| `last_name` | Hayes, Vandervort, Monahan |
-| `male_name` | Børge Hilpert Adams, Jimmy Stanton Brown, Ivar Koss Stoltenberg |
-| `male_name_with_prefix` | Mr. Bob Nader, Mr. Florentino Vandervort, Mr. Fermin Dicki |
-| `male_name_with_prefix_suffix` | Mr. Ezequiel Pouros I, Mr. Rubin Barrows I, Mr. Mohammad McLaughlin II |
-| `male_name_with_suffix` | Garret Cummerata IV, Alden Pacocha PhD, Heath Cronin IV |
+| `first_name` | Diana, Linda, Rita |
+| `first_name_female` | Gracie, Meggan, Kimberli |
+| `first_name_male` | Billy, Donovan, Glenn |
+| `html_safe_last_name` | Koepp, Cartwright, Harris |
+| `html_safe_name` | Louis Kuvalis, Clara Kozey, Krista Jacobson |
+| `last_name` | Spinka, Nikolaus, Runolfsson |
+| `male_name` | Sven Cormier, Egon Ruecker, André Hettinger Koepp |
+| `male_name_with_prefix` | Mr. Wallace Ankunding, Mr. Billie Murphy, Mr. Dave Ritchie |
+| `male_name_with_prefix_suffix` | Mr. Lawerence Gerhold V, Mr. Gerald Dare III, Mr. Roy Grady I |
+| `male_name_with_suffix` | Leonardo Moen II, Rupert Langworth I, Robby Mills III |
 | `male_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for male_prefix |
-| `name` | Nanna Kassulke Kihn, Einar Roob Rice, Kaj Berge Shields |
-| `name_with_prefix` | Mr. Logan Jerde, Miss. Vincenza Cremin, Mr. Curtis Kilback |
-| `name_with_prefix_suffix` | Miss. Anissa Weber Sr., Miss. Lorean Thiel I, Miss. Sherilyn Blick V |
-| `name_with_suffix` | Mel Herzog II, Shaun Predovic I, Teisha Schowalter Jr. |
+| `name` | Harry Spinka Mosciski, Erling Wilkinson, Prof. Anker Hoppe |
+| `name_with_prefix` | Mr. Bo Miller, Miss. Anamaria Graham, Miss. Marlo Mills |
+| `name_with_prefix_suffix` | Mr. Alfonso Ratke II, Mrs. Sarah Zboncak DDS, Miss. Margarita Considine Jr. |
+| `name_with_suffix` | Son Weimann Jr., Ernest Marquardt Sr., Fidel O'Keefe V |
 | `other_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for other_prefix |
-| `prefix` | Dr., Hr., Fr. |
-| `pronouns` | They/Them, She/Her, He/Him |
-| `suffix` | DDS, DVM, I |
+| `prefix` | Hr., Prof., Dr. |
+| `pronouns` | She/Her, Xe/Xer, Zie/Zim |
+| `suffix` | III, IV, DDS |
 
 ## FFaker::NameDE
 
 | Method | Example |
 | ------ | ------- |
-| `female_name_with_prefix` | Mrs. Kenyatta Jones, Mrs. Fonda Morissette, Miss. Gina Stokes |
-| `female_name_with_prefix_suffix` | Mrs. Scarlet Stehr MD, Miss. Tawanna Rempel Jr., Miss. Lachelle Hagenes V |
-| `female_name_with_suffix` | Carolee Bahringer IV, Miranda Moen V, Noelle Howell PhD |
+| `female_name_with_prefix` | Miss. Jenny O'Conner, Mrs. Fiona Greenfelder, Miss. Tilda Klocko |
+| `female_name_with_prefix_suffix` | Mrs. Manda Goldner I, Mrs. Erlinda Weber IV, Miss. Lynna Kessler II |
+| `female_name_with_suffix` | Alexa Oga DDS, Elsa Reichert Jr., Buena Lang MD |
 | `female_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for female_prefix |
-| `first_name` | Hugo, Clarisa, Corina |
-| `first_name_female` | Minna, Tatyana, Drema |
-| `first_name_male` | Forest, Jc, Elton |
-| `html_safe_last_name` | Lind, Luettgen, Franecki |
-| `html_safe_name` | Celinda Schroeder, Echo Beahan, Thomas Glover |
-| `last_name` | Leannon, Lubowitz, Rice |
-| `male_name_with_prefix` | Mr. Roderick Klein, Mr. Leonard Kshlerin, Mr. Mauricio Kris |
-| `male_name_with_prefix_suffix` | Mr. Terrance Kozey PhD, Mr. Williams Heaney Jr., Mr. Eldridge Daniel MD |
-| `male_name_with_suffix` | Sonny Crist Jr., Erick Collins I, Jere Kerluke MD |
+| `first_name` | Edwina, Usha, Giuseppina |
+| `first_name_female` | Gema, Eveline, Ashley |
+| `first_name_male` | Lucien, Junior, Edward |
+| `html_safe_last_name` | Leffler, Corkery, Pfeffer |
+| `html_safe_name` | Joesph Schaefer, Clint Haag, Nedra Wilderman |
+| `last_name` | Nicolas, Kshlerin, Crist |
+| `male_name_with_prefix` | Mr. Jefferey Windler, Mr. Charles Murphy, Mr. Saul Gulgowski |
+| `male_name_with_prefix_suffix` | Mr. Shawn Russel PhD, Mr. Jospeh Keebler II, Mr. Josh Stark I |
+| `male_name_with_suffix` | Ned Wisoky V, Werner Langosh PhD, Jose Buckridge Sr. |
 | `male_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for male_prefix |
-| `name` | Joie Schowalter, Robin Ondricka, Vanessa Collins |
-| `name_with_prefix` | Miss. Glady Kozey, Miss. Latia Stroman, Mr. Greg Medhurst |
-| `name_with_prefix_suffix` | Mr. Adrian Hettinger III, Mr. Luigi Bergstrom IV, Miss. Sam Beer V |
-| `name_with_suffix` | Leland Douglas DDS, Clinton Swift DVM, Hilaria Homenick Sr. |
+| `name` | Faustino Windler, Elane Corkery, Daron Bashirian |
+| `name_with_prefix` | Miss. Wendy Hagenes, Mr. Derek Leuschke, Miss. Clara Watsica |
+| `name_with_prefix_suffix` | Miss. Nora Dibbert II, Mrs. Luvenia Cronin IV, Mrs. Lorean Howell PhD |
+| `name_with_suffix` | Neal Satterfield V, Greg Schmidt DDS, Federico Kuhic DVM |
 | `other_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for other_prefix |
-| `prefix` | Herr, Dr., Frau |
-| `pronouns` | Zie/Zim, Xe/Xer, They/Them |
-| `suffix` | DDS, V, Jr. |
+| `prefix` | Herr, Frau, Prof. |
+| `pronouns` | She/Her, They/Them, Xe/Xer |
+| `suffix` | IV, DVM, Sr. |
 
 ## FFaker::NameES
 
 | Method | Example |
 | ------ | ------- |
-| `female_name_with_prefix` | D.ª Beatriz Muñoz Caballero, Dra. María Isabel Carrasco Esteban, D.ª Ester Garrido Lázaro |
+| `female_name_with_prefix` | Dra. Carmen Torres Gil, D.ª Silvia Bernal Zamora, Dra. María Magdalena Moya Vega |
 | `female_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for female_prefix |
-| `first_name` | Valentina, Martina, Francisco |
-| `first_name_female` | Vicenta, María Belén, Mariana |
-| `first_name_male` | Ángel, José Miguel, Manuel |
-| `last_name` | Flores, Montes, Villar |
-| `male_name_with_prefix` | D. Iván Blanco Varela, D. Diego Arias Casas, D. Rafael Iglesias Plaza |
+| `first_name` | Estefanía, Alejandra, Almudena |
+| `first_name_female` | María Josefa, Ascensión, Ramona |
+| `first_name_male` | Pedro, Ricardo, José |
+| `last_name` | Montero, Vila, Calderón |
+| `male_name_with_prefix` | Dr. Isaac Guerrero Moreno, D. Miquel Estévez Rojas, D. José Luis Mora Vega |
 | `male_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for male_prefix |
-| `name` | Yolanda Romero Espinosa, Borja Rivero Zamora, José María Mateos Muñoz |
-| `name_with_prefix` | D. Alberto Guillén Franco, Dr. Eric Robles Carrillo, D.ª Ainara Parra Guerrero |
-| `prefix` | Dra., Dr., D.ª |
+| `name` | Francisco Javier Sánchez Gálvez, Aitana Ramírez Salazar, Olga Sierra Silva |
+| `name_with_prefix` | Dr. José Alberto Mesa Escudero, Dra. María Luisa Méndez Palacios, Dr. José Antonio Escobar Zamora |
+| `prefix` | D., Dra., Dr. |
 
 ## FFaker::NameFR
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | Jérôme, Lorraine, Marcel |
-| `last_name` | Lopes, Buisson, Bazin |
-| `name` | Marc Clement, Élise du Baudry, Clémence Michel |
-| `prefix` | de, le, du |
+| `first_name` | Georges, Honoré, Gilbert |
+| `last_name` | Gomes, Diallo, Legros |
+| `name` | Hugues Aubry, Henri Faivre, Denis Pruvost |
+| `prefix` | du, le, de |
 
 ## FFaker::NameGA
 
 | Method | Example |
 | ------ | ------- |
-| `first_name_female` | Saro, Zainab, Satang |
-| `first_name_male` | Buka, Melbourey, Jahu |
+| `first_name_female` | Houdja, Jidereh, Hajarta |
+| `first_name_male` | Jamos, James, Gabi |
 | `last_name` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for last_name |
-| `name` | Oli ceesay, Majorr ceesay, Suntu ceesay |
-| `name_female` | Veronica ceesay, AllimatouAmie jammeh, Hoja jammeh |
-| `name_male` | Nduggu ceesay, Yanding ceesay, Omar ceesay |
+| `name` | Mankita jammeh, Sukai ceesay, Maari ceesay |
+| `name_female` | Lena jammeh, Banna jammeh, Zainab jammeh |
+| `name_male` | Garba ceesay, Buka ceesay, Gondoi jammeh |
 
 ## FFaker::NameGR
 
 | Method | Example |
 | ------ | ------- |
-| `female_first_name` | Όλγα, Γενοβέφα, Φαίη |
-| `female_full_name` | Ρένα Ιωαννίδη, Τατιάνα Ταρσούλη, Γωγώ Γαλάνη |
-| `female_last_name` | Ταρσούλη, Σπανού, Μαυρίδου |
-| `first_name` | Κοσμάς, Χαρίτων, Βασιλική |
-| `full_name` | Σπύρος Ελευθερόπουλος, Νικήτας Κοτζιάς, Ήβη Ηλιόπουλου |
-| `last_name` | Ιωαννίδη, Αθανασίου, Χρηστόπουλος |
-| `male_first_name` | Φανούρης, Γιακουμής, Φοίβος |
-| `male_full_name` | Γιώργος Δραγούμης, Γιάννης Παπαντωνίου, Χαρίτων Καλογιάννης |
-| `male_last_name` | Λαμέρας, Μανωλάς, Οικονόμου |
-| `name` | Ευριπίδης Φλέσσας, Ιφιγένεια Ηλιόπουλου, Βερενίκη Αθανασίου |
+| `female_first_name` | Ματούλα, Ήρα, Ξένια |
+| `female_full_name` | Παρθένα Μαυρίδου, Λυσιστράτη Ελευθεροπούλου, Χριστίνα Παπανδρέου |
+| `female_last_name` | Κορομηλά, Ζάχου, Γεωργιάδη |
+| `first_name` | Ζωή, Ιεροκλής, Αναξίμανδρος |
+| `full_name` | Άγγελος Κούνδουρος, Ηλέκτρα Αβραμίδου, Φοίβος Καλογιάννης |
+| `last_name` | Σαμαράς, Μπότσαρη, Αλεξάκης |
+| `male_first_name` | Γεώργιος, Φανούρης, Μάνος |
+| `male_full_name` | Βλαδίμηρος Ιωαννίδης, Φοίβος Αβραμίδης, Παύλος Κουρμούλης |
+| `male_last_name` | Ηλιόπουλος, Μιχαηλίδης, Αργυρός |
+| `name` | Διονυσία Αθανασίου, Γλαύκος Ζερβός, Αχιλλέας Βούλγαρης |
 
 ## FFaker::NameID
 
 | Method | Example |
 | ------ | ------- |
-| `female_name_with_prefix` | Ny. Hana Kristina, Ny. Olla Selpiyah, Ny. Mia Ariyadi |
+| `female_name_with_prefix` | Nn. Ully Andhika, Ny. Usmaini Tubagus, Ny. Novianti Mustakin |
 | `female_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for female_prefix |
-| `first_name` | Gusti, Leticia, Rendra |
-| `first_name_female` | Indah, Lulu, Kirana |
-| `first_name_male` | Jaya, Anwar, Raden |
-| `last_name` | Baihaki, Yulianti, Rhezardi |
-| `male_name_with_prefix` | Tn. Ronald Rijatmoko, Tn. Adrian Lihukay, Tn. Yandi Marifah |
+| `first_name` | Febri, Geofani, Septi |
+| `first_name_female` | Juni, Zahra, Novi |
+| `first_name_male` | Rino, Teuku, Jaya |
+| `last_name` | Apriyanti, Suryaman, Lunasti |
+| `male_name_with_prefix` | Tn. Rudolf Purnama, Tn. Yusuf Juliarti, Tn. Tian Salahuddin |
 | `male_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for male_prefix |
-| `name` | Joko Purisna, Warda Shamlan, Ilyas Saptaji |
-| `name_with_prefix` | Tn. Kardi Meliyantha, Nn. Pradita Deviana, Nn. Dini Caesarani |
-| `prefix` | Ny., Tn., Nn. |
+| `name` | Rasyid Santika, Maman Vernandy, Yanti Turyana |
+| `name_with_prefix` | Tn. Kristanto Suandari, Tn. Hikmanto Apriandari, Ny. Roro Veliayanti |
+| `prefix` | Tn., Ny., Nn. |
 
 ## FFaker::NameIN
 
 | Method | Example |
 | ------ | ------- |
-| `first_name_female` | Pranavi, Yazhini, Maahi |
-| `first_name_male` | Reyansh, Avi, Ansh |
-| `last_name` | Balakrishnan, Agarwal, Deshmukh |
-| `name` | Ezekiel Grover, Anshika Deshmukh, Reyansh Amin |
-| `name_female` | Nisha Sachdev, Sophia Goswami, Swara Basu |
-| `name_male` | Aryan Ahuja, Jaxon Chabra, Hridaan Basu |
+| `first_name_female` | Saira, Aaradhya, Pihu |
+| `first_name_male` | Noah, Viaan, Naksh |
+| `last_name` | Purohit, Bajwa, Chowdhury |
+| `name` | Daniel Chadha, Misha Bhasin, Jia Ahluwalia |
+| `name_female` | Dhvani Burman, Misha Iyer, Emma Joshi |
+| `name_male` | Raghav Gokhale, Kush Gill, Ruhaan Mannan |
 
 ## FFaker::NameIT
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | Valentina, Vincenzo, Agostino |
-| `last_name` | Barbagallo, Sabatino, Gattari |
-| `name` | Sig.ra Agostino Morelli, Lucia Manzari, Denise Martini |
-| `prefix` | Sig.ra, Prof.ssa, Sig.na |
+| `first_name` | Luce, Filippa, Federico |
+| `last_name` | Piervincenti, Melegatti, Borgogni |
+| `name` | Alice Longo, Dott. Clelia Martorano, Zaccaria Pitruzzella |
+| `prefix` | Sig.na, Sig.ra, Dott. |
 
 ## FFaker::NameJA
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | はる, 敏子, ハナ |
-| `last_first` | 大野優子, 嘉村梓, 富永里奈 |
-| `last_name` | 難波, 饒平名, 江口 |
-| `name` | 北岡豊, 長浜奏, 島尻勝 |
+| `first_name` | 杏奈, 琴音, 美羽 |
+| `last_first` | 青戸平, 奈良彩夏, 大田竜也 |
+| `last_name` | 藤井, 野見山, 安田 |
+| `name` | 阪本きみ, 三上望, 小波津典子 |
 
 ## FFaker::NameKH
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | ពិជ្រ, គឹម, ប្រាសាទ |
-| `last_name` | ព្រាប, កុក, ភា |
-| `name` | ពីង ធីតា, នូរ កុសល, ប៉ាញ គន្ធា |
-| `nick_name` | អាប្ផោក, ចែរវិត, មីុមីុរៀល |
+| `first_name` | ម៉េងលេង, ពិជ្រ, ប៉ែន |
+| `last_name` | ពិជ្រ, ហេង, ប៊ុន |
+| `name` | ហែម គីមមួយ, ខួច ជាតា, ប៉ាញ សារ៉ន |
+| `nick_name` | អាបឺក, បែកកាវ, ចេក |
 
 ## FFaker::NameKR
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | 경복, 자빈, 태룡 |
-| `last_first` | 포부선, 민선운, 포남도 |
-| `last_name` | 해, 연, 차 |
-| `name` | 허한승, 림일태, 제나리 |
-| `name_with_space` | 야 본준, 갈 승진, 간 병주 |
+| `first_name` | 이서, 민건, 수훈 |
+| `last_first` | 반유중, 량나경, 인난욱 |
+| `last_name` | 예, 선, 동 |
+| `name` | 묘민범, 예순일, 룡환재 |
+| `name_with_space` | 곽 정호, 후 이준, 뢰 일훈 |
 
 ## FFaker::NameMX
 
 | Method | Example |
 | ------ | ------- |
-| `female_name` | Karina, Gloria, Tatiana |
-| `female_name_with_prefix` | Sra. Towanda Lockman, Sra. Samara Waters, Srita. Linda Ritchie |
-| `female_name_with_prefix_suffix` | Sra. Taunya Cummerata DDS, Sra. Jannet White Sr., Srita. Clemmie Bode I |
-| `female_name_with_suffix` | Malinda Schneider III, Marjory Goodwin IV, Ai Bednar DVM |
-| `female_prefix` | Srita., Sra., C. |
-| `first_name` | Germán, Guadalup, Gladis |
-| `first_name_female` | Darlena, Anjelica, Bryanna |
-| `first_name_male` | Nigel, Joshua, Devon |
-| `full_name` | Victoriano Grady Schiller, Benancio Walter Jacobs, Vladimir Kub Emmerich |
-| `full_name_no_prefix` | Nancy Maggio Mueller, Silverio Stroman Orn, Heriberto McClure Jacobi |
-| `full_name_prefix` | Sr. Benito Wilderman Stracke, C. Daniela Daniela Waters Harber, Sr. Abel Victoriano Cummerata Kshlerin |
-| `html_safe_last_name` | Little, Hartmann, Frami |
-| `html_safe_name` | Sergio Schoen, Aurelio Quitzon, Benjamin West |
-| `last_name` | Carroll, Reichert, Raynor |
-| `male_name` | Santiago, Guillermo, Donato |
-| `male_name_with_prefix` | C. Noble Hyatt, Sr. Arlie Kunde, Sr. Porter Bosco |
-| `male_name_with_prefix_suffix` | Sr. Rigoberto Lueilwitz DDS, Sr. Malcolm Mayer II, Sr. Rocky Tremblay DDS |
-| `male_name_with_suffix` | Miguel Bradtke MD, Dominique Rohan Jr., Emerson Leffler MD |
+| `female_name` | Alondra, Denisse, Nadia |
+| `female_name_with_prefix` | Srita. Eula Lang, Srita. Jazmine Konopelski, C. Yuette Blanda |
+| `female_name_with_prefix_suffix` | Sra. Jeanett Kassulke DVM, C. Loyce Stokes I, Sra. Alissa McLaughlin IV |
+| `female_name_with_suffix` | Dione Schulist DVM, Jacqulyn Morissette Sr., Leonia Hilll III |
+| `female_prefix` | C., Srita., Sra. |
+| `first_name` | Isaac, Guillermo, Angélica |
+| `first_name_female` | Catharine, Melvina, Janessa |
+| `first_name_male` | Lincoln, Dusty, Louis |
+| `full_name` | Elia Adelina Tremblay Roob, Verónica Jacobson Swift, Angélica Wisozk Adams |
+| `full_name_no_prefix` | Ignacio Sebastián Gleason Mohr, Viviana Hand Rath, Belén Pouros Franecki |
+| `full_name_prefix` | C. Darío Crist Klein, Sra. Nayeli Feeney Veum, Sra. Irma Willms Waters |
+| `html_safe_last_name` | Morissette, Franecki, Upton |
+| `html_safe_name` | Flor Franecki, Tomás Schumm, Nicolás Cummerata |
+| `last_name` | Harvey, Keeling, Hettinger |
+| `male_name` | Gustavo, Victoriano, Marco |
+| `male_name_with_prefix` | Sr. Abe Farrell, C. Haywood Langosh, Sr. Harry Murray |
+| `male_name_with_prefix_suffix` | C. Jacques Williamson IV, C. Jerrell Quigley IV, C. Everett Gerlach PhD |
+| `male_name_with_suffix` | Son Kub V, Carey Spencer II, Mitch Rohan IV |
 | `male_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for male_prefix |
-| `middle_name` | Seferino, Karina, Eder |
-| `name` | Brianda, Fernanda, Heriberto |
-| `name_with_prefix` | C. Cristine Harris, C. Garrett Lind, Sr. Woodrow Skiles |
-| `name_with_prefix_suffix` | C. Horacio Greenfelder Sr., Sr. Clemente Ziemann I, Sra. Tonja Abshire Jr. |
-| `name_with_suffix` | Wyatt Bartoletti V, Ardath Homenick II, Darrin Berge IV |
+| `middle_name` | Brenda, Fidel, Norma |
+| `name` | Tamara, Zaira, Cinthia |
+| `name_with_prefix` | Sra. Alecia Hamill, C. Olinda Heathcote, Sr. Hipolito Langworth |
+| `name_with_prefix_suffix` | C. Augustine Runolfsdottir Sr., Sr. Joesph Dare V, C. Porter Jerde DDS |
+| `name_with_suffix` | Michel Christiansen I, Theron Kuvalis DVM, Nathanial Bruen MD |
 | `other_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for other_prefix |
-| `paternal_last_names` | Bartell Dietrich, Simonis Hackett, Hand Blick |
-| `prefix` | Srita., C., Sra. |
-| `pronouns` | He/Him, Xe/Xem, Xe/Xer |
-| `suffix` | I, V, II |
+| `paternal_last_names` | Mohr Swaniawski, Kautzer Hackett, Lueilwitz Heller |
+| `prefix` | Srita., Sr., Sra. |
+| `pronouns` | Zie/Zim, She/Her, Xe/Xer |
+| `suffix` | II, III, PhD |
 
 ## FFaker::NameNB
 
 | Method | Example |
 | ------ | ------- |
-| `female_name_with_prefix` | Mrs. Hyacinth Cremin, Mrs. Celestine Klein, Mrs. Bong Gerhold |
-| `female_name_with_prefix_suffix` | Mrs. Rosalyn Zemlak Sr., Miss. Lanell Sipes I, Mrs. Lien Gulgowski DDS |
-| `female_name_with_suffix` | Jenni Beier I, Mazie Toy I, Edda Greenfelder IV |
+| `female_name_with_prefix` | Mrs. Princess Greenholt, Mrs. Jutta Ortiz, Mrs. Joyce Hermann |
+| `female_name_with_prefix_suffix` | Mrs. Avril Wunsch MD, Mrs. Olive Toy PhD, Miss. Michaela Waters IV |
+| `female_name_with_suffix` | Louanne Walker DDS, Esperanza Wiegand DDS, Anisha Zemlak MD |
 | `female_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for female_prefix |
-| `first_name` | Neville, Rodrigo, Orville Zachery |
-| `first_name_female` | Yuette, Trudy, Daniella |
-| `first_name_male` | Lane, Sol, Odell |
-| `html_safe_last_name` | Abshire, Nader, Boyle |
-| `html_safe_name` | Chad Gaylord, Dorinda Klocko, Toccara White |
-| `last_name` | Lang, Hammes, Huel |
-| `male_name_with_prefix` | Mr. Murray Heathcote, Mr. Francesco Hegmann, Mr. Gavin Cruickshank |
-| `male_name_with_prefix_suffix` | Mr. Bryce Erdman I, Mr. Tuan Bauch II, Mr. Judson Hammes V |
-| `male_name_with_suffix` | Delbert Kertzmann DVM, Jeramy Raynor PhD, Julian Pacocha Jr. |
+| `first_name` | Sergio, Yaeko, Elenor |
+| `first_name_female` | Kimberlee, Beula, Natacha |
+| `first_name_male` | Claudio, Kelvin, Cary |
+| `html_safe_last_name` | Treutel, Upton, Wunsch |
+| `html_safe_name` | Rod Jonathan Wuckert, Nakisha Von, Darell Hayes |
+| `last_name` | O'Conner, Quigley, Rogahn |
+| `male_name_with_prefix` | Mr. Spencer Parisian, Mr. Earl O'Conner, Mr. Dallas Batz |
+| `male_name_with_prefix_suffix` | Mr. Clarence Boyer III, Mr. Zack Armstrong I, Mr. Raymon Kertzmann Sr. |
+| `male_name_with_suffix` | Enoch Wilderman DDS, Chance Lang Sr., Alonso King III |
 | `male_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for male_prefix |
-| `name` | Tamara Simonis, Verna Marquerite Bernier, Kallie Pam Cormier |
-| `name_with_prefix` | Miss. Rossie Murazik, Miss. Hildegard Mills, Mr. Isidro Osinski |
-| `name_with_prefix_suffix` | Miss. Vannessa Koss DDS, Mr. Armand Barton III, Mrs. Emeline Hudson PhD |
-| `name_with_suffix` | Xavier Wiza II, Hong Johns I, Alec Bogisich PhD |
+| `name` | Eddy Emard, Eve Stroman, Sherry Ward |
+| `name_with_prefix` | Miss. Mora Kihn, Mr. Ricky Hoeger, Mrs. Shena Kunde |
+| `name_with_prefix_suffix` | Mrs. Letitia Lockman II, Mr. Carroll Stokes DDS, Miss. Drusilla Paucek IV |
+| `name_with_suffix` | Dante Predovic Sr., Ervin Mosciski I, Noella Simonis V |
 | `other_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for other_prefix |
 | `prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for prefix |
-| `pronouns` | Zie/Zim, They/Them, She/Her |
-| `suffix` | Sr., DVM, IV |
+| `pronouns` | She/Her, Zie/Zim, Xe/Xem |
+| `suffix` | DVM, PhD, Sr. |
 
 ## FFaker::NameNL
 
 | Method | Example |
 | ------ | ------- |
-| `female_name_with_prefix` | Mrs. Rosina-Amina Koepp, Miss. Voncile Friesen, Mrs. Gricelda Ullrich |
-| `female_name_with_prefix_suffix` | Miss. Christin Hamill Sr., Mrs. Exie West IV, Mrs. Jonelle Miller III |
-| `female_name_with_suffix` | Kris Kohler Sr., Naida-Johnsie Hoppe I, Gussie Kutch IV |
+| `female_name_with_prefix` | Miss. Fiona-Aide Hegmann, Mrs. Iraida Williamson, Mrs. Shiela-Griselda Williamson |
+| `female_name_with_prefix_suffix` | Mrs. Adrian Wunsch DDS, Miss. Noemi Swift Jr., Mrs. Jodie-Elizebeth O'Kon PhD |
+| `female_name_with_suffix` | Roselee Farrell DDS, Aubrey-Maura Towne DVM, Qiana Gleichner Sr. |
 | `female_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for female_prefix |
-| `first_name` | Teddy, Liz, Earnest |
-| `first_name_female` | Sunni, Cristen, Somer |
-| `first_name_male` | Logan, Foster, Lamar-Junior |
-| `html_safe_last_name` | Haley, Mills, Bednar |
-| `html_safe_name` | Bobbie Jacobi, Solomon Purdy, Kandis-Leonor Doyle |
-| `last_name` | Gutmann, Ferry, Langworth |
-| `male_name_with_prefix` | Mr. Vincenzo-Daryl Bahringer, Mr. Bryan Towne, Mr. Carol Collier |
-| `male_name_with_prefix_suffix` | Mr. Martin-Lou Smith III, Mr. John Donnelly DVM, Mr. Edmundo Padberg Jr. |
-| `male_name_with_suffix` | Lester Ferry DVM, Nathaniel Schiller III, Faustino Hickle IV |
+| `first_name` | Moshe, Mckinley, Chanell |
+| `first_name_female` | Francina, Hortensia, Guillermina |
+| `first_name_male` | Daron, Trenton, Adam |
+| `html_safe_last_name` | Bernhard, Rosenbaum, Rolfson |
+| `html_safe_name` | Logan Murray, Jess Labadie, Shyla Ankunding |
+| `last_name` | Bailey, Raynor, Tillman |
+| `male_name_with_prefix` | Mr. Jamey-Ty Blanda, Mr. Eliseo Haley, Mr. Merle Sanford |
+| `male_name_with_prefix_suffix` | Mr. Bud Hills III, Mr. Bryan-Scottie Gulgowski IV, Mr. Benny Becker DDS |
+| `male_name_with_suffix` | Rogelio Berge PhD, Lowell Reynolds PhD, Elmer Lind Sr. |
 | `male_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for male_prefix |
-| `name` | Albert Stark, Jefferson Herman, Gilberto Purdy |
-| `name_with_prefix` | Mrs. Lilian Rodriguez, Mr. Dewayne-Robby Williamson, Mr. Trent Dach |
-| `name_with_prefix_suffix` | Miss. Brandy Gleason DVM, Miss. Drucilla Schumm Jr., Mr. Faustino Swift DVM |
-| `name_with_suffix` | Sarita Bernhard II, Donella Senger Sr., Nickolas-Vince Wolf Jr. |
+| `name` | Omer Christiansen, Dr. Kennith Welch, Palmer Hansen |
+| `name_with_prefix` | Mr. Mathew Funk, Mrs. Farah Balistreri, Mr. Adalberto Rempel |
+| `name_with_prefix_suffix` | Mr. Roosevelt Kassulke Sr., Mr. Kelly Gerlach PhD, Mr. Ezekiel Herzog Sr. |
+| `name_with_suffix` | Ambrose-Sebastian Hickle II, Tommy Sipes II, Zana Ondricka Sr. |
 | `other_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for other_prefix |
-| `prefix` | Prof., Ing., Dr. |
-| `pronouns` | Zie/Zim, Xe/Xem, She/Her |
-| `suffix` | Jr., IV, II |
+| `prefix` | Drs., Prof., Ing. |
+| `pronouns` | Xe/Xem, They/Them, Zie/Zim |
+| `suffix` | III, PhD, DDS |
 
 ## FFaker::NamePH
 
 | Method | Example |
 | ------ | ------- |
-| `female_name_with_prefix` | Mrs. Velda Domingo, Mrs. Devora Magos, Miss. Kym Borja |
-| `female_name_with_prefix_suffix` | Miss. Leonarda Baltar DVM, Mrs. Marna Herrera DVM, Miss. Cristine Casicas DVM |
-| `female_name_with_suffix` | Raylene Escaño Sr., Katharina Legaspi IV, Macie Querubin IV |
+| `female_name_with_prefix` | Mrs. Deb Dagalag, Mrs. Idalia Tanhehco, Mrs. Gina Murro |
+| `female_name_with_prefix_suffix` | Mrs. Hattie Lazaro IV, Miss. Penelope Hojas Sr., Miss. Barbar Manzano PhD |
+| `female_name_with_suffix` | Elin Dahilang Sr., Dominque Tubongbanua III, Cecily Abracosa II |
 | `female_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for female_prefix |
-| `first_name` | Ashlyn, Myriam, Jeanice |
-| `first_name_female` | Debera, Odelia, Ana |
-| `first_name_male` | Franklin, Jeremy, Charles |
-| `html_safe_last_name` | Smith, Boyle, Hyatt |
-| `html_safe_name` | Jeannetta Nienow, Sherise Morar, Carlo Hirthe |
-| `last_name` | Nallos, Tagaan, Batungbakal |
-| `male_name_with_prefix` | Mr. Denver Roque, Mr. Houston Herrera, Mr. Ken Bustamante |
-| `male_name_with_prefix_suffix` | Mr. Reuben Miranda Sr., Mr. Damion Marquez IV, Mr. Rafael Estrada IV |
-| `male_name_with_suffix` | Alexander Bitaog IV, Cristopher Dyquiangco I, Emile Hernando II |
+| `first_name` | Bibi, Jesse, Billie |
+| `first_name_female` | Merissa, Leia, Dagny |
+| `first_name_male` | Guadalupe, Jeffry, Devon |
+| `html_safe_last_name` | Jacobson, Skiles, Labadie |
+| `html_safe_name` | Colton Carter, Lida Beier, Harriet Ullrich |
+| `last_name` | Dantes, Vicente, Ancheta |
+| `male_name_with_prefix` | Mr. Coleman Eusebio, Mr. Coy Kanaway, Mr. Luis Salvador |
+| `male_name_with_prefix_suffix` | Mr. Otha Tubog V, Mr. Granville Manansala DDS, Mr. Odis Magpantayg Sr. |
+| `male_name_with_suffix` | Armando Torrealba PhD, Hugh Amurao II, Christoper Butil Sr. |
 | `male_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for male_prefix |
-| `name` | Beata Buenaflor, Sharla Bitaog, Meryl Buenpacifico |
-| `name_with_prefix` | Mr. Jamaal Villaecija, Miss. Josie Lorenzo, Mr. Hassan Azarcon |
-| `name_with_prefix_suffix` | Mr. Ivory Amora V, Mrs. Leonida Alferez V, Mr. Willy Linganyan PhD |
-| `name_with_suffix` | Roland Perez Jr., Louis Tiongson V, Hedy Simsuangco DDS |
+| `name` | Randi Naval, Mrs. Donovan Paragili, Mr. Alene Monteverde |
+| `name_with_prefix` | Mr. Octavio Parsaligan, Mr. Sergio Salumbidez, Mrs. Carletta Santos |
+| `name_with_prefix_suffix` | Mr. Josef Sarte MD, Mr. Beau Ello DDS, Miss. Emmie Navidad II |
+| `name_with_suffix` | Virgil Cuyegkeng III, Jena Elefante DVM, Annamaria Solmorog III |
 | `other_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for other_prefix |
-| `prefix` | Dr., Mr., Ms. |
-| `pronouns` | She/Her, Xe/Xer, He/Him |
-| `suffix` | DDS, Sr., I |
+| `prefix` | Mrs., Mr., Dr. |
+| `pronouns` | They/Them, Zie/Zim, Xe/Xer |
+| `suffix` | Sr., III, V |
 
 ## FFaker::NamePL
 
 | Method | Example |
 | ------ | ------- |
-| `academic_degree_prefix` | dr hab., inż., dr |
-| `female_first_name` | Regina, Elżbieta, Helena |
-| `female_full_name` | Ilona Wierzbowska, Zofia Kasprowicz, Martyna Zagumna |
-| `female_last_name` | Kijowska, Topolska, Pośpiech |
-| `female_name_with_prefix` | Pani Edyta Jurczyk, Pani Bogumiła Fornalska, Pani Eliza Adamowska |
+| `academic_degree_prefix` | mgr inż., mgr, dr hab. |
+| `female_first_name` | Maja, Monika, Mieczysława |
+| `female_full_name` | Felicja Żurawska, Henryka Filipowicz, Magdalena Szcześniak |
+| `female_last_name` | Szymańska, Pietrzykowska, Michnik |
+| `female_name_with_prefix` | Pani Bernadeta Motyka, Pani Hanna Kozłowska, Pani Nadzieja Tarnowska |
 | `female_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for female_prefix |
-| `first_name` | Michał, Miłosz, Krystyna |
-| `full_name` | Mieczysława Surma, Robert Gawlik, Urszula Frankowska |
-| `last_name` | Sadowska, Stychlerz, Piwowarczyk |
-| `male_first_name` | Cyryl, Benedykt, Marian |
-| `male_full_name` | Radosław Krasiński, Norbert Zawiślak, Norbert Musiał |
-| `male_last_name` | Murawski, Dobrzański, Terlecki |
-| `male_name_with_prefix` | Pan Wiesław Wróblewski, Pan Gracjan Piwowarczyk, Pan Ludwik Bagiński |
+| `first_name` | Mariola, Lech, Elżbieta |
+| `full_name` | Sylwester Surma, Bartosz Krasiński, Franciszka Kurowska |
+| `last_name` | Buczkowski, Tarczyńska, Halicki |
+| `male_first_name` | Bogdan, Iwo, Antoni |
+| `male_full_name` | Bożydar Nowakowski, Eryk Walicki, Fryderyk Wojciechowski |
+| `male_last_name` | Jurczyk, Raniszewski, Zawadzki |
+| `male_name_with_prefix` | Pan Oskar Biernacki, Pan Zdzisław Rogalski, Pan Zygmunt Kłosiński |
 | `male_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for male_prefix |
-| `name` | Lilianna Korwin, Edmund Jurczyk, Beata Karpińska |
-| `name_with_prefix` | Pani Marta Radzińska, Pani Gabriela Kozakiewicz, Pani Zdzisława Kownacka |
-| `prefix` | lic., dr, prof. |
+| `name` | Justyna Polańska, Helga Wróblewska, Cezary Karpiński |
+| `name_with_prefix` | Pan Antoni Kuźniar, Pani Lidia Adamiuk, Pan Bogdan Pluta |
+| `prefix` | Pani, lic., dr |
 
 ## FFaker::NameRU
 
 | Method | Example |
 | ------ | ------- |
-| `female_name` | Евдокия Попова, Елизавета Комарова, Алла Анисимова |
-| `first_name` | Татьяна, Созон, Иулиан |
-| `first_name_female` | Галина, Дарья, Марина |
-| `first_name_male` | Евгений, Эдуард, Ефим |
-| `last_name` | Кузьмина, Зайцева, Иванов |
-| `last_name_female` | Беляева, Фомина, Полякова |
-| `last_name_male` | Степанов, Яковлев, Рябов |
-| `male_name` | Аркадий Поляков, Иннокентий Фомин, Борис Михайлов |
-| `middle_name_female` | Викторовна, Робертовна, Борисовна |
-| `middle_name_male` | Валентинович, Викторович, Сергеевич |
-| `name` | Авдей Ширяев, Тихон Кудрявцев, Афанасий Ефимов |
+| `female_name` | Татьяна Миронова, Римма Максимова, Оксана Белова |
+| `first_name` | Тихон, Константин, Виталий |
+| `first_name_female` | Ульяна, Евпраксия, Василиса |
+| `first_name_male` | Трофим, Игнатий, Нестор |
+| `last_name` | Беляева, Тимофеев, Рябов |
+| `last_name_female` | Смирнова, Попова, Федорова |
+| `last_name_male` | Шестаков, Ильин, Поляков |
+| `male_name` | Магистриан Ширяев, Ириней Фролов, Геннадий Большаков |
+| `middle_name_female` | Георгиевна, Емельяновна, Тимофеевна |
+| `middle_name_male` | Иванович, Игоревич, Вадимович |
+| `name` | Оксана Дмитриева, Евграф Зайцев, Валерия Макарова |
 
 ## FFaker::NameSE
 
 | Method | Example |
 | ------ | ------- |
-| `female_name_with_prefix` | Mrs. Blanch Crist, Mrs. Vertie Mann, Mrs. Chantay Abbott |
-| `female_name_with_prefix_suffix` | Mrs. Gita Yost V, Miss. Eryn Considine II, Mrs. Carisa Becker IV |
-| `female_name_with_suffix` | Stormy Howell MD, Maranda Rosenbaum V, Connie Harber I |
+| `female_name_with_prefix` | Mrs. Marianne Orn, Mrs. Elizabeth Zieme, Mrs. Marylynn Barrows |
+| `female_name_with_prefix_suffix` | Miss. Bettye Smith IV, Mrs. Alvera Hahn DVM, Mrs. Danyelle Wyman PhD |
+| `female_name_with_suffix` | Dollie Bartell MD, Nelle Harris DDS, Misti Haley III |
 | `female_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for female_prefix |
-| `first_name` | Leah Tisa, Kathrine, Gracia |
-| `first_name_female` | Anneliese, Shera, Joeann |
-| `first_name_male` | Chas, Matt, Ike |
-| `html_safe_last_name` | Von, Tremblay, Bradtke |
-| `html_safe_name` | Thanh Heaney, Scottie Hirthe, Hank Luis Kozey |
-| `last_name` | Wuckert, Wehner, Wolff |
-| `male_name_with_prefix` | Mr. Brenton Mills, Mr. Jarrett Orn, Mr. Nelson Batz |
-| `male_name_with_prefix_suffix` | Mr. Henry Lakin DVM, Mr. Danilo Schmeler IV, Mr. Perry Schuppe II |
-| `male_name_with_suffix` | Micah Dach MD, Dannie Cummings PhD, Manuel Kshlerin DDS |
+| `first_name` | Rick, Antonina, Damian |
+| `first_name_female` | Tracey, Monserrate, Alla |
+| `first_name_male` | Gino, Freddie, Earl |
+| `html_safe_last_name` | Kreiger, Becker, Crist |
+| `html_safe_name` | Rudolf Gilbert Harris, Sid Corkery, Gabriella Hodkiewicz |
+| `last_name` | Hoppe, Bernier, Pfannerstill |
+| `male_name_with_prefix` | Mr. Faustino Pouros, Mr. Ernest Ziemann, Mr. Terry Yundt |
+| `male_name_with_prefix_suffix` | Mr. Royal Koch MD, Mr. Lance Crona II, Mr. Damien Abbott IV |
+| `male_name_with_suffix` | Antonio McCullough DVM, Dewitt Cormier MD, Maynard Reichert V |
 | `male_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for male_prefix |
-| `name` | Jefferey Upton, Octavio Marvin, Janessa Stiedemann |
-| `name_with_prefix` | Mr. Tom Block, Mr. Harold Feeney, Miss. Shirlee Lesch |
-| `name_with_prefix_suffix` | Mrs. Milagro Adams DDS, Mr. Fernando Jacobi DVM, Mrs. Avelina Walter MD |
-| `name_with_suffix` | Gil Bradtke DDS, Hoyt Adams III, Beaulah Kovacek DVM |
+| `name` | Marc Kling, Andrea Elliott Collins, Pasty Feil |
+| `name_with_prefix` | Miss. Malvina Stanton, Miss. Keshia Mann, Miss. Cathy Willms |
+| `name_with_prefix_suffix` | Miss. Maryanne Hermann Jr., Mr. Jamel Paucek PhD, Mr. Andrew Hand DVM |
+| `name_with_suffix` | Larue Kub DVM, Rickie Jaskolski DDS, Debbi Runolfsdottir III |
 | `other_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for other_prefix |
 | `prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for prefix |
-| `pronouns` | Xe/Xem, Xe/Xer, They/Them |
-| `suffix` | I, II, DVM |
+| `pronouns` | Xe/Xer, They/Them, Xe/Xem |
+| `suffix` | Jr., DDS, Sr. |
 
 ## FFaker::NameSN
 
 | Method | Example |
 | ------ | ------- |
-| `first_name_female` | Mariama, Sawdiatou, Alinesiitowe |
-| `first_name_male` | Massamba, Sécouba, Mbaye |
-| `last_name` | Niouky, Badji, Bonang |
-| `name_female` | Enfadima Preira, Liwane Wane, adja Alimatou Camara |
-| `name_male` | Ndiawar Dioh, Baila Badiatte, Ablaye Tendeng |
-| `name_sn` | Tening Fassa, Omar Saady, Lama Barro |
-| `prefix_female` | adja, mame, adjaratou |
-| `prefix_male` | pape, mame, eladji |
+| `first_name_female` | Adji, Ama, Ata |
+| `first_name_male` | Alfa, Talla, Almamy |
+| `last_name` | Nder, Doucouré, Bathily |
+| `name_female` | Kiné Sylva, Niali Gakou, Bintou Sarr |
+| `name_male` | mame Bilal Kane, Mamour Diao, Hamidou Dramé |
+| `name_sn` | Ablaye Diatta, Farmata Preira, ndeye Ningou Ndiaye |
+| `prefix_female` | mame, adjaratou, ndeye |
+| `prefix_male` | eladji, pape, serigne |
 
 ## FFaker::NameTH
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | วรรณา, มานิตย์ , คลัง  |
-| `last_name` | เก่งงาน, ชินวัตร, สโตเกอร์ |
-| `name` | ถนัด  สมิธ, บุญรัตน์ พันธุเมธา, บัญญัติ พันธุเมธา |
-| `nick_name` | นพ, เปี๊ยก, อิง  |
+| `first_name` | ธีรศักดิ์, สมบูรณ์ , สุประภา |
+| `last_name` | สโตเกอร์, วอชิงตัน, บราวน์ |
+| `name` | พัชรพร วอชิงตัน, วรรณ บุตโต, อาณัติ เก่งงาน |
+| `nick_name` | ฟ้าใส, ปุ๋ย  , หนึ่ง  |
 
 ## FFaker::NameTHEN
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | Charunee, Kamlai, Pen-Chan |
-| `last_name` | Suttirat, Atitarn, Suppamongkon |
-| `name` | Chailai Sukbunsung, Vanida Wattanasin, Sinn Bunyasarn |
-| `nick_name` | Toi, Bum, Som |
+| `first_name` | Apasra, Khiew Wan, Asnee |
+| `last_name` | Meesang, Rojjanasukchai, Puntasrima |
+| `name` | Chatrasuda Leelapun, Chaisai Wattanasin, Kla Leelapun |
+| `nick_name` | Nok, Tao, Lek |
 
 ## FFaker::NameTW
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | 淑芬, 恩綺, 詠晴 |
-| `last_name` | 賴, 卓, 鄧 |
-| `name` | 周承瀚, 蔣承恩, 郭淑芬 |
+| `first_name` | 思妤, 柏宇, 柏翰 |
+| `last_name` | 鄭, 白, 藍 |
+| `name` | 徐子晴, 曾品妤, 洪志明 |
 
 ## FFaker::NameUA
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | Богдана, Тихон, Любослава |
-| `first_name_female` | Агнія, Антонида, Ксенія |
-| `first_name_male` | Костянтин, Григорій, Далемир |
-| `last_name` | Кордун, Шамрило, Василин |
-| `last_name_female` | Майборода, Гаман, Коман |
-| `last_name_male` | Іванів, Гайдук, Бамбула |
-| `middle_name_female` | Братиславівна, Костянтинівна, Аскольдівна |
-| `middle_name_male` | Матвійович, Ростиславович, Гордійович |
-| `name` | Скоропадський Лад, Роксолан Антонович, Мирон Арсенійович |
+| `first_name` | Ладомир, Павліна, Вікторія |
+| `first_name_female` | Алла, Борислава, Богдана |
+| `first_name_male` | Ростислав, Мирослав, Добромисл |
+| `last_name` | Поліщук, Бутько, Лучко |
+| `last_name_female` | Горбач, Пагутяк, Малкович |
+| `last_name_male` | Притула, Тиндарей, Бачей |
+| `middle_name_female` | Анастасівна, Романівна, Родіонівна |
+| `middle_name_male` | Русланович, Юхимович, Костянтинович |
+| `name` | Ладислав Орестович, Артемія Юрійович, Зборислав |
 
 ## FFaker::NameVN
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | Thị, Văn, Hữu |
-| `last_first` | Thạch Gia Công, Mã Nguyên Công, Bùi Liên Thị |
-| `last_name` | Dương, Giang, Diệp |
-| `middle_name` | Nguyên, Lộc, Lan |
-| `name` | Cảnh Công Triệu, Tuân Công Đoàn, Văn Công Giang |
+| `first_name` | Đức, Quang, Hữu |
+| `last_first` | Dương Tùng Quang, Tôn Xuân Đức, Lục Bảo Đức |
+| `last_name` | Trang, Tô, Đặng |
+| `middle_name` | Tú, Nguyên, Mạnh |
+| `name` | Mộng Quang Kim, Giang Hữu Hoàng, Quang Thị Thái |
 
 ## FFaker::NatoAlphabet
 
 | Method | Example |
 | ------ | ------- |
-| `alphabetic_code` | OSCAR, FOXTROT, YANKEE |
-| `callsign` | NOVEMBER-INDIA-THREE, ROMEO-XRAY-FOUR, GOLF-CHARLIE-ZERO |
-| `code` | TWO, WHISKEY, ROMEO |
+| `alphabetic_code` | MIKE, LIMA, ZULU |
+| `callsign` | UNIFORM-LIMA-SEVEN, OSCAR-ALPHA-FIVE, WHISKEY-VICTOR-SEVEN |
+| `code` | ZERO, THREE, QUEBEC |
 | `codify`(...) |  |
-| `numeric_code` | FIVE, ONE, SEVEN |
+| `numeric_code` | THREE, ZERO, TWO |
 
 ## FFaker::Number
 
 | Method | Example |
 | ------ | ------- |
-| `between` | 4464.680867463284, 1287.105058022795, 1757.0034287488043 |
-| `decimal` | 6.3, 8.1, 8.4 |
-| `number` | 2, 6, 3 |
+| `between` | 4545.516287162253, 4582.962664403792, 978.602971384473 |
+| `decimal` | 2.7, 6.4, 4.3 |
+| `number` | 6, 4, 2 |
 
 ## FFaker::PhoneNumber
 
 | Method | Example |
 | ------ | ------- |
-| `area_code` | 951, 888, 848 |
-| `exchange_code` | 532, 595, 613 |
-| `imei` | 490560018833327, 523909350984324, 335186008854674 |
-| `phone_calling_code` | +220, +49, +269 |
-| `phone_number` | (943)279-4984 x3433, (759)289-3162, 1-475-787-3054 x8147 |
-| `short_phone_number` | 565-987-2375, 963-970-7882, 381-864-8225 |
+| `area_code` | 367, 499, 800 |
+| `exchange_code` | 730, 457, 615 |
+| `imei` | 867378152981231, 446521118197455, 353552843380802 |
+| `phone_calling_code` | +590, +977, +964 |
+| `phone_number` | 642-596-0110 x36451, 1-763-992-6298 x87581, 341.856.6030 x84869 |
+| `short_phone_number` | 729-473-8576, 472-724-0478, 372-828-5304 |
 
 ## FFaker::PhoneNumberAU
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for country_code |
-| `home_work_phone_number` | (08) 7835 6222, (08) 0988 9538, (02) 5129 9233 |
-| `home_work_phone_prefix` | 03, 08, 07 |
-| `international_home_work_phone_number` | +61 3 8151 4122, +61 2 3133 7964, +61 7 7018 9793 |
-| `international_mobile_phone_number` | +61 5 3326 4845, +61 4 6688 4880, +61 4 5863 8679 |
-| `international_phone_number` | +61 3 5956 6502, +61 4 4281 5312, +61 7 6778 8716 |
-| `mobile_phone_number` | 0427 093 775, 0444 349 159, 0562 444 611 |
+| `home_work_phone_number` | (02) 3124 1310, (08) 6134 4165, (08) 0929 1897 |
+| `home_work_phone_prefix` | 08, 03, 02 |
+| `international_home_work_phone_number` | +61 3 4382 2049, +61 8 6844 3704, +61 7 9270 3325 |
+| `international_mobile_phone_number` | +61 5 0811 8266, +61 5 9347 0622, +61 5 4949 8364 |
+| `international_phone_number` | +61 5 7924 6926, +61 7 1660 2198, +61 4 5958 3314 |
+| `mobile_phone_number` | 0581 524 571, 0558 088 704, 0435 584 413 |
 | `mobile_phone_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for mobile_phone_prefix |
-| `phone_number` | 0512 974 709, 0507 362 244, (08) 2465 4825 |
-| `phone_prefix` | 04, 05, 02 |
+| `phone_number` | 0479 236 184, 0546 608 784, (08) 4995 1094 |
+| `phone_prefix` | 05, 03, 04 |
 
 ## FFaker::PhoneNumberBR
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for country_code |
-| `home_work_phone_number` | 695029-8049, 47 58409788, 93 22614068 |
-| `international_home_work_phone_number` | +55612584-7500, +55 94 4158-1842, +55832463-3235 |
-| `international_mobile_phone_number` | +557497623-1839, +55 55 98173-9358, +55 44 97441-1778 |
-| `international_phone_number` | +55632176-8257, +559830422874, +559126705432 |
-| `mobile_phone_number` | 48971769487, 43 967602894, 4396120-5922 |
-| `phone_number` | 35975207855, 9244278390, 4698908-9718 |
+| `home_work_phone_number` | 51 43363512, 1957636436, 125363-1567 |
+| `international_home_work_phone_number` | +55 69 26146406, +55 94 42264668, +55 31 5286-9983 |
+| `international_mobile_phone_number` | +55 31 985061385, +55 18 989884382, +55 18 99450-4030 |
+| `international_phone_number` | +55 61 962063215, +55 12 46094381, +556435095895 |
+| `mobile_phone_number` | 77 97373-0747, 27 99550-5090, 69978269392 |
+| `phone_number` | 32984887178, 7755609868, 27 33329173 |
 
 ## FFaker::PhoneNumberCH
 
 | Method | Example |
 | ------ | ------- |
-| `free_phone_number` | 08002617334, 0041800 415 20 99, 00418006034285 |
-| `home_work_phone_number` | 027 345 43 50, 0211624430, 021 168 76 47 |
-| `mobile_phone_number` | 0041753920841, 0778134416, +41759030709 |
-| `phone_number` | 027 264 33 00, 004178 212 06 74, 0041248476742 |
-| `premium_rate_phone_number` | 0041901 603 53 45, 00419006668014, +41901 459 71 19 |
-| `shared_cost_phone_number` | 0041840 045 90 83, +418408523614, 08441021963 |
+| `free_phone_number` | 00418001941484, 0041800 851 90 83, +41800 570 26 34 |
+| `home_work_phone_number` | 004181 790 01 91, 0041274131866, +41215770285 |
+| `mobile_phone_number` | +41749952017, 079 794 07 43, 0041772191209 |
+| `phone_number` | 00419001362584, +4191 421 08 87, 0818780616 |
+| `premium_rate_phone_number` | 09060179444, +419015576756, 0041901 095 66 85 |
+| `shared_cost_phone_number` | 08446455420, 0842 890 89 47, 00418403428940 |
 
 ## FFaker::PhoneNumberCU
 
@@ -2388,285 +2406,285 @@
 | ------ | ------- |
 | `country_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for country_code |
 | `e164_country_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for e164_country_code |
-| `e164_home_work_phone_number` | 5332635896, 5323090278, 5321454211 |
-| `e164_mobile_phone_number` | 5351805702, 5358795810, 5351259831 |
-| `e164_phone_number` | 5341938569, 5356807633, 5343853210 |
-| `general_phone_number` | (046) 59 0186, 05 944 3433, (045) 80 6605 |
-| `home_work_phone_number` | (031) 03 5035, (041) 59 5203, (043) 47 5096 |
-| `home_work_phone_prefix` | 022, 033, 023 |
+| `e164_home_work_phone_number` | 5345783617, 5370288777, 5341919766 |
+| `e164_mobile_phone_number` | 5358267113, 5354601876, 5357139083 |
+| `e164_phone_number` | 5347643373, 5351436685, 5322646872 |
+| `general_phone_number` | (023) 79 9888, 05 445 7683, 05 079 4925 |
+| `home_work_phone_number` | (07) 415 5987, (047) 17 4082, (046) 61 6676 |
+| `home_work_phone_prefix` | 046, 024, 043 |
 | `international_country_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for international_country_code |
-| `international_home_work_phone_number` | +5345 93 1753, +5343 16 9660, +5341 29 2758 |
-| `international_mobile_phone_number` | 00535 607 9854, +535 229 6850, 00535 365 9622 |
-| `international_phone_number` | 00535 702 3662, +5332 47 7504, +535 830 6379 |
-| `mobile_phone_number` | 05 711 8679, 05 087 4545, 05 960 4649 |
+| `international_home_work_phone_number` | 005348 65 0956, +5331 30 2844, 00537 122 5340 |
+| `international_mobile_phone_number` | 00535 110 4471, +535 351 9986, 00535 766 1781 |
+| `international_phone_number` | +5347 65 4116, 00535 510 7909, +5341 27 4280 |
+| `mobile_phone_number` | 05 902 8560, 05 196 0465, 05 054 1718 |
 | `mobile_phone_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for mobile_phone_prefix |
-| `phone_number` | +5347 34 3976, 5359448024, 5351050261 |
-| `phone_prefix` | 024, 05, 047 |
+| `phone_number` | 5352385619, 5321860740, (022) 78 2338 |
+| `phone_prefix` | 021, 031, 043 |
 
 ## FFaker::PhoneNumberDA
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for country_code |
-| `home_work_phone_number` | 60299769, 18426079, 40569071 |
-| `international_home_work_phone_number` | +45 76765951, +45 87854023, +45 18635930 |
-| `international_mobile_phone_number` | +45 28348305, +45 39360223, +45 35288178 |
-| `international_phone_number` | +45 89745285, +45 49508393, +45 61472130 |
-| `mobile_phone_number` | 85135868, 45375948, 33909979 |
-| `phone_number` | 65464394, 09815193, 13237881 |
+| `home_work_phone_number` | 11348730, 57851030, 46995303 |
+| `international_home_work_phone_number` | +45 49422014, +45 41110556, +45 56843894 |
+| `international_mobile_phone_number` | +45 93318979, +45 68446655, +45 92695841 |
+| `international_phone_number` | +45 64691242, +45 19326383, +45 29762921 |
+| `mobile_phone_number` | 03513706, 93084127, 06386586 |
+| `phone_number` | 18704822, 16968851, 18342417 |
 
 ## FFaker::PhoneNumberDE
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for country_code |
-| `home_work_phone_number` | 0949 5445932, 04905 0674497, 07879 7710386 |
-| `international_home_work_phone_number` | +49 680 6006289, +49 530 5679526, +49 27 8510592 |
-| `international_mobile_phone_number` | +49 163 4546980, +49 151 4126411, +49 156 7192279 |
-| `international_phone_number` | +49 327 3132563, +49 531 6844028, +49 76 2501041 |
-| `mobile_phone_number` | 0155 0962510, 0153 0703874, 0153 2073899 |
-| `mobile_prefix` | 0169, 0156, 0153 |
-| `phone_number` | 0504 0283851, 08938 5563673, 0485 7539827 |
-| `region_prefix` | 097, 0795, 074 |
+| `home_work_phone_number` | 035 1518047, 04533 2926597, 064 1699063 |
+| `international_home_work_phone_number` | +49 54 8014283, +49 7565 4311236, +49 4678 7736863 |
+| `international_mobile_phone_number` | +49 151 0162836, +49 165 5848243, +49 177 7561616 |
+| `international_phone_number` | +49 63 6672311, +49 81 5641574, +49 7812 3713329 |
+| `mobile_phone_number` | 0163 5033137, 0155 8610584, 0170 3049717 |
+| `mobile_prefix` | 0175, 0150, 0152 |
+| `phone_number` | 0202 4854050, 0219 0906433, 0641 1487988 |
+| `region_prefix` | 0232, 0971, 091 |
 
 ## FFaker::PhoneNumberFR
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for country_code |
-| `home_work_phone_number` | 04 99 56 83 49, 0547476280, 0143344530 |
-| `international_home_work_phone_number` | +33 598682215, +33541707136, +33265094271 |
-| `international_mobile_phone_number` | 0033 683586841, +33 6 54 75 61 50, +33 6 42 06 79 91 |
-| `international_phone_number` | +33709313498, 0033747446800, 0033 783991389 |
-| `mobile_phone_number` | 07 02 90 52 91, 07 65 31 49 37, 0690672496 |
-| `phone_number` | 06 77 24 50 28, 0503978750, 07 42 21 35 68 |
+| `home_work_phone_number` | 03 50 83 53 59, 09 39 67 94 79, 02 35 60 06 62 |
+| `international_home_work_phone_number` | +33 1 79 64 05 35, 0033 1 20 88 86 96, +332 16 99 01 52 |
+| `international_mobile_phone_number` | +336 33 59 34 86, 0033740448114, +337 74 34 07 82 |
+| `international_phone_number` | +333 52 64 73 67, +332 76 65 91 23, +33732272484 |
+| `mobile_phone_number` | 07 38 34 79 95, 07 82 13 95 91, 0784618873 |
+| `phone_number` | 03 87 37 79 73, 0211970198, 05 74 18 22 14 |
 
 ## FFaker::PhoneNumberGB
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for country_code |
-| `home_work_phone_number` | 016977 32003, 0113 478 0738, 015396 05346 |
-| `international_home_work_phone_number` | +44 1865 455850, +44 1865 740903, +44 1204 370577 |
-| `international_mobile_phone_number` | +44 7352 0910962, +44 7433 6491921, +44 7575 4966853 |
-| `international_phone_number` | +44 20 4896 8612, +44 29 2623 8087, +44 29 2047 6446 |
-| `mobile_phone_number` | 07919 4870007, 07867 4519018, 07400 6238392 |
-| `mobile_prefix` | 07444, 07624, 07138 |
-| `phone_number` | 0116 487 2705, 029 2947 9985, 01386 626369 |
-| `region_prefix` | 029, 0113, 015396 |
+| `home_work_phone_number` | 01386 656194, 0113 232 2328, 0113 056 2810 |
+| `international_home_work_phone_number` | +44 1386 180999, +44 1386 367639, +44 16977 63859 |
+| `international_mobile_phone_number` | +44 7826 3884791, +44 7940 5085537, +44 7624 6936114 |
+| `international_phone_number` | +44 121 022 6958, +44 1382 188504, +44 20 4178 4081 |
+| `mobile_phone_number` | 07624 2500337, 07390 1059531, 07319 1184014 |
+| `mobile_prefix` | 07347, 07457, 07820 |
+| `phone_number` | 0121 222 0416, 01204 335094, 0151 035 1522 |
+| `region_prefix` | 01865, 01204, 01382 |
 
 ## FFaker::PhoneNumberID
 
 | Method | Example |
 | ------ | ------- |
-| `home_phone_number` | 0917-46356726, 0565-2275777, 0296-02055497 |
-| `international_home_phone_number` | +62426-4854766, +62376-1727926, +62957-7122300 |
-| `international_mobile_phone_number` | +62821-86500292, +62882-94419103, +62877-24089007 |
-| `international_phone_number` | +62266-78412510, +62815-59010032, +62539-20516443 |
-| `mobile_phone_number` | 0813-57970006, 0852-12259324, 0886-47485346 |
-| `phone_number` | 0355-9508353, 0482-9839679, 0380-56006620 |
+| `home_phone_number` | 0729-2066901, 0716-7457869, 0646-2055352 |
+| `international_home_phone_number` | +62403-66064817, +62748-2335711, +62657-1791198 |
+| `international_mobile_phone_number` | +62877-35423505, +62811-72454415, +62886-78307378 |
+| `international_phone_number` | +62886-89003678, +62341-6554472, +62856-12255487 |
+| `mobile_phone_number` | 0811-30923030, 0877-70354802, 0899-91309576 |
+| `phone_number` | 0818-91614906, 0816-70977065, 0886-08169779 |
 
 ## FFaker::PhoneNumberIT
 
 | Method | Example |
 | ------ | ------- |
-| `home_phone_number` | +390744 96405359, +390863 088869, 0039 078916990152 |
-| `mobile_phone_number` | +39334 335934, +39334 44044811, +3932874340782 |
-| `phone_number` | +39072152647367, +39076376659123, +39 346 227248 |
+| `home_phone_number` | 0039 0872 46282069, +39 0321 14014588, +39 0583 99606634 |
+| `mobile_phone_number` | +39344276147, +39 329373620, 0039 33893349199 |
+| `phone_number` | +39 082428429100, +39 348 963639, 0039 334 83435957 |
 
 ## FFaker::PhoneNumberJA
 
 | Method | Example |
 | ------ | ------- |
-| `home_phone_number` | 04 6138 3479, 029 821 3959, 0283 68 4618 |
+| `home_phone_number` | 09496 3 3832, 0887 92 3233, 0547 82 8207 |
 | `home_phone_number_format`(...) |  |
 | `home_phone_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for home_phone_prefix |
-| `international_home_phone_number` | +81 6 7329 8737, +81 1587 9 7396, +81 598 70 1982 |
-| `international_mobile_phone_number` | +81 90 3374 1822, +81 80 4765 6194, +81 70 3223 2828 |
-| `international_phone_number` | +81 767 28 1071, +81 70 0999 7367, +81 80 6385 9263 |
-| `mobile_phone_number` | 090 8479 1405, 070 0855 3769, 070 1144 0226 |
-| `mobile_phone_number_format` | 80 #### ####, 90 #### ####, 70 #### #### |
-| `mobile_prefix` | 70, 80, 90 |
-| `phone_number` | 093 040 5178, 03 8142 5003, 01372 9 0105 |
+| `international_home_phone_number` | +81 6 6151 1956, +81 566 27 5414, +81 995 70 9895 |
+| `international_mobile_phone_number` | +81 70 4979 6352, +81 90 2591 1226, +81 90 5922 3639 |
+| `international_phone_number` | +81 70 3154 8830, +81 70 2037 2637, +81 80 9266 4807 |
+| `mobile_phone_number` | 070 6481 5566, 070 0107 1128, 080 5029 2817 |
+| `mobile_phone_number_format` | 70 #### ####, 90 #### ####, 80 #### #### |
+| `mobile_prefix` | 80, 70, 90 |
+| `phone_number` | 070 4870 9320, 090 5921 6136, 095 998 0327 |
 
 ## FFaker::PhoneNumberKR
 
 | Method | Example |
 | ------ | ------- |
 | `contry_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for contry_code |
-| `home_work_phone_number` | 051 5319 1911, 041 0141 4725, 044 2047 2204 |
-| `international_home_work_phone_number` | +82 64 6933 5094, +82 61 5835 1522, +82 49 9641 2066 |
-| `international_mobile_phone_number` | +82 11 0125 7457, +82 10 6945 2055, +82 10 3523 1660 |
-| `international_phone_number` | +82 16 4817 8423, +82 44 1101 7911, +82 33 5423 5059 |
-| `mobile_phone_number` | 011 3869 0724, 011 4415 7830, 019 3788 9003 |
-| `phone_number` | 016 7860 6554, 054 4720 1225, 011 4870 3092 |
+| `home_work_phone_number` | 051 8356 1121, 062 0546 5524, 063 3590 6523 |
+| `international_home_work_phone_number` | +82 33 9983 0179, +82 61 0204 0401, +82 41 4506 4761 |
+| `international_mobile_phone_number` | +82 10 2963 7903, +82 16 9233 1245, +82 19 7878 4438 |
+| `international_phone_number` | +82 11 7885 3487, +82 2 0268 4774, +82 32 8601 5733 |
+| `mobile_phone_number` | 011 5834 3618, 010 3364 9979, 010 3941 5530 |
+| `phone_number` | 019 0239 9484, 033 8398 0917, 010 7598 9003 |
 
 ## FFaker::PhoneNumberMX
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for country_code |
-| `home_work_phone_number` | 30 3047 0354, 80 2091 3095, 76 7916 1490 |
-| `international_home_work_phone_number` | +52 65 7097 7065, +52 90 8169 7797, +52 74 6282 0696 |
-| `international_mobile_phone_number` | +52 1 03 5140 1458, +52 1 82 0939 9606, +52 1 63 4032 8276 |
-| `international_phone_number` | +52 47 2440 3736, +52 1 03 9933 4919, +52 01 2842 9100 |
-| `mobile_phone_number` | 044 20 9296 3639, 044 06 3834 3595, 044 73 4338 3269 |
-| `phone_number` | 23 2336 2682, 044 82 0776 1511, 95 6645 2754 |
-| `toll_free_number` | 01 800 147 2257, 01 800 098 9564, 01 800 979 6352 |
+| `home_work_phone_number` | 61 3505 5900, 03 6108 1777, 40 9051 8630 |
+| `international_home_work_phone_number` | +52 89 8713 3112, +52 41 7122 6725, +52 22 8845 5730 |
+| `international_mobile_phone_number` | +52 1 69 9967 6978, +52 1 72 9259 2617, +52 1 09 2282 4111 |
+| `international_phone_number` | +52 20 0643 9149, +52 1 57 3409 4714, +52 1 81 9423 9149 |
+| `mobile_phone_number` | 044 20 0147 1676, 044 63 2730 9907, 044 37 9006 0755 |
+| `phone_number` | 73 8257 0045, 044 90 1821 8648, 51 5818 6777 |
+| `toll_free_number` | 01 800 075 3348, 01 800 738 1209, 01 800 817 8598 |
 
 ## FFaker::PhoneNumberNL
 
 | Method | Example |
 | ------ | ------- |
-| `home_work_phone_number` | 0418-1122 64, 0182-2236 39, 0513-31 54 88 |
-| `international_home_work_phone_number` | +31 525-220372, +31 118-37 99 26, +31 573-807664 |
-| `international_mobile_phone_number` | +31 615566601, +31 6 0711 2815, +31 6 029 281 76 |
-| `international_phone_number` | +31 6 095 724 48, +31 522-9320 77, +31 6 92 16 13 64 |
-| `mobile_phone_number` | 06 99 80 32 75, 06 83 56 11 21, 06 0546 5524 |
-| `phone_number` | 0635906523, 06 98 30 17 90, 0115-401445 |
+| `home_work_phone_number` | 0174-610661, 0493-15 04 64, 0575-7398 79 |
+| `international_home_work_phone_number` | +31 575-153539, +31 521-4479 71, +31 13-777 6870 |
+| `international_mobile_phone_number` | +31 6 22 58 60 25, +31 6 75 47 23 55, +31 6 7465 3567 |
+| `international_phone_number` | +31 72-0956877, +31 493-83 36 95, +31 525-7144 22 |
+| `mobile_phone_number` | 0667924442, 0630472009, 06 676 176 97 |
+| `phone_number` | 06 48 03 69 17, 0632827667, 06 414 033 77 |
 
 ## FFaker::PhoneNumberPL
 
 | Method | Example |
 | ------ | ------- |
-| `area_code` | 42, 81, 76 |
-| `home_work_phone_number` | 556182963, 829039233, 712457878 |
-| `international_home_work_phone_number` | +48 484382178, +48 235348779, +48 620026847 |
-| `international_mobile_phone_number` | +48 724287286, +48 790157331, +48 885834361 |
-| `international_phone_number` | +48 733364997, +48 759415530, +48 952399484 |
-| `mobile_phone_number` | 693839809, 881797598, 780036135 |
-| `mobile_phone_number_format` | 88#######, 50#######, 66####### |
-| `mobile_prefix` | 66, 78, 50 |
-| `phone_number` | 250361081, 727409051, 543089871 |
-| `phone_number_format` | 15#######, 34#######, 32####### |
+| `area_code` | 16, 62, 42 |
+| `home_work_phone_number` | 568240816, 179450908, 619257436 |
+| `international_home_work_phone_number` | +48 872740734, +48 959928845, +48 238003483 |
+| `international_mobile_phone_number` | +48 720764324, +48 571733521, +48 786995874 |
+| `international_phone_number` | +48 608761921, +48 141249208, +48 743732124 |
+| `mobile_phone_number` | 785354610, 509537766, 505990176 |
+| `mobile_phone_number_format` | 69#######, 78#######, 60####### |
+| `mobile_prefix` | 53, 72, 50 |
+| `phone_number` | 882163442, 848223076, 152470239 |
+| `phone_number_format` | 63#######, 56#######, 77####### |
 
 ## FFaker::PhoneNumberRU
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for country_code |
-| `home_work_phone_number` | 8 302 112-41-71, 8 865 267-25-22, 8 851 884-55-73 |
-| `home_work_phone_prefix` | 811, 813, 411 |
+| `home_work_phone_number` | 8 301 811-03-98, 8 421 161-06-59, 8 390 464-03-31 |
+| `home_work_phone_prefix` | 071, 474, 424 |
 | `international_country_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for international_country_code |
-| `international_home_work_phone_number` | +7 411 676-97-87, +7 834 925-92-61, +7 082 092-28-24 |
-| `international_mobile_phone_number` | +7 984 112-00-64, +7 968 391-49-85, +7 950 734-09-47 |
-| `international_phone_number` | +7 958 468-19-42, +7 483 149-20-01, +7 992 167-66-32 |
-| `international_toll_free_number` | +7 800 730-99-07, +7 800 379-00-60, +7 800 755-07-38 |
-| `mobile_phone_number` | 8 902 570-04-59, 8 911 018-21-86, 8 995 482-51-58 |
-| `mobile_phone_prefix` | 912, 918, 925 |
-| `phone_number` | 8 952 777-07-53, 8 867 873-81-20, 8 347 817-85-98 |
-| `toll_free_number` | 8 800 286-10-66, 8 800 131-15-04, 8 800 647-97-39 |
+| `international_home_work_phone_number` | +7 426 997-87-04, +7 865 467-33-83, +7 388 514-19-76 |
+| `international_mobile_phone_number` | +7 968 304-34-45, +7 981 601-25-72, +7 908 008-85-13 |
+| `international_phone_number` | +7 927 345-06-69, +7 831 164-71-41, +7 994 742-14-64 |
+| `international_toll_free_number` | +7 800 438-09-55, +7 800 346-93-34, +7 800 820-52-61 |
+| `mobile_phone_number` | 8 958 472-13-72, 8 983 903-03-94, 8 963 993-50-80 |
+| `mobile_phone_prefix` | 900, 963, 915 |
+| `phone_number` | 8 950 027-52-42, 8 964 713-44-45, 8 820 331-44-45 |
+| `toll_free_number` | 8 800 546-11-39, 8 800 394-35-47, 8 800 617-52-29 |
 
 ## FFaker::PhoneNumberSE
 
 | Method | Example |
 | ------ | ------- |
-| `area_prefix` | 922, 36, 18 |
+| `area_prefix` | 225, 222, 496 |
 | `country_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for country_prefix |
-| `home_work_phone_number` | 0922-93 15 14, 0691-834 90, 090-971 56 80 |
-| `international_home_work_phone_number` | +46 (0)454-63 64 83, 0046 (0)372-286 68, +46 (0)477-584 77 |
-| `international_mobile_phone_number` | +46 (0)722-16 11 66, +46 (0)721-83 93 33, +46 (0)764-76 03 89 |
-| `international_phone_number` | 0046 (0)762-07 63 38, +46 (0)612-461 60, 0046 (0)690-67 87 97 |
-| `mobile_phone_number` | 0746-787542, 0733-250414, 0767-662447 |
-| `mobile_phone_number_format` | 74#-## ## ##, 72#-######, 73#-## ## ## |
-| `mobile_prefix` | 72, 70, 74 |
-| `phone_number` | 0416-673 17, 0730-772007, 0589-51 44 89 |
-| `phone_number_format` | 300-### ##, 970-### ##, 248-## ## ## |
+| `home_work_phone_number` | 0534-34 12 70, 0695-61 58 43, 0500-280 09 |
+| `international_home_work_phone_number` | +46 (0)382-34 27 38, 0046 (0)611-06 35 24, 0046 (0)912-77 88 44 |
+| `international_mobile_phone_number` | 0046 (0)701-18 76 96, 0046 (0)706-68 63 07, 0046 (0)709-543035 |
+| `international_phone_number` | 0046 (0)457-440 10, +46 (0)457-54 96 82, 0046 (0)490-18 75 18 |
+| `mobile_phone_number` | 0760-791040, 0722-485238, 0735-90 56 33 |
+| `mobile_phone_number_format` | 74#-######, 72#-######, 76#-## ## ## |
+| `mobile_prefix` | 72, 74, 73 |
+| `phone_number` | 0645-94 09 09, 0766-62 02 18, 0730-18 70 73 |
+| `phone_number_format` | 474-## ## ##, 914-## ## ##, 580-### ## |
 
 ## FFaker::PhoneNumberSG
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for country_code |
-| `fixed_line_number` | 6420 1683, 6623 4877, 6309 9595 |
-| `international_toll_free_number` | 800 057 0587, 800 112 5938, 800 980 4778 |
-| `mobile_number` | 8877 0463, 8410 1469, 8096 7175 |
-| `mobile_or_pager_number` | 9118 2278, 9718 1057, 9296 6110 |
-| `phone_number` | 9318 9109, 6084 8257, 6077 6275 |
-| `premium_service_number` | 1900 462 7228, 1900 700 6755, 1900 655 9915 |
-| `toll_free_number` | 1800 953 2364, 1800 176 0053, 1800 983 5455 |
-| `voip_number` | 3103 4915, 3632 6026, 3779 0021 |
+| `fixed_line_number` | 6133 0795, 6577 5776, 6612 0375 |
+| `international_toll_free_number` | 800 888 7187, 800 172 2450, 800 114 3302 |
+| `mobile_number` | 8922 4503, 8352 2660, 8189 0278 |
+| `mobile_or_pager_number` | 9179 0389, 9514 9345, 9565 3796 |
+| `phone_number` | 6092 5856, 6895 8963, 9103 1572 |
+| `premium_service_number` | 1900 486 0690, 1900 517 8242, 1900 063 9505 |
+| `toll_free_number` | 1800 762 3920, 1800 158 3908, 1800 361 7961 |
+| `voip_number` | 3147 7345, 3182 5693, 3594 3819 |
 
 ## FFaker::PhoneNumberSN
 
 | Method | Example |
 | ------ | ------- |
-| `homework_number` | 33-801-11-82, 33-846-95-06, 33-886-66-74 |
+| `homework_number` | 33-845-19-03, 33-948-45-29, 33-952-83-40 |
 | `homework_phone_prefix` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for homework_phone_prefix |
-| `mobile_number` | 76-933-93-07, 77-303-68-98, 70-321-37-62 |
-| `mobile_phone_prefix` | 76, 77, 70 |
-| `phone_number` | 33-947-43-71, 76-394-04-57, 33-893-85-94 |
-| `short_phone_number` | 609-94-85, 387-48-04, 748-23-97 |
+| `mobile_number` | 77-762-39-25, 76-020-44-88, 77-088-97-16 |
+| `mobile_phone_prefix` | 70, 76, 77 |
+| `phone_number` | 33-896-95-71, 33-945-58-56, 76-140-97-36 |
+| `short_phone_number` | 834-66-87, 329-56-72, 869-34-60 |
 
 ## FFaker::PhoneNumberTW
 
 | Method | Example |
 | ------ | ------- |
 | `contry_code` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for contry_code |
-| `home_work_phone_number` | (03) 099-4509, (08) 789-3601, (08) 660-0887 |
-| `international_home_work_phone_number` | +886-4-2190-6668, +886-5-223-4490, +886-2-8128-3834 |
-| `international_mobile_phone_number` | +886-912-702-615, +886-984-316-837, +886-928-009-343 |
-| `international_phone_number` | +886-8-427-3847, +886-906-352-400, +886-2-8449-4011 |
-| `mobile_phone_number` | 0987-696-406, 0968-630-716, 0909-543-035 |
-| `phone_number` | 0954-401-085, (03) 682-9186, 0987-518-730 |
+| `home_work_phone_number` | (04) 9018-7001, (07) 410-5721, (05) 463-2570 |
+| `international_home_work_phone_number` | +886-6-203-2344, +886-4-1722-0329, +886-4-5422-2881 |
+| `international_mobile_phone_number` | +886-904-349-029, +886-988-054-717, +886-947-010-474 |
+| `international_phone_number` | +886-2-3941-6220, +886-5-586-7176, +886-958-656-258 |
+| `mobile_phone_number` | 0991-756-386, 0917-012-779, 0928-855-733 |
+| `phone_number` | (05) 137-5422, (05) 188-9920, 0981-065-167 |
 
 ## FFaker::PhoneNumberUA
 
 | Method | Example |
 | ------ | ------- |
-| `home_phone_number` | 057 910-4017, 062 248-5238, 056 259-0563 |
-| `international_home_phone_number` | +380 34 199-0371, +380 38 544-9409, +380 50 943-6620 |
-| `international_mobile_phone_number` | +380 66 184-0187, +380 50 731-0281, +380 67 307-9557 |
-| `mobile_phone_number` | 096 577-6612, 050 375-8887, 063 871-7224 |
-| `phone_number` | 036 011-4330, 062 224-5033, 066 266-0189 |
+| `home_phone_number` | 052 244-3712, 036 638-6601, 057 026-9676 |
+| `international_home_phone_number` | +380 46 179-2991, +380 69 998-1706, +380 55 213-6008 |
+| `international_mobile_phone_number` | +380 95 020-2710, +380 66 058-4284, +380 97 946-1294 |
+| `mobile_phone_number` | 093 583-4871, 097 746-2727, 067 561-1976 |
+| `phone_number` | 097 684-5336, 099 078-3089, 096 701-2540 |
 
 ## FFaker::Product
 
 | Method | Example |
 | ------ | ------- |
-| `brand` | Techsync, IBX, Phantforge |
+| `brand` | Gennix, Bryntforge, Peckfunc |
 | `letters`(...) |  |
-| `model` | F62, Z-6643, N69 |
-| `product` | Piene Electric Tag Filter, Pouph Output Direct Bridge, Briore Remote Filter |
-| `product_name` | Video Compressor, Input Transmitter, Digital Tag Component |
+| `model` | Q-5539, M-2151, L-4520 |
+| `product` | Trone Electric Disc Tuner, Cofunc Audible Output Compressor, Lupod Disc Bracket |
+| `product_name` | Remote Ferrule, Disc Side System, Output Remote Filter |
 
 ## FFaker::SSN
 
 | Method | Example |
 | ------ | ------- |
-| `ssn` | 253-17-1943, 251-47-2142, 571-90-1967 |
+| `ssn` | 678-26-4450, 348-28-2098, 456-54-3722 |
 
 ## FFaker::SSNMX
 
 | Method | Example |
 | ------ | ------- |
-| `imss` | 0517824206-3, 9505762392-0, 1583908361-7 |
-| `imss_undashed` | 96114773451, 82569359438, 19845190348 |
-| `issste` | 4529952834-0, 2762392510-2, 0448870889-7 |
-| `issste_undashed` | 16456296957, 14455856791, 40973683466 |
-| `ssn` | 8732956728-6, 9346090187-0, 0154105721-4 |
-| `ssn_undashed` | 63257020323, 44217220329, 25422288104 |
+| `imss` | 1570125734-4, 2796597120-7, 3124609276-6 |
+| `imss_undashed` | 70785461375, 90682279341, 49183265808 |
+| `issste` | 9242622532-8, 7605346793-1, 9966494044-0 |
+| `issste_undashed` | 95379286925, 22376003378, 75633418315 |
+| `ssn` | 1125040208-4, 8831403252-6, 3549355394-2 |
+| `ssn_undashed` | 07312408102, 43298036230, 29209941847 |
 
 ## FFaker::SSNSE
 
 | Method | Example |
 | ------ | ------- |
-| `ssn` | 199802260638, 194106015952, 196210288748 |
+| `ssn` | 195103046007, 196403102425, 202112157666 |
 
 ## FFaker::SemVer
 
 | Method | Example |
 | ------ | ------- |
-| `next` | 1.0.0, 0.0.1, 0.1.0 |
+| `next` | 1.0.0, 0.1.0, 0.0.1 |
 
 ## FFaker::Skill
 
 | Method | Example |
 | ------ | ------- |
-| `specialties` | Performance Testing, Hardware Instruction, Multi-tier Development, Performance Development, Template Methods, Statistical Architecture, Area Methods, Statistical Metrics, Database Analysis |
-| `specialty` | Software Design, Template Research, Template Design |
-| `tech_skill` | ASP, MongoDB, Rails |
-| `tech_skills` | PHP, LAMP, Struts, Typo3, Ruby, Perl, Struts, SOAP, Shell |
+| `specialties` | Performance Analysis, Prototype Prototyping, Modular Design, Resource Management, Firmware Architecture, Performance Metrics, Multi-tier Profiling, Firmware Methods, Global Methods |
+| `specialty` | Statistical Methods, Visual Architecture, Software Metrics |
+| `tech_skill` | SVN, Bootstrap, Mac |
+| `tech_skills` | SOAP, PHP, Cassandra, MySQL, CSS3, Django, LAMP, Struts, MySQL |
 
 ## FFaker::Sport
 
@@ -2678,23 +2696,23 @@
 
 | Method | Example |
 | ------ | ------- |
-| `name` | Piłka wodna, Piłka nożna, Snowboarding |
-| `summer` | Futbol amerykański, Golf, Szachy |
-| `winter` | Bobsleje, Łyżwiarstwo szybkie, Skeleton |
+| `name` | Żeglarstwo, Polo, Łyżwiarstwo figurowe |
+| `summer` | Rzut oszczepem, Pięciobój nowoczesny, Skok wzwyż |
+| `winter` | Bobsleje, Curling, Łyżwiarstwo szybkie |
 
 ## FFaker::SportRU
 
 | Method | Example |
 | ------ | ------- |
-| `name` | Фитнес, Гандбол, Лыжные гонки |
-| `summer` | Теннис, Рыбалка, Скейтбординг |
-| `winter` | Мотогонки на льду, Шорт-трек, Гонки на собачьих упряжках |
+| `name` | Регби, Футбол, Легкая атлетика |
+| `summer` | Гребной спорт, Синхронное плавание, Парусный спорт |
+| `winter` | Скелетон, Катание на ледяных глыбах, Лыжные гонки |
 
 ## FFaker::SportUS
 
 | Method | Example |
 | ------ | ------- |
-| `name` | Synchronised Swimming, Beach Volleyball, Longboard |
+| `name` | Athletics, Marathon Swimming, Kickboxing |
 
 ## FFaker::String
 
@@ -2707,74 +2725,74 @@
 | Method | Example |
 | ------ | ------- |
 | `between`(..., ...) |  |
-| `date` | 2026-09-28, 2025-06-06, 2022-11-04 |
-| `datetime` | 2022-06-21T02:44:00+00:00, 2026-12-18T12:24:00+00:00, 2023-10-26T18:16:00+00:00 |
-| `day_of_week` | Sat, Mon, Tue |
-| `month` | January, July, June |
+| `date` | 2024-01-31, 2022-12-06, 2023-08-16 |
+| `datetime` | 2022-01-15T13:51:00+00:00, 2026-07-07T02:29:00+00:00, 2025-06-10T03:19:00+00:00 |
+| `day_of_week` | Mon, Thu, Sun |
+| `month` | December, February, October |
 
 ## FFaker::Tweet
 
 | Method | Example |
 | ------ | ------- |
-| `body` | Velit sed fugit eius molestiae officia exercitationem. Asperiores earum totam officia ea aliquam eveniet. Ratione molestias blanditiis., Natus illo iure velit voluptates minima. Error doloremque blanditiis nulla aut culpa perspiciatis accusamus esse. Est harum rem odio iusto., In officia error reprehenderit fuga hic eos. Ipsum et velit commodi sit corporis officia. Incidunt quas enim impedit sit voluptates error. |
-| `mention` | @mary, @krystina.mraz, @cicely_stoltenberg |
-| `mentions` | @elbert_koelpin @van.kuhlman, @deborah @jimmie, @farah_balistreri @cleta_graham |
-| `tags` | #nice #prince, #lol #swag, #friends #repost |
-| `tweet` | @chasity_ledner Recusandae fugiat excepturi id error. Voluptate deserunt voluptatibus tempore molestias.#friends, Distinctio quasi explicabo non eum molestiae blanditiis. Eius expedita velit occaecati commodi., Repellat eaque inventore nulla dolorum.#girl #nature #followme #beach |
+| `body` | Rerum eligendi accusantium repellat at. Error culpa quis dolorum rem. Dolores facilis labore tempora vel architecto fuga molestiae. Minus., Eaque voluptatibus natus repellat doloribus ratione iusto perferendis veritatis. Cupiditate rem eaque deserunt facere ullam. Aliquid earum., Eveniet itaque sunt deserunt vero libero doloribus quidem quos. Doloremque modi a doloribus sequi odio ad illo corporis. Non tempora vero. |
+| `mention` | @herminia, @robin, @lorene_wiegand |
+| `mentions` | @emilio.gerlach @arlinda, @elena_cummings @coleman, @emil @andera |
+| `tags` | #christmas #bestoftheday, #follow #sun, #cat #girl |
+| `tweet` | Quod enim saepe quo non fugiat dignissimos repudiandae aliquid.., Praesentium eligendi., Rem animi in dicta voluptatem similique molestias.#baby #eyes |
 
 ## FFaker::UUID
 
 | Method | Example |
 | ------ | ------- |
-| `uuidv4` | ace5b784-e7f3-4325-b7d1-ab396ac0d895, f3f70e69-3faf-4f5c-8125-de21b218deb3, 58d35749-c501-4026-a277-52d0b7553409 |
-| `uuidv6` | 1687ae92-a5fb-646e-bfb1-9a511bc93b05, d2f0ea9c-7fca-660c-b8bf-79bf467bd2e2, f8ec54b0-c843-6b0f-a7d1-051e52d3b4c0 |
-| `uuidv7` | 86a4db84-efee-7299-9f8b-d16175baf95b, 859b1e0c-4831-7dc7-905e-e9b599a430f1, ad3df68a-ce89-7e61-ab22-3d9571dba14d |
-| `uuidv8` | 805d8bcc-d367-8c90-b849-dabb2f6c2b11, 087cab16-ff52-86eb-afb0-2f055c684757, b443e59b-bb2a-8aea-8e2c-fd54205f4c44 |
+| `uuidv4` | 30b3d26b-93f9-4eff-aab0-414299ebc22e, 538f02d0-a702-4eca-96c8-292179568924, cffbb1f5-92d3-4dcc-98c9-9f5a33ecbbf8 |
+| `uuidv6` | 5480651f-bfac-622c-9b82-cb6c8d152d4e, 06a19158-97fb-6afa-8f51-d7da2cb45c6b, ca78078d-070c-6aa5-9b4a-67d2c5cef9f3 |
+| `uuidv7` | 103920e7-8ed9-77e8-a0f5-5025b0dcbb12, ce8d6106-9c8c-74b4-baaa-ffff5edc1816, a9a96248-d728-7ae4-a7a1-391c8cf047ca |
+| `uuidv8` | 3f23b500-60f2-8a0c-ba28-94d7261870cd, 78df9b39-dbc5-8188-8c4b-b5ea5ca4cef9, 8a7f4912-3310-8273-a3c5-68e242ebe388 |
 
 ## FFaker::Unit
 
 | Method | Example |
 | ------ | ------- |
-| `temperature_abbr` | F, C, K |
-| `temperature_name` | Kelvin, Fahrenheit, Celsius |
-| `time_abbr` | d, m, h |
-| `time_name` | Years, Minutes, Milliseconds |
+| `temperature_abbr` | C, F, K |
+| `temperature_name` | Celsius, Fahrenheit, Kelvin |
+| `time_abbr` | yr, d, ms |
+| `time_name` | Milliseconds, Minutes, Hours |
 
 ## FFaker::UnitEnglish
 
 | Method | Example |
 | ------ | ------- |
-| `area_abbr` | sq ft, sq yd, s |
-| `area_name` | square yard, township, square inch |
-| `length_abbr` | ft, yd, fur |
-| `length_name` | inch, yard, mile |
-| `liquid_abbr` | qt, pt, gi |
-| `liquid_name` | quart, gill, fluid ounce |
-| `mass_abbr` | lb, gr, cwt |
-| `mass_name` | pounds, ounces, hundredweight |
-| `temperature_abbr` | K, C, F |
-| `temperature_name` | Fahrenheit, Celsius, Kelvin |
-| `time_abbr` | yr, ms, d |
-| `time_name` | Hours, Seconds, Minutes |
+| `area_abbr` | sq in, ac, sq yd |
+| `area_name` | square yard, section, township |
+| `length_abbr` | in, fur, ft |
+| `length_name` | yard, inch, furlong |
+| `liquid_abbr` | gi, fl oz, qt |
+| `liquid_name` | quart, pint, fluid ounce |
+| `mass_abbr` | cwt, oz, gr |
+| `mass_name` | ton, hundredweight, pounds |
+| `temperature_abbr` | C, F, K |
+| `temperature_name` | Kelvin, Fahrenheit, Celsius |
+| `time_abbr` | h, s, ms |
+| `time_name` | Seconds, Minutes, Years |
 | `volume_abbr` | CY, CFT, CI |
-| `volume_name` | cubic inch, cubic yard, cubic foot |
+| `volume_name` | cubic yard, cubic inch, cubic foot |
 
 ## FFaker::UnitMetric
 
 | Method | Example |
 | ------ | ------- |
-| `area_abbr` | km, cm^2, ha |
-| `area_name` | hectares, kilometers, meters squared |
-| `length_abbr` | cm, km, m |
-| `length_name` | meters, kilometers, centimeters |
+| `area_abbr` | km, cm^2, m^2 |
+| `area_name` | centimeters squared, meters squared, kilometers |
+| `length_abbr` | km, m, mm |
+| `length_name` | meters, centimeters, millimeters |
 | `liquid_abbr` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for liquid_abbr |
 | `liquid_name` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for liquid_name |
-| `mass_abbr` | g, mt, kg |
-| `mass_name` | metric ton, gram, kilogram |
+| `mass_abbr` | g, kg, mt |
+| `mass_name` | gram, metric ton, kilogram |
 | `temperature_abbr` | F, C, K |
 | `temperature_name` | Celsius, Kelvin, Fahrenheit |
-| `time_abbr` | m, ms, s |
-| `time_name` | Milliseconds, Seconds, Years |
+| `time_abbr` | m, h, d |
+| `time_name` | Days, Hours, Seconds |
 | `volume_abbr` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for volume_abbr |
 | `volume_name` | ‼️ FFaker::UniqueUtils::RetryLimitExceeded: Retry limit exceeded for volume_name |
 
@@ -2782,33 +2800,33 @@
 
 | Method | Example |
 | ------ | ------- |
-| `base_color` | dimgray, cadetblue, lightcyan |
-| `drivetrain` | 4X4, 4WD, FWD |
-| `engine_cylinders` | 2, 6, 5 |
-| `engine_displacement` | 5.8, 2.5, 5.9 |
-| `fuel_type` | Gas, Natural Gas (CNG), Diesel |
-| `interior_upholstery` | Nylon Fabric, Faux Vinyl, PVC |
-| `make` | Jeep, Sterling, Toyota |
-| `manufacturer_color` | magnificent slate goldenrod, magnetic magnificent lightsteelblue, fast mute lightyellow |
-| `mfg_color` | magnetic mysterious yellow, tranquil royal maroon, new dull tan |
-| `model` | Grand Cherokee, Trailblazer, Echo |
-| `transmission` | Continuously Variable, Manual, Automatic |
-| `transmission_abbr` | AM, CVT, AT |
-| `trim` | EX-L, ES, EX |
-| `vin` | 9T6GKRH4X5V109508, UH9SETGV8NZ813934, Z3471TSU78F136634 |
-| `year` | 1932, 1972, 1980 |
+| `base_color` | forestgreen, fuchsia, deepskyblue |
+| `drivetrain` | FWD, AWD, RWD |
+| `engine_cylinders` | 2, 5, 8 |
+| `engine_displacement` | 5.8, 7.5, 5.9 |
+| `fuel_type` | Electric, Gas, Hydrogen Fuel Cell (FCV) |
+| `interior_upholstery` | Nylon Fabric, Leather, PVC |
+| `make` | Kia, Rolls-Royce, Land Rover |
+| `manufacturer_color` | pleasant dangerous darkkhaki, slate magnificent blueviolet, magnetic melodic powderblue |
+| `mfg_color` | magnificent slate mediumpurple, magnificent pretty gray, dangerous soft mediumturquoise |
+| `model` | Cutlass, RAV4, Avenger |
+| `transmission` | Automatic, Manual, Automated Manual |
+| `transmission_abbr` | MT, AM, AT |
+| `trim` | SE, SI, RS |
+| `vin` | Y1DDWREU3E6361812, NXFZBCL62HL326200, XZTC27D57HP900471 |
+| `year` | 1996, 1948, 1926 |
 
 ## FFaker::Venue
 
 | Method | Example |
 | ------ | ------- |
-| `name` | Centro de Exposiciones y Convenciones Las Americas, Expotrade, Business Planet |
+| `name` | Expo CenterNet de Argentina, Feria Internacional de Bilbao, Centro de Eventos Castillo Hidalgo |
 
 ## FFaker::Youtube
 
 | Method | Example |
 | ------ | ------- |
-| `embed_url` | www.youtube.com/embed/uxpDa-c-4Mc, www.youtube.com/embed/0KSOMA3QBU0, www.youtube.com/embed/pRpeEdMmmQ0 |
-| `share_url` | youtu.be/hT_nvWreIhg, youtu.be/gCYcHz2k5x0, youtu.be/YqeW9_5kURI |
-| `url` | www.youtube.com/watch?v=lp-EO5I60KA, www.youtube.com/watch?v=HP-MbfHFUqs, www.youtube.com/watch?v=09R8_2nJtjg |
-| `video_id` | HP-MbfHFUqs, PIh2xe4jnpk, RBumgq5yVrA |
+| `embed_url` | www.youtube.com/embed/gCYcHz2k5x0, www.youtube.com/embed/lWA2pjMjpBs, www.youtube.com/embed/ebXbLfLACGM |
+| `share_url` | youtu.be/rYEDA3JcQqw, youtu.be/DK_0jXPuIr0, youtu.be/yzTuBuRdAyA |
+| `url` | www.youtube.com/watch?v=9bZkp7q19f0, www.youtube.com/watch?v=8UVNT4wvIGY, www.youtube.com/watch?v=yzTuBuRdAyA |
+| `video_id` | CevxZvSJLk8, uelHwf8o7_U, QGJuMBdaqIw |
