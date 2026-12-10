@@ -79,6 +79,15 @@ task :validate do
   end
 end
 
+begin
+  require 'yard'
+  # Options are read from .yardopts.
+  YARD::Rake::YardocTask.new(:doc)
+rescue LoadError
+  desc 'Generate API docs (requires the yard gem)'
+  task(:doc) { abort 'yard is not available. Run `bundle install` first.' }
+end
+
 desc 'Creates REFERENCE.md'
 task :reference do
   system 'ruby -Ilib ./scripts/reference.rb > REFERENCE.md'

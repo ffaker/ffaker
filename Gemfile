@@ -7,6 +7,7 @@ gemspec
 group :development do
   gem 'benchmark'
   gem 'rake', '~> 13.0'
+  gem 'yard'
 end
 
 group :development, :lint do
@@ -14,6 +15,7 @@ group :development, :lint do
   gem 'rubocop-minitest'
   gem 'rubocop-performance'
   gem 'rubocop-rake'
+  gem 'rubocop-yard'
 end
 
 group :development, :test do
