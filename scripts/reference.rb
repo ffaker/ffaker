@@ -11,7 +11,7 @@ ICONS = {
 }.freeze
 
 UTILS_MODULES = %i[ArrayUtils ModuleUtils RandomUtils Random Version].freeze
-UTILS_METHODS = %i[k underscore fetch_sample rand shuffle unique luhn_check].freeze
+UTILS_METHODS = %i[k underscore fetch_sample rand shuffle unique retry_until luhn_check].freeze
 
 # Get a list of sections
 def faker_modules
@@ -45,6 +45,18 @@ def catch_warnings
   [yield, Kernel.instance_variable_get(:@ffaker_warnings)]
 end
 
+# Returns up to `count` distinct examples. Methods with fewer possible values
+# than `count` (e.g. Boolean.boolean) return every value they could produce.
+def unique_examples(mod, meth, count = 3)
+  examples = []
+  count.times { examples << mod.unique.send(meth) }
+  examples
+rescue FFaker::UniqueUtils::RetryLimitExceeded
+  raise if examples.empty?
+
+  examples
+end
+
 def escape(str)
   str.gsub('&', '&amp;').gsub('<', '&lt;').gsub('>', '&gt;').delete("\n")
 end
@@ -68,9 +80,7 @@ sections = faker_modules.map do |mod|
       left = "`#{meth}`(#{Array.new(arity) { '...' }.join(', ')})"
     else
       begin
-        examples, warnings = catch_warnings do
-          Array.new(3) { mod.unique.send meth }
-        end
+        examples, warnings = catch_warnings { unique_examples(mod, meth) }
         right = warnings.any? ? "#{ICONS[:warning]} *#{warnings.first}*" : (escape examples.join(', ')).to_s
       rescue StandardError => e
         right = "#{ICONS[:error]} #{e.class}: #{e.message}"

@@ -22,7 +22,7 @@ module FFaker
       # random_a
       # > The first 48 bits of the layout that can be filled with random data
       # > as specified in Section 6.9. Occupies bits 0 through 47 (octets 0-5).
-      uuid |= rand((2**48) - 1) << 80
+      uuid |= rand(2**48) << 80
       # ver
       # > The 4 bit version field as defined by Section 4.2, set to 0b0100 (4).
       # > Occupies bits 48 through 51 of octet 6.
@@ -30,7 +30,7 @@ module FFaker
       # random_b
       # > 12 more bits of the layout that can be filled random data as per
       # > Section 6.9. Occupies bits 52 through 63 (octets 6-7).
-      uuid |= rand((2**12) - 1) << 64
+      uuid |= rand(2**12) << 64
       # var
       # > The 2 bit variant field as defined by Section 4.1, set to 0b10.
       # > Occupies bits 64 and 65 of octet 8.
@@ -39,7 +39,7 @@ module FFaker
       # > The final 62 bits of the layout immediately following the var field
       # > field to be filled with random data as per Section 6.9. Occupies bits
       # > 66 through 127 (octets 8-15).
-      uuid |= rand((2**62) - 1)
+      uuid |= rand(2**62)
 
       as_string(uuid)
     end
@@ -49,7 +49,7 @@ module FFaker
     # > primarily be used in contexts where UUIDv1 is used. Systems that do not
     # > involve legacy UUIDv1 SHOULD use UUIDv7 instead.
     def uuidv6
-      timestamp = rand((2**60) - 1)
+      timestamp = rand(2**60)
 
       uuid = 0
       # time_high
@@ -83,11 +83,11 @@ module FFaker
       # > value for each new UUIDv6 generated; however, implementations MAY
       # > choose to retain the old clock sequence and MAC address behavior from
       # > Section 5.1.
-      uuid |= rand((2**14) - 1) << 48
+      uuid |= rand(2**14) << 48
       # node
       # > 48 bit spatially unique identifier. Occupies bits 80 through 127
       # > (octets 10-15).
-      uuid |= rand((2**48) - 1)
+      uuid |= rand(2**48)
 
       as_string(uuid)
     end
@@ -98,7 +98,7 @@ module FFaker
     # > excluded. UUIDv7 generally has improved entropy characteristics over
     # > UUIDv1 Section 5.1 or UUIDv6 Section 5.6.
     def uuidv7
-      timestamp = rand((2**48) - 1)
+      timestamp = rand(2**48)
 
       uuid = 0
       # unix_ts_ms
@@ -114,7 +114,7 @@ module FFaker
       # > 12 bits pseudo-random data to provide uniqueness as per Section 6.9
       # > and/or optional constructs to guarantee additional monotonicity as
       # > per Section 6.2. Occupies bits 52 through 63 (octets 6-7).
-      uuid |= rand((2**12) - 1) << 64
+      uuid |= rand(2**12) << 64
       # var
       # > The 2 bit variant field as defined by Section 4.1, set to 0b10.
       # > Occupies bits 64 and 65 of octet 8.
@@ -124,7 +124,7 @@ module FFaker
       # > Section 6.9 and/or an optional counter to guarantee additional
       # > monotonicity as per Section 6.2. Occupies bits 66 through 127 (octets
       # > 8-15).
-      uuid |= rand((2**62) - 1)
+      uuid |= rand(2**62)
 
       as_string(uuid)
     end
@@ -142,7 +142,7 @@ module FFaker
       # custom_a
       # > The first 48 bits of the layout that can be filled as an
       # > implementation sees fit. Occupies bits 0 through 47 (octets 0-5).
-      uuid |= rand((2**48) - 1) << 80
+      uuid |= rand(2**48) << 80
       # ver
       # > The 4 bit version field as defined by Section 4.2, set to 0b1000 (8).
       # > Occupies bits 48 through 51 of octet 6.
@@ -150,7 +150,7 @@ module FFaker
       # custom_b
       # > 12 more bits of the layout that can be filled as an implementation
       # > sees fit. Occupies bits 52 through 63 (octets 6-7).
-      uuid |= rand((2**12) - 1) << 64
+      uuid |= rand(2**12) << 64
       # var
       # > The 2 bit variant field as defined by Section 4.1, set to 0b10.
       # > Occupies bits 64 and 65 of octet 8.
@@ -159,7 +159,7 @@ module FFaker
       # > The final 62 bits of the layout immediately following the var field
       # > to be filled as an implementation sees fit. Occupies bits 66 through
       # > 127 (octets 8-15).
-      uuid |= rand((2**62) - 1)
+      uuid |= rand(2**62)
 
       as_string(uuid)
     end

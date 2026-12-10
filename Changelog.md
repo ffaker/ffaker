@@ -1,6 +1,8 @@
 ## development
 
   - Add your change HERE
+  - Fix `UUID` random fields never using their maximum value [@marocchino]
+  - Fix REFERENCE.md listing `retry_until` and unique-retry errors as examples [@marocchino]
   - Add `retry_until` helper to retry generation until a condition is met [@marocchino]
   - Raise `NameError` instead of `Errno::ENOENT` for unknown constants [@marocchino]
   - Fix `AddressGR.street_address` including an array literal in its output [@marocchino]
