@@ -1484,7 +1484,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `rrn` | 700406-1925729, 912703-2887879, 752408-2737657 |
+| `rrn` | 700604-1925722, 910327-2887878, 750824-2737651 |
 
 ## FFaker::IdentificationMX
 
@@ -1514,7 +1514,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `file` | #&lt;File:0x0000738fe25251a8&gt;, #&lt;File:0x0000738fe04df3f8&gt;, #&lt;File:0x0000738fe04d9750&gt; |
+| `file` | #&lt;File:0x000075758f6b6410&gt;, #&lt;File:0x000075758f6b0678&gt;, #&lt;File:0x000075758c65a9b0&gt; |
 | `url` | https://dummyimage.com/300x300/7feaa8/2a4568.png?text=, https://dummyimage.com/300x300/677085/7d5d48.png?text=, https://dummyimage.com/300x300/773320/907eba.png?text= |
 
 ## FFaker::Internet
