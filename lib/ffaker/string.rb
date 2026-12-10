@@ -53,25 +53,30 @@ module FFaker
       when '?'
         # TODO: Let ? generate nothing
         '' # We already printed its target
-      when '+'
-        tokens.unshift(token) if rand(0..1) == 1 # Leave the `+` on to run again
-        process_token(@last_token) # Run the last one at least once
-      when '*'
-        tokens.unshift(token) if rand(0..1) == 1 # Leave the `*` on to run again
-        return '' if rand(0..1) == 1 # Or maybe do nothing
-
-        process_token(@last_token) # Else run the last one again
-      when '{'
-        number = +''
-        while (ch = tokens.shift) != '}'
-          number << ch
-        end
-        number = number.to_i - 1
-        t = @last_token.dup
-        Array.new(number) { process_token(t.dup) }.join
-      else
-        generate_token token, tokens
+      when '+' then repeat_last_token(tokens, token, optional: false)
+      when '*' then repeat_last_token(tokens, token, optional: true)
+      when '{' then repeat_last_token_n_times(tokens)
+      else generate_token(token, tokens)
       end
+    end
+
+    # Handles `+` and `*`: run the last token once more, and maybe leave the
+    # quantifier on the stack so it runs again. `*` may also produce nothing.
+    def repeat_last_token(tokens, quantifier, optional:)
+      tokens.unshift(quantifier) if rand(0..1) == 1
+      return '' if optional && rand(0..1) == 1
+
+      process_token(@last_token)
+    end
+
+    # Handles `{n}`: the last token was already printed once, so run it n - 1 more times.
+    def repeat_last_token_n_times(tokens)
+      number = +''
+      while (ch = tokens.shift) != '}'
+        number << ch
+      end
+      last_token = @last_token.dup
+      Array.new(number.to_i - 1) { process_token(last_token.dup) }.join
     end
 
     def generate_token(token, tokens)
@@ -83,17 +88,20 @@ module FFaker
         token = tokens.shift
         @last_token = ['\\', token]
         special(token)
-      when '['
-        set = []
-        while (ch = tokens.shift) != ']'
-          set << ch
-        end
-        @last_token = ['['] + set + [']']
-
-        process_token([fetch_sample(generate_range(set))])
+      when '[' then generate_set(tokens)
       else
         token
       end
+    end
+
+    def generate_set(tokens)
+      set = []
+      while (ch = tokens.shift) != ']'
+        set << ch
+      end
+      @last_token = ['['] + set + [']']
+
+      process_token([fetch_sample(generate_range(set))])
     end
 
     def special(token)
