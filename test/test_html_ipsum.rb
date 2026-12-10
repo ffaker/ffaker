@@ -102,4 +102,9 @@ class TestHTMLIpsum < Minitest::Test
     str = FFaker::HTMLIpsum.fancy_string(3, true)
     assert_equal 3, str.split('<br>').length
   end
+
+  def test_negative_counts_produce_empty_tags
+    assert_equal '<ul></ul>', FFaker::HTMLIpsum.ul_short(-1)
+    assert_equal '<dl></dl>', FFaker::HTMLIpsum.dl(-1)
+  end
 end
