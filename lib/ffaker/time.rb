@@ -42,12 +42,14 @@ module FFaker
     private
 
     def random_datetime(params)
-      years_back = params[:year_range] || 5
-      latest_year = params[:year_latest] || 0
-      year = (rand * years_back).ceil + (::DateTime.now.year - latest_year - years_back)
+      year = random_year(params[:year_range] || 5, params[:year_latest] || 0)
       month = rand(1..12)
       day = rand(1..::Date.new(year, month, -1).day)
       ::DateTime.new(year, month, day, params[:hours] || rand(0..23), params[:minutes] || rand(0..59))
+    end
+
+    def random_year(years_back, latest_year)
+      (rand * years_back).ceil + (::DateTime.now.year - latest_year - years_back)
     end
 
     def convert_to_time(value)
