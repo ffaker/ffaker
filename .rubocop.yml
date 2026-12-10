@@ -18,7 +18,18 @@ Style/ModuleFunction:
 Style/Documentation:
   Enabled: false
 Style/OptionalBooleanParameter:
-  Enabled: false
+  # Public API methods that take a positional boolean. Switching them to
+  # keyword arguments would break callers, so keep them until a major release.
+  AllowedMethods:
+    - fancy_string
+    - full_address
+    - full_name
+    - home_work_phone_number
+    - mobile_phone_number
+    - mobile_prefix
+    - region_prefix
+    - respond_to_missing?
+    - street_address
 Metrics/ClassLength:
   Exclude:
     - 'test/**/*.rb'
