@@ -8,6 +8,11 @@ module FFaker
 
     GENDERS = %w[女 男].freeze
 
+    # A gender.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::GenderJA.random #=> "女"
     def random
       fetch_sample(GENDERS)
     end

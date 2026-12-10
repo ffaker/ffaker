@@ -5,6 +5,7 @@ require 'tempfile'
 require 'open-uri'
 
 module FFaker
+  # Generates placeholder image URLs and files.
   module Image
     extend ModuleUtils
     extend self

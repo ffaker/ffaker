@@ -82,18 +82,38 @@ module FFaker
       "#{last_name} #{last_name}"
     end
 
+    # A last name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NameMX.last_name #=> "McDermott"
     def last_name
       fetch_sample(LAST_NAMES)
     end
 
+    # A name prefix, such as a title.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NameMX.prefix #=> "Srita."
     def prefix
       fetch_sample(PREFIXES)
     end
 
+    # A prefix for a man.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NameMX.male_prefix #=> "Sr."
     def male_prefix
       fetch_sample(MALE_PREFIXES)
     end
 
+    # A prefix for a woman.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NameMX.female_prefix #=> "C."
     def female_prefix
       fetch_sample(FEMALE_PREFIXES)
     end

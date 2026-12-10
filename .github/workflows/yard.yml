@@ -1,0 +1,19 @@
+name: YARD
+on:
+  pull_request:
+  push:
+    branches:
+      - "main"
+jobs:
+  doc:
+    runs-on: ubuntu-latest
+    name: YARD build
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: 'ruby'
+          bundler-cache: true  # 'bundle install' and cache
+      # Fails on any warning, such as a broken {link} or an unparsable tag.
+      # HTML output is kept on purpose: links are only resolved while rendering.
+      - run: bundle exec yard doc --fail-on-warning --no-save

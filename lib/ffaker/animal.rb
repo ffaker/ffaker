@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates animal names.
   module Animal
     extend ModuleUtils
     extend self

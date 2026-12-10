@@ -15,14 +15,29 @@ module FFaker
       fetch_sample(PREFIX)
     end
 
+    # A last name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NameFR.last_name #=> "Lenoir"
     def last_name
       fetch_sample(LAST_NAMES)
     end
 
+    # A first name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NameFR.first_name #=> "Éric"
     def first_name
       fetch_sample(FIRST_NAMES)
     end
 
+    # A first name and a last name, sometimes with a particle such as "de" between them.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NameFR.name #=> "Marcel Pinto"
     def name
       case rand(0..9)
       when 5, 7

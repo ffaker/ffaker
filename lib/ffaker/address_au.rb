@@ -3,6 +3,7 @@
 require_relative 'address'
 
 module FFaker
+  # Generates Australian addresses with matching states, suburbs and postcodes.
   module AddressAU
     include FFaker::Address
 
@@ -87,30 +88,69 @@ module FFaker
       'TAS' => 'Australia/Hobart'
     }.freeze
 
+    # A postcode in the given state.
+    #
+    # @param st_abbr [String, nil] A state abbreviation to use. When nil, a random state is picked.
+    # @return [String]
+    # @example
+    #   FFaker::AddressAU.postcode        #=> "5600"
+    #   FFaker::AddressAU.postcode('NSW') #=> "2560"
     def postcode(st_abbr = nil)
       st_abbr ||= state_abbr
       POSTCODE[st_abbr][rand(0...POSTCODE[st_abbr].size)]
     end
 
+    # A state or territory name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::AddressAU.state #=> "Australian Capital Territory"
     def state
       fetch_sample(STATE)
     end
 
+    # A state or territory abbreviation.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::AddressAU.state_abbr #=> "VIC"
     def state_abbr
       fetch_sample(STATE_ABBR)
     end
 
+    # A suburb name, matching the given state and postcode.
+    #
+    # @param st_abbr [String, nil] A state abbreviation to use. When nil, a random state is picked.
+    # @param p_code [String, nil] A postcode in that state. When nil, a random one is picked.
+    # @return [String]
+    # @example
+    #   FFaker::AddressAU.suburb        #=> "Wangaratta"
+    #   FFaker::AddressAU.suburb('NSW') #=> "Fairfield"
     def suburb(st_abbr = nil, p_code = nil)
       st_abbr ||= state_abbr
       p_code ||= postcode(st_abbr)
       SUBURB[st_abbr][p_code]
     end
 
+    # A street address, suburb, state abbreviation and postcode.
+    #
+    # @param st_abbr [String, nil] A state abbreviation to use. When nil, a random state is picked.
+    # @return [String]
+    # @example
+    #   FFaker::AddressAU.full_address        #=> "342 Zachariah Pine, Albany WA 2602"
+    #   FFaker::AddressAU.full_address('QLD') #=> "0020 Hand Dale, Surfers Paradise QLD 7320"
     def full_address(st_abbr = nil)
       st_abbr ||= state_abbr
       "#{FFaker::Address.street_address}, #{suburb(st_abbr)} #{st_abbr} #{postcode}"
     end
 
+    # An IANA time zone identifier, for the given state if one is passed.
+    #
+    # @param st_abbr [String, nil] A state abbreviation. When nil, any Australian time zone is returned.
+    # @return [String]
+    # @example
+    #   FFaker::AddressAU.time_zone       #=> "Australia/Perth"
+    #   FFaker::AddressAU.time_zone('WA') #=> "Australia/Perth"
     def time_zone(st_abbr = nil)
       return TIME_ZONE[st_abbr] if st_abbr
 

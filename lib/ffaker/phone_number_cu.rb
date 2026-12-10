@@ -30,6 +30,11 @@ module FFaker
       fetch_sample(HOME_WORK_OPERATORS_PREFIX)
     end
 
+    # A landline or mobile prefix.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberCU.phone_prefix #=> "033"
     def phone_prefix
       fetch_sample(OPERATORS_PREFIX)
     end
@@ -70,10 +75,20 @@ module FFaker
       rand(0..1).zero? ? "00#{country_code}" : "+#{country_code}"
     end
 
+    # A mobile number with the international calling code.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberCU.international_mobile_phone_number #=> "00535 337 4667"
     def international_mobile_phone_number
       FFaker.numerify("#{international_country_code}#{mobile_phone_prefix[1]} ### ####")
     end
 
+    # A landline number with the international calling code.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberCU.international_home_work_phone_number #=> "+5321 95 5055"
     def international_home_work_phone_number
       phone_prefix = home_work_phone_prefix
       case phone_prefix.size
@@ -82,6 +97,11 @@ module FFaker
       end
     end
 
+    # A landline or mobile number with the international calling code.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberCU.international_phone_number #=> "005323 51 1389"
     def international_phone_number
       rand(0..1).zero? ? international_mobile_phone_number : international_home_work_phone_number
     end
@@ -93,10 +113,20 @@ module FFaker
       '53'
     end
 
+    # A mobile number in E.164 format, without the leading +.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberCU.e164_mobile_phone_number #=> "5354669008"
     def e164_mobile_phone_number
       FFaker.numerify("#{country_code}#{mobile_phone_prefix[1]}#######")
     end
 
+    # A landline number in E.164 format, without the leading +.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberCU.e164_home_work_phone_number #=> "5342684553"
     def e164_home_work_phone_number
       phone_prefix = home_work_phone_prefix
       case phone_prefix.size
@@ -105,6 +135,11 @@ module FFaker
       end
     end
 
+    # A landline or mobile number in E.164 format, without the leading +.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberCU.e164_phone_number #=> "5343826921"
     def e164_phone_number
       rand(0..1).zero? ? e164_mobile_phone_number : e164_home_work_phone_number
     end

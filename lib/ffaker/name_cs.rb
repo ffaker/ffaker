@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates Czech names.
   module NameCS
     include FFaker::Name
 

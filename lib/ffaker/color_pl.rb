@@ -7,6 +7,11 @@ module FFaker
     extend ModuleUtils
     extend self
 
+    # A color name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::ColorPL.name #=> "orzechowy"
     def name
       fetch_sample(NAMES_LIST)
     end

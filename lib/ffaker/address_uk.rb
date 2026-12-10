@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates United Kingdom addresses.
   module AddressUK
     include FFaker::Address
 
@@ -23,10 +24,20 @@ module FFaker
     # Inward code letters: C, I, K, M, O and V are not used
     POSTCODE_INWARD_LETTERS = (('A'..'Z').to_a - %w[C I K M O V]).freeze
 
+    # A county name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::AddressUK.county #=> "Isle of Wight"
     def county
       fetch_sample(COUNTY)
     end
 
+    # A country of the United Kingdom.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::AddressUK.country #=> "Wales"
     def country
       fetch_sample(COUNTRY)
     end
@@ -41,6 +52,11 @@ module FFaker
       ->(a1, a2, d1, _d2, dl)   { "#{a1}#{a2}#{d1}#{dl}" }           # AA9A
     ].freeze
 
+    # A postcode.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::AddressUK.postcode #=> "M28 3WR"
     def postcode
       a1 = fetch_sample(POSTCODE_AREA_LETTERS)
       a2 = fetch_sample(POSTCODE_AREA_LETTERS_2)

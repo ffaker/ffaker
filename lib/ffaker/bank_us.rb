@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates United States bank account and routing numbers.
   module BankUS
     extend ModuleUtils
     extend self
@@ -9,10 +10,22 @@ module FFaker
     ROUTING_NUMBER_WEIGHTS = [7, 3, 9, 7, 3, 9, 7, 3].freeze
     private_constant :ROUTING_NUMBER_WEIGHTS
 
+    # A bank account number.
+    #
+    # @param min_digits [Integer] Fewest digits.
+    # @param max_digits [Integer] Most digits.
+    # @return [String]
+    # @example
+    #   FFaker::BankUS.account_number #=> "9614615931"
     def account_number(min_digits: 9, max_digits: 17)
       FFaker.numerify('#' * rand(min_digits..max_digits))
     end
 
+    # A nine-digit ABA routing number with a valid check digit.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::BankUS.routing_number #=> "664751708"
     def routing_number
       first_two_digits = fetch_sample(ROUTING_NUMBER_PREFIXES)
 

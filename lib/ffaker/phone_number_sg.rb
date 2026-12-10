@@ -74,6 +74,11 @@ module FFaker
       end
     end
 
+    # The international calling code, with a leading +.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumberSG.country_code #=> "+65"
     def country_code
       '+65'
     end

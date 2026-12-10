@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates movie titles and ratings.
   module Movie
     extend ModuleUtils
     extend self
@@ -33,6 +34,11 @@ module FFaker
     ].freeze
     private_constant :TITLE_FORMULAS
 
+    # A movie title.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Movie.title #=> "Killer Identity 2: Son of Killer Identity"
     def title
       case rand(0..3)
       when 0 then title_with_prefix
@@ -42,6 +48,11 @@ module FFaker
       end
     end
 
+    # A US film rating, such as "PG-13".
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Movie.rating #=> "G"
     def rating
       fetch_sample(RATINGS)
     end

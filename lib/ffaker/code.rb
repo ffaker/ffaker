@@ -1,16 +1,28 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates identification codes such as EAN barcodes and NPI numbers.
   module Code
     extend ModuleUtils
     extend self
 
+    # A ten-digit US National Provider Identifier with a valid check digit.
+    #
+    # @param legacy [Boolean] Whether to restrict the number to the older, smaller range.
+    # @return [String]
+    # @example
+    #   FFaker::Code.npi #=> "2828249435"
     def npi(legacy: false)
       max = legacy ? 299_999_999 : 999_999_999
       base_npi = rand(100_000_000..max).to_s
       base_npi + npi_check_digit(base_npi)
     end
 
+    # A 13-digit EAN barcode number with a valid check digit.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Code.ean #=> "8286871149563"
     def ean
       ean = rand(100_000_000_000..999_999_999_999).to_s
 

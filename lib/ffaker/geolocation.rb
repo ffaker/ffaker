@@ -1,14 +1,25 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates latitude and longitude coordinates.
   module Geolocation
     extend ModuleUtils
     extend self
 
+    # A latitude, from a fixed list of points in US cities.
+    #
+    # @return [Float]
+    # @example
+    #   FFaker::Geolocation.lat #=> 40.78595
     def lat
       fetch_sample(LATLNG)[0]
     end
 
+    # A longitude, from a fixed list of points in US cities.
+    #
+    # @return [Float]
+    # @example
+    #   FFaker::Geolocation.lng #=> -73.83582
     def lng
       fetch_sample(LATLNG)[1]
     end
@@ -47,6 +58,13 @@ module FFaker
       [41.737173, -87.869998]
     ].freeze
 
+    # A random point inside a bounding box.
+    #
+    # @param upper_left [Array(Float, Float)] One corner, as [latitude, longitude].
+    # @param lower_right [Array(Float, Float)] The opposite corner, as [latitude, longitude].
+    # @return [Array(Float, Float)]
+    # @example
+    #   FFaker::Geolocation.boxed_coords([40.8, -74.0], [40.7, -73.9]) #=> [40.73766754666552, -73.9731118918067]
     def boxed_coords(upper_left, lower_right)
       latitude = random_between(upper_left[0], lower_right[0])
       longitude = random_between(upper_left[1], lower_right[1])

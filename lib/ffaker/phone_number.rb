@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates North American phone numbers.
   module PhoneNumber
     extend ModuleUtils
     extend self
@@ -15,12 +16,22 @@ module FFaker
     IMEI_RBI_CODES = %w[01 10 30 33 35 44 45 49 50 51 52 53 54 86 91 98 99].freeze
     private_constant :PHONE_NUMBER_STYLES, :PHONE_NUMBER_EXTENSIONS, :IMEI_RBI_CODES
 
+    # A phone number, sometimes with an extension.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumber.phone_number #=> "204.727.0817"
     def phone_number
       index = rand(0..19)
       number = format(PHONE_NUMBER_STYLES[index / 5], area: area_code, exchange: exchange_code)
       FFaker.numerify(number + PHONE_NUMBER_EXTENSIONS[index % 5])
     end
 
+    # A three-digit area code.
+    #
+    # @return [Integer]
+    # @example
+    #   FFaker::PhoneNumber.area_code #=> 422
     def area_code
       # The North American Numbering Plan (NANP) does not permit the digits 0
       # and 1 as the leading digit of an area code.
@@ -31,6 +42,11 @@ module FFaker
       end
     end
 
+    # A three-digit exchange code.
+    #
+    # @return [Integer]
+    # @example
+    #   FFaker::PhoneNumber.exchange_code #=> 671
     def exchange_code
       # The North American Numbering Plan (NANP) does not permit the digits 0
       # and 1 as the leading digit of the exchange code.
@@ -38,10 +54,20 @@ module FFaker
       area_code
     end
 
+    # A phone number in the form "123-456-7890".
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumber.short_phone_number #=> "856-226-9063"
     def short_phone_number
       FFaker.numerify("#{area_code}-#{exchange_code}-####")
     end
 
+    # An international calling code.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::PhoneNumber.phone_calling_code #=> "+599"
     def phone_calling_code
       fetch_sample(PHONE_CALLING_CODE)
     end

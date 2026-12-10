@@ -1,18 +1,36 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates French placeholder text.
   module LoremFR
     extend ModuleUtils
     extend self
 
+    # A single word.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::LoremFR.word #=> "gravi"
     def word
       fetch_sample(WORDS)
     end
 
+    # An array of words.
+    #
+    # @param num [Integer] Number of words.
+    # @return [Array<String>]
+    # @example
+    #   FFaker::LoremFR.words #=> ["gravi", "était", "sain"]
     def words(num = 3)
       fetch_sample(WORDS, count: num)
     end
 
+    # A sentence.
+    #
+    # @param word_count [Integer] Minimum number of words; a few more are added at random.
+    # @return [String]
+    # @example
+    #   FFaker::LoremFR.sentence #=> "Fût leurs mais oxymore headline."
     def sentence(word_count = 4)
       s = words(word_count + rand(0..5))
       s = s.join(' ')
@@ -22,16 +40,34 @@ module FFaker
 
     alias phrase sentence
 
+    # An array of sentences.
+    #
+    # @param sentence_count [Integer] Number of sentences.
+    # @return [Array<String>]
+    # @example
+    #   FFaker::LoremFR.sentences #=> ["Son un semicolons peti...", "Est déjà maintes chemi...", ...]
     def sentences(sentence_count = 3)
       (1..sentence_count).map { sentence }
     end
 
     alias phrases sentences
 
+    # A paragraph.
+    #
+    # @param sentence_count [Integer] Minimum number of sentences; up to two more may be added at random.
+    # @return [String]
+    # @example
+    #   FFaker::LoremFR.paragraph #=> "Entiers mésusèrent alors puissante mots coeur la des. Puissante paragraphe qu..."
     def paragraph(sentence_count = 3)
       sentences(sentence_count + rand(0..2)).join(' ')
     end
 
+    # An array of paragraphs.
+    #
+    # @param paragraph_count [Integer] Number of paragraphs.
+    # @return [Array<String>]
+    # @example
+    #   FFaker::LoremFR.paragraphs #=> ["Saoule une le orthodox...", "Très mais joue route n...", ...]
     def paragraphs(paragraph_count = 3)
       (1..paragraph_count).map { paragraph }
     end

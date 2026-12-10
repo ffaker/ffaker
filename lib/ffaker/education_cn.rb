@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates Chinese degrees, majors and school names.
   module EducationCN
     extend ModuleUtils
     extend self
@@ -10,14 +11,29 @@ module FFaker
     POSITION = %w[华南 华北 华东 华中 西南 西北 东北 东南 中国].freeze
     SCHOOL_UNI = %w[大学 学院].freeze
 
+    # A degree name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::EducationCN.degree #=> "哲学博士"
     def degree
       "#{fetch_sample(DEGREE_PREFIX)}#{fetch_sample(DEGREE_SUFFIX)}"
     end
 
+    # A field of study.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::EducationCN.major #=> "柬埔寨语"
     def major
       fetch_sample(MAJOR)
     end
 
+    # A region name used to build school names.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::EducationCN.location #=> "东北"
     def location
       case rand(0..2)
       when 0 then fetch_sample(PROVINCE)
@@ -26,6 +42,11 @@ module FFaker
       end
     end
 
+    # A school name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::EducationCN.school #=> "西北海洋学院铜川分校"
     def school
       case rand(0..2)
       when 0 then "#{location}#{fetch_sample(SCHOOL_TYPE)}#{fetch_sample(SCHOOL_UNI)}"

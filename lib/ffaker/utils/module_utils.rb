@@ -6,19 +6,44 @@ require_relative 'retry_utils'
 require_relative 'unique_utils'
 
 module FFaker
+  # Shared behaviour for every generator module.
+  #
+  # Generators `extend` this module, which gives them random sampling from
+  # {RandomUtils}, lazy loading of data-file constants, {#unique} and {#retry_until}.
   module ModuleUtils
     include RandomUtils
 
+    # Freezes an array and its elements. Data constants are built with it.
+    #
+    # @param arg [Array, #to_a] The values to wrap.
+    # @return [Array]
+    # @example
+    #   SIZES = k(%w[S M L])
+    # @see ArrayUtils.const_array
     def k(arg)
       FFaker::ArrayUtils.const_array(arg)
     end
 
+    # Loads an uppercase constant from the module's data file on first use.
+    #
+    # For example, FFaker::Name::LAST_NAMES is read from
+    # lib/ffaker/data/name/last_names, one value per line.
+    #
+    # @param const_name [Symbol] The missing constant.
+    # @return [Array<String>]
+    # @raise [NameError] if there is no data file for the constant.
     def const_missing(const_name)
       return super if const_name.match?(/[a-z]/) || autoload?(const_name) # Not a data-file constant.
 
       load_data_constant(const_name) || super
     end
 
+    # Converts a CamelCase name to snake_case, and :: to /.
+    #
+    # @param string [String] The name to convert.
+    # @return [String]
+    # @example
+    #   FFaker::Name.underscore('AddressCHDE') #=> "address_chde"
     def underscore(string)
       string.gsub('::', '/')
             .gsub(/([A-Z]+)([A-Z][a-z])/, '\1_\2')
@@ -27,6 +52,15 @@ module FFaker
             .downcase
     end
 
+    # A proxy that never returns the same value twice for the same method and arguments.
+    #
+    # @param max_retries [Integer] Attempts per call before giving up.
+    # @return [UniqueUtils]
+    # @example
+    #   FFaker::Name.unique.first_name #=> "Lisa"
+    #   FFaker::Name.unique.first_name #=> "Paul"
+    #   FFaker::UniqueUtils.clear # forget all previous results
+    # @see UniqueUtils
     def unique(max_retries = 10_000)
       FFaker::UniqueUtils.add_instance(self, max_retries)
     end

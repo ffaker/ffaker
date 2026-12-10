@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates Chilean identification numbers.
   module IdentificationESCL
     extend IdentificationES
     extend ModuleUtils

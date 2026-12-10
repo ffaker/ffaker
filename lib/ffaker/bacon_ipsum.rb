@@ -8,10 +8,21 @@ module FFaker
     extend ModuleUtils
     extend self
 
+    # A bacon-themed word.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::BaconIpsum.word #=> "swine"
     def word
       fetch_sample(BACON_WORDS)
     end
 
+    # An array of bacon-themed words.
+    #
+    # @param num [Integer] Number of words.
+    # @return [Array<String>]
+    # @example
+    #   FFaker::BaconIpsum.words #=> ["shoulder", "chuck", "prosciutto"]
     def words(num = 3)
       fetch_sample(BACON_WORDS, count: num)
     end

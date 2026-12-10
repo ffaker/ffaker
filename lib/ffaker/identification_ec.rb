@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates Ecuadorian identification numbers.
   module IdentificationEC
     extend ModuleUtils
     extend self

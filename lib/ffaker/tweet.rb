@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates tweet-like text with mentions and hashtags.
   module Tweet
     extend ModuleUtils
     extend self
@@ -20,16 +21,33 @@ module FFaker
       "#{reply}#{body(remaining)}#{suffix}"
     end
 
+    # A mention of a random user name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::Tweet.mention #=> "@melodie"
     def mention
       "@#{FFaker::Internet.user_name}"
     end
 
+    # Mentions separated by spaces.
+    #
+    # @param num [Integer] Number of mentions.
+    # @return [String]
+    # @example
+    #   FFaker::Tweet.mentions #=> "@kathey.quigley @leone_lebsack"
     def mentions(num = 2)
       mention_names = []
       num.times { mention_names << mention }
       mention_names.join(' ')
     end
 
+    # Tweet text made of Lorem sentences, cut to the given length and ending in a period.
+    #
+    # @param required_length [Integer] Target length, at least 20.
+    # @return [String]
+    # @example
+    #   FFaker::Tweet.body(60) #=> "Ullam in nihil fugit ea ab voluptas. Deleniti voluptate."
     def body(required_length = 140)
       required_length = [required_length, 20].max
       body = ''
@@ -42,6 +60,12 @@ module FFaker
       body.gsub(/\s\S*\#.*$/, '.')
     end
 
+    # Distinct hashtags separated by spaces.
+    #
+    # @param num_tags [Integer] Number of hashtags.
+    # @return [String]
+    # @example
+    #   FFaker::Tweet.tags #=> "#prince #me"
     def tags(num_tags = 2)
       fetch_sample(HASHTAG, count: num_tags).join(' ')
     end

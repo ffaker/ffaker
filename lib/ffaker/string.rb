@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates strings that match a regular expression.
   module String
     extend ModuleUtils
     extend self
@@ -16,6 +17,15 @@ module FFaker
     SPACES     = [' ', "\t"].freeze
     ESCAPEABLE_CHARS = ['\\', '/', '.', '(', ')', '[', ']', '{', '}'].freeze
 
+    # A string that matches a simple regular expression.
+    #
+    # Supports literal characters, \w, \d, \s, character sets such as [a-z],
+    # and the quantifiers `+`, `*` and `{n}`. Other characters are copied as is.
+    #
+    # @param exp [Regexp] The pattern.
+    # @return [String]
+    # @example
+    #   FFaker::String.from_regexp(/[A-Z]{3}-\d{4}/) #=> "KYZ-3880"
     def from_regexp(exp)
       result = +''
       @last_token = nil

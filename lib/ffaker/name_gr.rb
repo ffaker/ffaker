@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates Greek names.
   module NameGR
     extend ModuleUtils
     extend self
@@ -32,26 +33,56 @@ module FFaker
       end
     end
 
+    # A male first name followed by a last name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NameGR.male_full_name #=> "Θανάσης Σαμαράς"
     def male_full_name
       "#{male_first_name} #{male_last_name}"
     end
 
+    # A female first name followed by a last name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NameGR.female_full_name #=> "Ροζαλία Φιλιππίδη"
     def female_full_name
       "#{female_first_name} #{female_last_name}"
     end
 
+    # A male first name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NameGR.male_first_name #=> "Δημήτρης"
     def male_first_name
       fetch_sample(MALE_FIRST_NAMES)
     end
 
+    # A male form of a last name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NameGR.male_last_name #=> "Βαμβακάς"
     def male_last_name
       fetch_sample(MALE_LAST_NAMES)
     end
 
+    # A female first name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NameGR.female_first_name #=> "Βαρβάρα"
     def female_first_name
       fetch_sample(FEMALE_FIRST_NAMES)
     end
 
+    # A female form of a last name.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::NameGR.female_last_name #=> "Αβραμίδου"
     def female_last_name
       fetch_sample(FEMALE_LAST_NAMES)
     end

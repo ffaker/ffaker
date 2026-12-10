@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates imperial unit names and abbreviations.
   module UnitEnglish
     include FFaker::Unit
 
@@ -42,42 +43,92 @@ module FFaker
       { name: 'township', abbreviation: 'twp' }
     ].freeze
 
+    # An imperial unit of mass.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::UnitEnglish.mass_name #=> "ounces"
     def mass_name
       mass[:name]
     end
 
+    # The abbreviation of an imperial unit of mass.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::UnitEnglish.mass_abbr #=> "t"
     def mass_abbr
       mass[:abbreviation]
     end
 
+    # An imperial unit of length.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::UnitEnglish.length_name #=> "yard"
     def length_name
       length[:name]
     end
 
+    # The abbreviation of an imperial unit of length.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::UnitEnglish.length_abbr #=> "fur"
     def length_abbr
       length[:abbreviation]
     end
 
+    # An imperial unit of liquid volume.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::UnitEnglish.liquid_name #=> "fluid ounce"
     def liquid_name
       liquid[:name]
     end
 
+    # The abbreviation of an imperial unit of liquid volume.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::UnitEnglish.liquid_abbr #=> "fl oz"
     def liquid_abbr
       liquid[:abbreviation]
     end
 
+    # An imperial unit of volume.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::UnitEnglish.volume_name #=> "cubic inch"
     def volume_name
       volume[:name]
     end
 
+    # The abbreviation of an imperial unit of volume.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::UnitEnglish.volume_abbr #=> "CY"
     def volume_abbr
       volume[:abbreviation]
     end
 
+    # An imperial unit of area.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::UnitEnglish.area_name #=> "acre"
     def area_name
       area[:name]
     end
 
+    # The abbreviation of an imperial unit of area.
+    #
+    # @return [String]
+    # @example
+    #   FFaker::UnitEnglish.area_abbr #=> "twp"
     def area_abbr
       area[:abbreviation]
     end

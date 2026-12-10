@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 module FFaker
+  # Generates Russian phone numbers.
   module PhoneNumberRU
     extend ModuleUtils
     extend self
