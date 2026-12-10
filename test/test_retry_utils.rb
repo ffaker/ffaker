@@ -51,8 +51,29 @@ class TestRetryUtils < Test::Unit::TestCase
   end
 
   def test_retry_until_accepts_limit_keyword
-    result = FFaker::Name.retry_until(limit: 100) { |str| str.size > 2 }.first_name
-    assert_operator result.size, :>, 2
+    calls = 0
+    generator = Module.new do
+      extend FFaker::ModuleUtils
+
+      define_singleton_method(:test) { calls += 1 }
+    end
+
+    assert_raises FFaker::RetryUtils::RetryLimitExceeded do
+      generator.retry_until(limit: 3) { false }.test
+    end
+    assert_equal 3, calls
+  end
+
+  def test_retry_until_succeeds_on_last_allowed_attempt
+    calls = 0
+    generator = Module.new do
+      extend FFaker::ModuleUtils
+
+      define_singleton_method(:test) { calls += 1 }
+    end
+
+    assert_equal 3, generator.retry_until(limit: 3) { |v| v == 3 }.test
+    assert_equal 3, calls
   end
 
   def test_respond_to_delegates_to_generator
