@@ -8,7 +8,7 @@ module FFaker
     extend self
 
     def a(word_count = 2)
-      "<a href=\"##{word}\" title=\"#{words(word_count).capitalize!}\">#{words(word_count).capitalize!}</a>"
+      "<a href=\"##{word}\" title=\"#{words(word_count).capitalize}\">#{words(word_count).capitalize}</a>"
     end
 
     def p(count = 3, options = {})
@@ -58,7 +58,7 @@ module FFaker
         content_tag_for(:h2, words(2).capitalize),
         list_tag_for(:ol, rand(0..3)) { paragraph(1) },
         content_tag_for(:blockquote, content_tag_for(:p, paragraphs(3))),
-        content_tag_for(:h3, words(2).capitalize!),
+        content_tag_for(:h3, words(2).capitalize),
         list_tag_for(:ul, rand(0..3)) { paragraph(1) },
         content_tag_for(:pre, content_tag_for(:code, code_snippet))
       ].join
@@ -67,7 +67,7 @@ module FFaker
     def fancy_string(count = 3, include_breaks = false)
       sep = include_breaks ? '<br>' : ' '
       a = k([
-        content_tag_for(:strong, words(2).capitalize!),
+        content_tag_for(:strong, words(2).capitalize),
         content_tag_for(:em, paragraph),
         content_tag_for(:mark, paragraph),
         *%i[del ins sub sup code small].map { |tag| content_tag_for(tag, words(2)) },
@@ -87,11 +87,11 @@ module FFaker
     end
 
     def repeat(count, &)
-      Array.new(count, &).join
+      Array.new([count, 0].max, &).join
     end
 
     def definition
-      content_tag_for(:dt, words(1).capitalize!) + content_tag_for(:dd, paragraph(2))
+      content_tag_for(:dt, words(1).capitalize) + content_tag_for(:dd, paragraph(2))
     end
 
     def table_row
