@@ -24,23 +24,29 @@ module FFaker
     end
 
     def home_work_phone_number
-      FFaker.numerify "#{COUNTRY_PREFIX.sample}#{AREA_PREFIX.sample}#{PHONE_NUMBER.sample}"
+      build_number(AREA_PREFIX)
     end
 
     def mobile_phone_number
-      FFaker.numerify "#{COUNTRY_PREFIX.sample}#{MOBILE_PREFIX.sample}#{PHONE_NUMBER.sample}"
+      build_number(MOBILE_PREFIX)
     end
 
     def free_phone_number
-      FFaker.numerify "#{COUNTRY_PREFIX.sample}#{FREE_PHONE_PREFIX.sample}#{PHONE_NUMBER.sample}"
+      build_number(FREE_PHONE_PREFIX)
     end
 
     def shared_cost_phone_number
-      FFaker.numerify "#{COUNTRY_PREFIX.sample}#{SHARED_COST_PREFIX.sample}#{PHONE_NUMBER.sample}"
+      build_number(SHARED_COST_PREFIX)
     end
 
     def premium_rate_phone_number
-      FFaker.numerify "#{COUNTRY_PREFIX.sample}#{PREMIUM_RATE_PREFIX.sample}#{PHONE_NUMBER.sample}"
+      build_number(PREMIUM_RATE_PREFIX)
+    end
+
+    private
+
+    def build_number(prefixes)
+      FFaker.numerify "#{fetch_sample(COUNTRY_PREFIX)}#{fetch_sample(prefixes)}#{fetch_sample(PHONE_NUMBER)}"
     end
   end
 end
