@@ -254,7 +254,7 @@
 | `street_name` | Tatyana Parkway, Tabitha Crossing, Chun Park |
 | `street_suffix` | Stream, Greens, Extension |
 | `suburb` | Newcastle, O'Connor, Canberra |
-| `time_zone` | Australia/Hobart, Australia/Melbourne, Australia/Adelaide |
+| `time_zone` | Australia/Perth, Australia/Sydney, Australia/Brisbane |
 | `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
 | `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
@@ -1507,7 +1507,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `file` | #&lt;File:0x00007ae20e487978&gt;, #&lt;File:0x00007ae20e4f9cf8&gt;, #&lt;File:0x00007ae20e54c228&gt; |
+| `file` | #&lt;File:0x000073cb14f15948&gt;, #&lt;File:0x000073cb14f4ea68&gt;, #&lt;File:0x000073cb14f47858&gt; |
 | `url` | https://dummyimage.com/300x300/7feaa8/2a4568.png?text=, https://dummyimage.com/300x300/677085/7d5d48.png?text=, https://dummyimage.com/300x300/773320/907eba.png?text= |
 
 ## FFaker::Internet
@@ -1839,15 +1839,15 @@
 | `first_name` | Elza, Willow, Annamaria |
 | `first_name_female` | Lucienne, Ulrike, Shara |
 | `first_name_male` | Greg, Brice, Genaro |
-| `html_safe_last_name` | Fadel, Lueilwitz, Larkin |
-| `html_safe_name` | Tracey Corwin, Tien Durgan, Aurea Dicki |
-| `last_name` | Beer, Schamberger, Purdy |
-| `male_name_with_prefix` | Mr. Kelly Mraz, Mr. Herman Little, Mr. Clarence Medhurst |
-| `male_name_with_prefix_suffix` | Mr. Harley DuBuque DVM, Mr. Chet Nikolaus Jr., Mr. Melvin Marks MD |
-| `male_name_with_suffix` | Aron Leuschke DDS, Carl Purdy DDS, Shannon Bruen II |
+| `html_safe_last_name` | Keebler, Zboncak, Haley |
+| `html_safe_name` | Aurea Beer, Willodean Purdy, Faith Hackett |
+| `last_name` | Mraz, Kulas, Abernathy |
+| `male_name_with_prefix` | Mr. Clarence Medhurst, Mr. Harley DuBuque, Mr. Lyle Huel |
+| `male_name_with_prefix_suffix` | Mr. Milton Bartoletti Jr., Mr. Melvin Marks MD, Mr. Aron Leuschke DDS |
+| `male_name_with_suffix` | Carl Purdy DDS, Shannon Bruen II, Lucien Marvin PhD |
 | `male_prefix` | Mr. |
-| `name` | Mirella Marvin, Shayne Jerde, Kendall Schimmel |
-| `name_with_prefix` | Miss. Patrica Runte, Miss. Claudie Donnelly, Mrs. Irene Lockman |
+| `name` | Shayne Jerde, Kendall Schimmel, Daren Wisoky |
+| `name_with_prefix` | Mr. Sterling Orn, Miss. Matilde Barton, Mrs. Lissette Mohr |
 | `name_with_prefix_suffix` | Mr. Brenton Legros III, Miss. Carrol Stracke V, Mr. Jerold Huel V |
 | `name_with_suffix` | Leonard Thiel PhD, Leif Ritchie I, Chung Halvorson IV |
 | `other_prefix` | Dr., Ms. |
@@ -1901,85 +1901,85 @@
 | `first_name` | Marcela, Oldřich, Jaromír |
 | `first_name_female` | Piper, Georgeann, Temple |
 | `first_name_male` | John, Ruben, Rory |
-| `html_safe_last_name` | Hoeger, Ferry, Schmidt |
-| `html_safe_name` | Lubomír Koepp, Markéta Feest, Miroslava Moen |
-| `last_name` | Fišerová, Bauer, Bendová |
-| `male_name_with_prefix` | Mr. Leonel Doležel, Mr. Virgil Bartoňová, Mr. Micah Bláha |
-| `male_name_with_prefix_suffix` | Mr. Robby Burdová DSc., Mr. Herb Beneš Th.D., Mr. Dalton Dvořák DSc. |
-| `male_name_with_suffix` | Omar Brož DSc., Aurelio Beránková Ph.D., Damion Doležalová DSc. |
+| `html_safe_last_name` | Daugherty, Morissette, Gulgowski |
+| `html_safe_name` | Kamil Dooley, Lenka Lueilwitz, Eva Johnston |
+| `last_name` | Doležel, Bartoňová, Adamcová |
+| `male_name_with_prefix` | Mr. Tristan Burdová, Mr. Robby Burdová, Mr. Frank Dohnalová |
+| `male_name_with_prefix_suffix` | Mr. Herb Beneš Th.D., Mr. Dalton Dvořák DSc., Mr. Omar Brož DSc. |
+| `male_name_with_suffix` | Aurelio Beránková Ph.D., Damion Doležalová DSc., Dewitt Bednář Th.D. |
 | `male_prefix` | Mr. |
-| `name` | Mr. Marcel Beran Th.D., Kateřina Bendová, Petr Červený |
-| `name_with_prefix` | Mrs. Trista Burda, Mr. Carl Bauer, Mr. Harley Dostálová |
-| `name_with_prefix_suffix` | Miss. Emmy Černý DSc., Mr. Charley Beneš DSc., Mr. Louis Červenka Ph.D. |
-| `name_with_suffix` | Leisa Doležel Th.D., Flora Dufková Th.D., Stefani Doležel Ph.D. |
-| `other_prefix` | Ms., Dr. |
-| `prefix` | Ms., Dr., Mr. |
-| `pronouns` | He/Him, She/Her, Xe/Xem |
-| `suffix` | DSc., Th.D., Ph.D. |
-| `with_same_sex` | ‼️ LocalJumpError: no block given (yield) |
+| `name` | Kateřina Bendová, Petr Červený, Mrs. Filip Filip Ph.D. |
+| `name_with_prefix` | Mr. Carl Bauer, Mr. Harley Dostálová, Mr. Derek Bárta |
+| `name_with_prefix_suffix` | Mr. Charley Beneš DSc., Mr. Louis Červenka Ph.D., Mr. Oswaldo Dvořáčková DSc. |
+| `name_with_suffix` | Curtis Daněk DSc., Wynell Berková Th.D., Stanley Dušek Th.D. |
+| `other_prefix` | Dr., Ms. |
+| `prefix` | Ms., Miss., Mr. |
+| `pronouns` | He/Him, Zie/Zim, Xe/Xem |
+| `suffix` | DSc., Ph.D., Th.D. |
+| `with_same_sex` { ... } |  |
 
 ## FFaker::NameDA
 
 | Method | Example |
 | ------ | ------- |
-| `any_name` | Irma Feil Moen, Winnie Yundt Kling, Agnes Kautzer Schulist |
-| `female_name` | Solveig Nader, Josefine Hermann Wiegand, Prof. Astrid Gislason |
-| `female_name_with_prefix` | Miss. Dara Fisher, Mrs. Jonelle Wilkinson, Miss. Tonja Yost |
-| `female_name_with_prefix_suffix` | Mrs. Krysta Denesik DVM, Mrs. Azucena Greenfelder I, Mrs. Nilda Purdy II |
-| `female_name_with_suffix` | Rosaria Breitenberg Sr., Joellen Beer II, Tawanna Fadel IV |
-| `female_prefix` | Miss., Mrs. |
-| `first_name` | Diana, Linda, Rita |
-| `first_name_female` | Gracie, Meggan, Kimberli |
-| `first_name_male` | Billy, Donovan, Glenn |
-| `html_safe_last_name` | Volkman, Mraz, Heller |
-| `html_safe_name` | Louis Sauer, Clara Daugherty, Krista Brekke |
-| `last_name` | Spinka, Nikolaus, Runolfsson |
-| `male_name` | Sven Cormier, Egon Ruecker, André Hettinger Koepp |
-| `male_name_with_prefix` | Mr. Wallace Ankunding, Mr. Billie Murphy, Mr. Dave Ritchie |
-| `male_name_with_prefix_suffix` | Mr. Lawerence Gerhold V, Mr. Gerald Dare III, Mr. Roy Grady I |
-| `male_name_with_suffix` | Leonardo Moen II, Rupert Langworth I, Robby Mills III |
+| `any_name` | Theodora Kautzer, Solveig Nader, Julius Hermann Wiegand |
+| `female_name` | Prof. Astrid Gislason, Anne-Mette Fisher, Kristiane Wilkinson |
+| `female_name_with_prefix` | Miss. Tonja Yost, Mrs. Krysta Denesik, Mrs. Fae Ortiz |
+| `female_name_with_prefix_suffix` | Mrs. Suellen Daniel V, Mrs. Karisa Dare III, Mrs. Fallon White V |
+| `female_name_with_suffix` | Ivelisse Kilback II, Maxine Swift IV, Hattie Hessel Sr. |
+| `female_prefix` | Mrs., Miss. |
+| `first_name` | Birthe, Rita, Ina |
+| `first_name_female` | Kimberli, Laurene, Ruthanne |
+| `first_name_male` | Donovan, Glenn, Elbert |
+| `html_safe_last_name` | Hirthe, Yost, Casper |
+| `html_safe_name` | Krista Spinka, Sven Stiedemann, Egon Friesen |
+| `last_name` | Ruecker, Ondricka, Bartoletti |
+| `male_name` | Johan Koepp, Klaus Ankunding, Heine Rice Marks |
+| `male_name_with_prefix` | Mr. Lawerence Gerhold, Mr. Zackary Friesen, Mr. Gerald Dare |
+| `male_name_with_prefix_suffix` | Mr. Jamie Baumbach DVM, Mr. Britt Durgan V, Mr. Deon McCullough III |
+| `male_name_with_suffix` | Robby Mills III, Reginald Eichmann PhD, Devin Zieme III |
 | `male_prefix` | Mr. |
-| `name` | Harry Spinka Mosciski, Erling Wilkinson, Prof. Anker Hoppe |
-| `name_with_prefix` | Mr. Bo Miller, Miss. Anamaria Graham, Miss. Marlo Mills |
-| `name_with_prefix_suffix` | Mr. Alfonso Ratke II, Mrs. Sarah Zboncak DDS, Miss. Margarita Considine Jr. |
-| `name_with_suffix` | Son Weimann Jr., Ernest Marquardt Sr., Fidel O'Keefe V |
+| `name` | Prof. Anker Hoppe, Winnie Padberg, Thi Blanda |
+| `name_with_prefix` | Miss. Jeanna Crooks, Mr. Elisha Mosciski, Mr. Alfonso Ratke |
+| `name_with_prefix_suffix` | Miss. Sarah Zboncak DDS, Miss. Margarita Considine Jr., Mr. Son Weimann Jr. |
+| `name_with_suffix` | Ernest Marquardt Sr., Fidel O'Keefe V, Kristofer Strosin I |
 | `other_prefix` | Dr., Ms. |
-| `prefix` | Hr., Prof., Dr. |
-| `pronouns` | She/Her, Xe/Xer, Zie/Zim |
-| `suffix` | III, IV, DDS |
+| `prefix` | Fr., Dr., Prof. |
+| `pronouns` | Xe/Xem, Xe/Xer, He/Him |
+| `suffix` | DDS, III, Jr. |
 
 ## FFaker::NameDE
 
 | Method | Example |
 | ------ | ------- |
-| `female_name_with_prefix` | Miss. Jenny O'Conner, Mrs. Fiona Greenfelder, Miss. Tilda Klocko |
-| `female_name_with_prefix_suffix` | Mrs. Manda Goldner I, Mrs. Erlinda Weber IV, Miss. Lynna Kessler II |
-| `female_name_with_suffix` | Alexa Oga DDS, Elsa Reichert Jr., Buena Lang MD |
-| `female_prefix` | Miss., Mrs. |
-| `first_name` | Edwina, Usha, Giuseppina |
-| `first_name_female` | Gema, Eveline, Ashley |
-| `first_name_male` | Lucien, Junior, Edward |
-| `html_safe_last_name` | Sporer, Rowe, Runte |
-| `html_safe_name` | Joesph Eichmann, Clint Schaden, Nedra Fay |
-| `last_name` | Nicolas, Kshlerin, Crist |
-| `male_name_with_prefix` | Mr. Jefferey Windler, Mr. Charles Murphy, Mr. Saul Gulgowski |
-| `male_name_with_prefix_suffix` | Mr. Shawn Russel PhD, Mr. Jospeh Keebler II, Mr. Josh Stark I |
-| `male_name_with_suffix` | Ned Wisoky V, Werner Langosh PhD, Jose Buckridge Sr. |
+| `female_name_with_prefix` | Miss. Nelida Kuvalis, Mrs. Coralie Hauck, Mrs. Gwyn Weissnat |
+| `female_name_with_prefix_suffix` | Miss. Alexis Larkin IV, Miss. Lynna Kessler II, Mrs. Awilda Windler V |
+| `female_name_with_suffix` | Porsha Wisozk Sr., An Goldner III, Estella Monahan Jr. |
+| `female_prefix` | Mrs., Miss. |
+| `first_name` | Ashley, Leif, Shara |
+| `first_name_female` | Sherly, Tonette, Lucinda |
+| `first_name_male` | Jamar, Carlos, Morgan |
+| `html_safe_last_name` | Nicolas, Kshlerin, Crist |
+| `html_safe_name` | Isis Cummerata, Leonarda Murphy, Dreama Gulgowski |
+| `last_name` | Anderson, Russel, Stroman |
+| `male_name_with_prefix` | Mr. Jospeh Keebler, Mr. Josh Stark, Mr. Tommie Predovic |
+| `male_name_with_prefix_suffix` | Mr. Roland Miller V, Mr. Werner Langosh PhD, Mr. Jose Buckridge Sr. |
+| `male_name_with_suffix` | Napoleon Romaguera DDS, Harry McKenzie I, Clifford Bashirian MD |
 | `male_prefix` | Mr. |
-| `name` | Faustino Windler, Elane Corkery, Daron Bashirian |
-| `name_with_prefix` | Miss. Wendy Hagenes, Mr. Derek Leuschke, Miss. Clara Watsica |
-| `name_with_prefix_suffix` | Miss. Nora Dibbert II, Mrs. Luvenia Cronin IV, Mrs. Lorean Howell PhD |
-| `name_with_suffix` | Neal Satterfield V, Greg Schmidt DDS, Federico Kuhic DVM |
-| `other_prefix` | Dr., Ms. |
-| `prefix` | Herr, Frau, Prof. |
-| `pronouns` | She/Her, They/Them, Xe/Xer |
-| `suffix` | IV, DVM, Sr. |
+| `name` | Rosanne Breitenberg, Ione Conroy, Clara Watsica |
+| `name_with_prefix` | Mrs. Brittanie Wunsch, Mr. Emery Murray, Mr. Asa Anderson |
+| `name_with_prefix_suffix` | Mr. Brain Moen DDS, Mr. Markus Considine PhD, Mr. Odis Prohaska MD |
+| `name_with_suffix` | Taylor Bartell DVM, Adolfo Lesch III, Edwin Brekke IV |
+| `other_prefix` | Ms., Dr. |
+| `prefix` | Prof., Dr., Frau |
+| `pronouns` | Xe/Xer, Zie/Zim, They/Them |
+| `suffix` | Sr., IV, MD |
 
 ## FFaker::NameES
 
 | Method | Example |
 | ------ | ------- |
-| `female_name_with_prefix` | Dra. Carmen Torres Gil, D.ª Silvia Bernal Zamora, Dra. María Magdalena Moya Vega |
+| `female_name_with_prefix` | D.ª Paula Gil Castro, Dra. Vicenta Zamora Segura, Dra. Gloria Vega Heredia |
 | `female_prefix` | Dra., D.ª |
 | `first_name` | Estefanía, Alejandra, Almudena |
 | `first_name_female` | María Josefa, Ascensión, Ramona |
@@ -2105,18 +2105,18 @@
 | `full_name` | Elia Adelina Tremblay Roob, Verónica Jacobson Swift, Angélica Wisozk Adams |
 | `full_name_no_prefix` | Ignacio Sebastián Gleason Mohr, Viviana Hand Rath, Belén Pouros Franecki |
 | `full_name_prefix` | C. Darío Crist Klein, Sra. Nayeli Feeney Veum, Sra. Irma Willms Waters |
-| `html_safe_last_name` | Oga, Stehr, Haley |
-| `html_safe_name` | Flor Gerlach, Tomás Leffler, Nicolás Hilpert |
-| `last_name` | Harvey, Keeling, Hettinger |
-| `male_name` | Gustavo, Victoriano, Marco |
-| `male_name_with_prefix` | Sr. Abe Farrell, C. Haywood Langosh, Sr. Harry Murray |
-| `male_name_with_prefix_suffix` | C. Jacques Williamson IV, C. Jerrell Quigley IV, C. Everett Gerlach PhD |
-| `male_name_with_suffix` | Son Kub V, Carey Spencer II, Mitch Rohan IV |
-| `male_prefix` | Sr., C. |
-| `middle_name` | Brenda, Fidel, Norma |
-| `name` | Tamara, Zaira, Cinthia |
-| `name_with_prefix` | Sra. Alecia Hamill, C. Olinda Heathcote, Sr. Hipolito Langworth |
-| `name_with_prefix_suffix` | C. Augustine Runolfsdottir Sr., Sr. Joesph Dare V, C. Porter Jerde DDS |
+| `html_safe_last_name` | Rath, Buckridge, Yundt |
+| `html_safe_name` | Sara Hermann, Orlando Keeling, Juan Rempel |
+| `last_name` | Bartell, Kuvalis, Bogan |
+| `male_name` | Marco, Giovani, Rafael |
+| `male_name_with_prefix` | Sr. Blake Rath, Sr. David Murray, C. Jacques Williamson |
+| `male_name_with_prefix_suffix` | C. Darell Dietrich IV, C. Everett Gerlach PhD, C. Son Kub V |
+| `male_name_with_suffix` | Carey Spencer II, Mitch Rohan IV, Collin Rath DVM |
+| `male_prefix` | C., Sr. |
+| `middle_name` | Alejandra, Celia, Zaira |
+| `name` | Cinthia, Elvis, Bertha |
+| `name_with_prefix` | C. Clement Stroman, Sr. Mervin Ankunding, Srita. Ethelyn Haley |
+| `name_with_prefix_suffix` | C. Albert McCullough MD, C. Joesph Dare V, C. Porter Jerde DDS |
 | `name_with_suffix` | Michel Christiansen I, Theron Kuvalis DVM, Nathanial Bruen MD |
 | `other_prefix` | Dr., Ms. |
 | `paternal_last_names` | Mohr Swaniawski, Kautzer Hackett, Lueilwitz Heller |
@@ -2135,15 +2135,15 @@
 | `first_name` | Sergio, Yaeko, Elenor |
 | `first_name_female` | Kimberlee, Beula, Natacha |
 | `first_name_male` | Claudio, Kelvin, Cary |
-| `html_safe_last_name` | Greenfelder, Hayes, Blanda |
-| `html_safe_name` | Rod Jonathan Hodkiewicz, Nakisha Johns, Darell Padberg |
-| `last_name` | O'Conner, Quigley, Rogahn |
-| `male_name_with_prefix` | Mr. Spencer Parisian, Mr. Earl O'Conner, Mr. Dallas Batz |
-| `male_name_with_prefix_suffix` | Mr. Clarence Boyer III, Mr. Zack Armstrong I, Mr. Raymon Kertzmann Sr. |
-| `male_name_with_suffix` | Enoch Wilderman DDS, Chance Lang Sr., Alonso King III |
+| `html_safe_last_name` | Tromp, Sporer, White |
+| `html_safe_name` | Ferdinand Kessler, Darell Quigley, Edra Parisian |
+| `last_name` | Reichert, Purdy, O'Conner |
+| `male_name_with_prefix` | Mr. Dallas Batz, Mr. Clarence Boyer, Mr. Kurtis Runte |
+| `male_name_with_prefix_suffix` | Mr. Zack Armstrong I, Mr. Raymon Kertzmann Sr., Mr. Enoch Wilderman DDS |
+| `male_name_with_suffix` | Chance Lang Sr., Alonso King III, Andres Ritchie V |
 | `male_prefix` | Mr. |
-| `name` | Eddy Emard, Eve Stroman, Sherry Ward |
-| `name_with_prefix` | Miss. Mora Kihn, Mr. Ricky Hoeger, Mrs. Shena Kunde |
+| `name` | Francesca Watsica, Britt Langosh, Lavette Jonie Shields |
+| `name_with_prefix` | Mrs. Patrice Littel, Mr. Ricky Hoeger, Mrs. Shena Kunde |
 | `name_with_prefix_suffix` | Mrs. Letitia Lockman II, Mr. Carroll Stokes DDS, Miss. Drusilla Paucek IV |
 | `name_with_suffix` | Dante Predovic Sr., Ervin Mosciski I, Noella Simonis V |
 | `other_prefix` | Dr., Ms. |
@@ -2162,38 +2162,38 @@
 | `first_name` | Moshe, Mckinley, Chanell |
 | `first_name_female` | Francina, Hortensia, Guillermina |
 | `first_name_male` | Daron, Trenton, Adam |
-| `html_safe_last_name` | Robel, Stoltenberg, Renner |
-| `html_safe_name` | Logan Lesch, Jess Blick, Shyla McDermott |
-| `last_name` | Bailey, Raynor, Tillman |
-| `male_name_with_prefix` | Mr. Jamey-Ty Blanda, Mr. Eliseo Haley, Mr. Merle Sanford |
-| `male_name_with_prefix_suffix` | Mr. Bud Hills III, Mr. Bryan-Scottie Gulgowski IV, Mr. Benny Becker DDS |
-| `male_name_with_suffix` | Rogelio Berge PhD, Lowell Reynolds PhD, Elmer Lind Sr. |
+| `html_safe_last_name` | Adams, Morar, Dicki |
+| `html_safe_name` | Rosario Doyle, Shyla Bailey, Margarette Schaden |
+| `last_name` | Hartmann, Prohaska, Cassin |
+| `male_name_with_prefix` | Mr. Archie Rosenbaum, Mr. Merle Sanford, Mr. Bud Hills |
+| `male_name_with_prefix_suffix` | Mr. Bryan Gulgowski IV, Mr. Benny Becker DDS, Mr. Rogelio Berge PhD |
+| `male_name_with_suffix` | Lowell Reynolds PhD, Elmer Lind Sr., Omer Christiansen Jr. |
 | `male_prefix` | Mr. |
-| `name` | Omer Christiansen, Dr. Kennith Welch, Palmer Hansen |
-| `name_with_prefix` | Mr. Mathew Funk, Mrs. Farah Balistreri, Mr. Adalberto Rempel |
-| `name_with_prefix_suffix` | Mr. Roosevelt Kassulke Sr., Mr. Kelly Gerlach PhD, Mr. Ezekiel Herzog Sr. |
-| `name_with_suffix` | Ambrose-Sebastian Hickle II, Tommy Sipes II, Zana Ondricka Sr. |
+| `name` | Kennith Welch, Palmer Hansen, Melania Graham |
+| `name_with_prefix` | Mr. Daren Thiel, Mrs. Joan Feest, Mrs. Maia Walsh |
+| `name_with_prefix_suffix` | Miss. Marquita Dooley III, Mrs. Han Rogahn I, Mrs. Tobie Mayert Sr. |
+| `name_with_suffix` | Pok-Angelina Greenholt II, Monty Schulist II, Dion Dach MD |
 | `other_prefix` | Dr., Ms. |
-| `prefix` | Drs., Prof., Ing. |
-| `pronouns` | Xe/Xem, They/Them, Zie/Zim |
-| `suffix` | III, PhD, DDS |
+| `prefix` | Ir., Prof., Ing. |
+| `pronouns` | Zie/Zim, Xe/Xem, She/Her |
+| `suffix` | III, DDS, II |
 
 ## FFaker::NamePH
 
 | Method | Example |
 | ------ | ------- |
-| `female_name_with_prefix` | Mrs. Deb Dagalag, Mrs. Idalia Tanhehco, Mrs. Gina Murro |
-| `female_name_with_prefix_suffix` | Mrs. Hattie Lazaro IV, Miss. Penelope Hojas Sr., Miss. Barbar Manzano PhD |
-| `female_name_with_suffix` | Elin Dahilang Sr., Dominque Tubongbanua III, Cecily Abracosa II |
+| `female_name_with_prefix` | Mrs. Idalia Tanhehco, Mrs. Gina Murro, Mrs. Hattie Lazaro |
+| `female_name_with_prefix_suffix` | Miss. Jayna Maitimg III, Miss. Vickie Paz V, Miss. Susanna Tala PhD |
+| `female_name_with_suffix` | Vi Belleza Jr., Marian de la Paz II, Blossom Labasang IV |
 | `female_prefix` | Miss., Mrs. |
-| `first_name` | Bibi, Jesse, Billie |
-| `first_name_female` | Merissa, Leia, Dagny |
-| `first_name_male` | Guadalupe, Jeffry, Devon |
-| `html_safe_last_name` | Spinka, Ferry, Stiedemann |
-| `html_safe_name` | Colton Rolfson, Lida McCullough, Harriet Runte |
-| `last_name` | Dantes, Vicente, Ancheta |
-| `male_name_with_prefix` | Mr. Coleman Eusebio, Mr. Coy Kanaway, Mr. Luis Salvador |
-| `male_name_with_prefix_suffix` | Mr. Otha Tubog V, Mr. Granville Manansala DDS, Mr. Odis Magpantayg Sr. |
+| `first_name` | Tracey, Edmond, Bibi |
+| `first_name_female` | Cassie, Tamesha, Jodee |
+| `first_name_male` | Antione, Kip, Carl |
+| `html_safe_last_name` | Morar, Treutel, Littel |
+| `html_safe_name` | Ian Daniel, Shandra Mraz, Colton Koelpin |
+| `last_name` | Cruz, africa, Camat |
+| `male_name_with_prefix` | Mr. Don Dacudao, Mr. Coleman Eusebio, Mr. Coy Kanaway |
+| `male_name_with_prefix_suffix` | Mr. Luis Salvador DDS, Mr. Rigoberto Canencia Sr., Mr. Odis Magpantayg Sr. |
 | `male_name_with_suffix` | Armando Torrealba PhD, Hugh Amurao II, Christoper Butil Sr. |
 | `male_prefix` | Mr. |
 | `name` | Randi Naval, Mrs. Donovan Paragili, Mr. Alene Monteverde |
@@ -2254,112 +2254,112 @@
 | `first_name` | Rick, Antonina, Damian |
 | `first_name_female` | Tracey, Monserrate, Alla |
 | `first_name_male` | Gino, Freddie, Earl |
-| `html_safe_last_name` | Cassin, Gislason, Feest |
-| `html_safe_name` | Rudolf Gilbert Carroll, Sid Kuhn, Gabriella Bashirian |
-| `last_name` | Hoppe, Bernier, Pfannerstill |
-| `male_name_with_prefix` | Mr. Faustino Pouros, Mr. Ernest Ziemann, Mr. Terry Yundt |
-| `male_name_with_prefix_suffix` | Mr. Royal Koch MD, Mr. Lance Crona II, Mr. Damien Abbott IV |
-| `male_name_with_suffix` | Antonio McCullough DVM, Dewitt Cormier MD, Maynard Reichert V |
+| `html_safe_last_name` | Streich, Kunde, Gaylord |
+| `html_safe_name` | Calista Clarice Balistreri, Gabriella Hoppe, Barb Stoltenberg |
+| `last_name` | Pouros, Senger, Ziemann |
+| `male_name_with_prefix` | Mr. Terry Yundt, Mr. Royal Koch, Mr. Lance Crona |
+| `male_name_with_prefix_suffix` | Mr. Carmine Muller DVM, Mr. Damien Abbott IV, Mr. Antonio McCullough DVM |
+| `male_name_with_suffix` | Dewitt Cormier MD, Maynard Reichert V, Rodrigo Mosciski DDS |
 | `male_prefix` | Mr. |
-| `name` | Marc Kling, Andrea Elliott Collins, Pasty Feil |
-| `name_with_prefix` | Miss. Malvina Stanton, Miss. Keshia Mann, Miss. Cathy Willms |
-| `name_with_prefix_suffix` | Miss. Maryanne Hermann Jr., Mr. Jamel Paucek PhD, Mr. Andrew Hand DVM |
-| `name_with_suffix` | Larue Kub DVM, Rickie Jaskolski DDS, Debbi Runolfsdottir III |
-| `other_prefix` | Dr., Ms. |
+| `name` | Andrea Elliott Collins, Pasty Feil, Pedro Maxwell West |
+| `name_with_prefix` | Miss. Lorine Hartmann, Mr. Alphonso Kshlerin, Mrs. Tisha Gusikowski |
+| `name_with_prefix_suffix` | Mr. Jamel Paucek PhD, Mr. Andrew Hand DVM, Mrs. Felisha Roberts IV |
+| `name_with_suffix` | Rickie Jaskolski DDS, Debbi Runolfsdottir III, Neville Leannon II |
+| `other_prefix` | Ms., Dr. |
 | `prefix` | Prof., Dr. |
-| `pronouns` | Xe/Xer, They/Them, Xe/Xem |
-| `suffix` | Jr., DDS, Sr. |
+| `pronouns` | She/Her, Xe/Xer, He/Him |
+| `suffix` | DVM, DDS, Sr. |
 
 ## FFaker::NameSN
 
 | Method | Example |
 | ------ | ------- |
-| `first_name_female` | Adji, Ama, Ata |
-| `first_name_male` | Alfa, Talla, Almamy |
-| `last_name` | Nder, Doucouré, Bathily |
-| `name_female` | Kiné Sylva, Niali Gakou, Bintou Sarr |
-| `name_male` | mame Bilal Kane, Mamour Diao, Hamidou Dramé |
-| `name_sn` | Ablaye Diatta, Farmata Preira, ndeye Ningou Ndiaye |
-| `prefix_female` | mame, adjaratou, ndeye |
-| `prefix_male` | eladji, pape, serigne |
+| `first_name_female` | Aminata, Amy, Sadio |
+| `first_name_male` | Hady, Woury, Tidjane |
+| `last_name` | Diakhoumpa, Diandy, Gakou |
+| `name_female` | Bintou Sarr, mame Coumboye Kane, Sadio Diakho |
+| `name_male` | Hamidou Dramé, Adama Soumaré, Babacar Mancabou |
+| `name_sn` | Ningou Ndiaye, Tijane Ehemba, Guignane Sougou |
+| `prefix_female` | ndeye, adjaratou, mame |
+| `prefix_male` | eladji, serigne, mame |
 
 ## FFaker::NameTH
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | ธีรศักดิ์, สมบูรณ์ , สุประภา |
-| `last_name` | สโตเกอร์, วอชิงตัน, บราวน์ |
-| `name` | พัชรพร วอชิงตัน, วรรณ บุตโต, อาณัติ เก่งงาน |
-| `nick_name` | ฟ้าใส, ปุ๋ย  , หนึ่ง  |
+| `first_name` | วรรณ, อาณัติ, นิตยา |
+| `last_name` | พิศาลบุตร, พันธุเมธา, สมิท |
+| `name` | ประสิทธิ  พันธุเมธา, สุดใจ หงสกุล, นิตยา เคนเนะดิ  |
+| `nick_name` | เอก , เนียร, เอ๋ |
 
 ## FFaker::NameTHEN
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | Apasra, Khiew Wan, Asnee |
-| `last_name` | Meesang, Rojjanasukchai, Puntasrima |
-| `name` | Chatrasuda Leelapun, Chaisai Wattanasin, Kla Leelapun |
-| `nick_name` | Nok, Tao, Lek |
+| `first_name` | Asnee, Phailin, Winai |
+| `last_name` | Suttirat, Shinawatra, Kraiputra |
+| `name` | Lawan Kunakorn, Vanida Puntasrima, Tukata Suttirat |
+| `nick_name` | Nin, Faa, Nui |
 
 ## FFaker::NameTW
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | 思妤, 柏宇, 柏翰 |
-| `last_name` | 鄭, 白, 藍 |
-| `name` | 徐子晴, 曾品妤, 洪志明 |
+| `first_name` | 思妤, 淑惠, 品妍 |
+| `last_name` | 孫, 湯, 邱 |
+| `name` | 余淑芬, 潘品睿, 許子晴 |
 
 ## FFaker::NameUA
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | Ладомир, Павліна, Вікторія |
-| `first_name_female` | Алла, Борислава, Богдана |
-| `first_name_male` | Ростислав, Мирослав, Добромисл |
-| `last_name` | Поліщук, Бутько, Лучко |
-| `last_name_female` | Горбач, Пагутяк, Малкович |
-| `last_name_male` | Притула, Тиндарей, Бачей |
-| `middle_name_female` | Анастасівна, Романівна, Родіонівна |
-| `middle_name_male` | Русланович, Юхимович, Костянтинович |
-| `name` | Ладислав Орестович, Артемія Юрійович, Зборислав |
+| `first_name` | Федора, Добринка, Азарій |
+| `first_name_female` | Лада, Ярина, Огняна |
+| `first_name_male` | Ладислав, Боримир, Братимир |
+| `last_name` | Могилевська, Шестак, Калач |
+| `last_name_female` | Ковальська, Москалюк, Андрухович |
+| `last_name_male` | Юрчишин, Дзюб’як, Поривайло |
+| `middle_name_female` | Аркадіївна, Петрівна, Мирославівна |
+| `middle_name_male` | Костянтинович, Маркіянович, Славутович |
+| `name` | Добромир, Хорив Олександрович, Поліна Анастасович |
 
 ## FFaker::NameVN
 
 | Method | Example |
 | ------ | ------- |
-| `first_name` | Đức, Quang, Hữu |
-| `last_first` | Dương Tùng Quang, Tôn Xuân Đức, Lục Bảo Đức |
-| `last_name` | Trang, Tô, Đặng |
-| `middle_name` | Tú, Nguyên, Mạnh |
-| `name` | Mộng Quang Kim, Giang Hữu Hoàng, Quang Thị Thái |
+| `first_name` | Quang, Văn, Công |
+| `last_first` | Thạch Mạnh Quang, Kim Giang Hữu, Hoàng Quang Thị |
+| `last_name` | Thái, Thảo, Vĩnh |
+| `middle_name` | Xuân, Tùng, Quyên |
+| `name` | Tạo Thị Vũ, Quyên Quang Quách, Lộc Công Kiều |
 
 ## FFaker::NatoAlphabet
 
 | Method | Example |
 | ------ | ------- |
-| `alphabetic_code` | MIKE, LIMA, ZULU |
-| `callsign` | UNIFORM-LIMA-SEVEN, OSCAR-ALPHA-FIVE, WHISKEY-VICTOR-SEVEN |
-| `code` | ZERO, THREE, QUEBEC |
+| `alphabetic_code` | SIERRA, OSCAR, CHARLIE |
+| `callsign` | PAPA-MIKE-THREE, JULIETT-CHARLIE-TWO, INDIA-SIERRA-SEVEN |
+| `code` | GOLF, DELTA, SIERRA |
 | `codify`(...) |  |
-| `numeric_code` | THREE, ZERO, TWO |
+| `numeric_code` | ZERO, SIX, FOUR |
 
 ## FFaker::Number
 
 | Method | Example |
 | ------ | ------- |
-| `between` | 4545.516287162253, 4582.962664403792, 978.602971384473 |
-| `decimal` | 2.7, 6.4, 4.3 |
-| `number` | 6, 4, 2 |
+| `between` | 3214.317304550195, 3516.3298800511766, 1016.5305270757673 |
+| `decimal` | 8.2, 7.1, 8.4 |
+| `number` | 8, 9, 2 |
 
 ## FFaker::PhoneNumber
 
 | Method | Example |
 | ------ | ------- |
-| `area_code` | 367, 499, 800 |
-| `exchange_code` | 730, 457, 615 |
-| `imei` | 867378152981231, 446521118197455, 353552843380802 |
-| `phone_calling_code` | +590, +977, +964 |
-| `phone_number` | 642-596-0110 x36451, 1-763-992-6298 x87581, 341.856.6030 x84869 |
+| `area_code` | 821, 382, 746 |
+| `exchange_code` | 606, 734, 869 |
+| `imei` | 446521118323812, 353552843380802, 449090111713889 |
+| `phone_calling_code` | +687, +670, +688 |
+| `phone_number` | (367)612-4512, 1-625-561-7581, 341.856.6030 x84869 |
 | `short_phone_number` | 729-473-8576, 472-724-0478, 372-828-5304 |
 
 ## FFaker::PhoneNumberAU
@@ -2393,12 +2393,12 @@
 
 | Method | Example |
 | ------ | ------- |
-| `free_phone_number` | +41800 194 14 84, 08008519083, 0041800 570 26 34 |
-| `home_work_phone_number` | 0337900191, 004143 413 18 66, 0345770285 |
-| `mobile_phone_number` | 004177 995 20 17, +4177 794 07 43, 079 219 12 09 |
-| `phone_number` | +41906 136 25 84, +4151 421 08 87, 004162 878 06 16 |
-| `premium_rate_phone_number` | +41901 017 94 44, 09015576756, +41901 095 66 85 |
-| `shared_cost_phone_number` | 0041844 645 54 20, +418448908947, +418403428940 |
+| `free_phone_number` | 0041800 414 84 85, 0041800 190 83 57, 08002634790 |
+| `home_work_phone_number` | +4122 141 31 86, 033 702 85 99, 0041310177940 |
+| `mobile_phone_number` | +4178 219 12 09, +4179 362 58 48, 0041781088768 |
+| `phone_number` | +41446160179, +41900 557 67 56, 0041316856455 |
+| `premium_rate_phone_number` | +419068908947, 09062894078, 0906 702 88 77 |
+| `shared_cost_phone_number` | 0041842 976 68 26, +41842 134 60 18, 0848 390 83 64 |
 
 ## FFaker::PhoneNumberCU
 
@@ -2406,270 +2406,270 @@
 | ------ | ------- |
 | `country_code` | 53 |
 | `e164_country_code` | 53 |
-| `e164_home_work_phone_number` | 5345783617, 5370288777, 5341919766 |
-| `e164_mobile_phone_number` | 5358267113, 5354601876, 5357139083 |
-| `e164_phone_number` | 5347643373, 5351436685, 5322646872 |
-| `general_phone_number` | (023) 79 9888, 05 445 7683, 05 079 4925 |
-| `home_work_phone_number` | (07) 415 5987, (047) 17 4082, (046) 61 6676 |
-| `home_work_phone_prefix` | 046, 024, 043 |
+| `e164_home_work_phone_number` | 5324373014, 5345366851, 5333468722 |
+| `e164_mobile_phone_number` | 5352799888, 5359445768, 5353307949 |
+| `e164_phone_number` | 5355415598, 5345717408, 5323616676 |
+| `general_phone_number` | 05 391 1897, 05 598 3815, 05 979 8545 |
+| `home_work_phone_number` | (023) 03 1565, (031) 07 3097, (041) 74 8177 |
+| `home_work_phone_prefix` | 048, 031, 047 |
 | `international_country_code` | +53, 0053 |
-| `international_home_work_phone_number` | 005348 65 0956, +5331 30 2844, 00537 122 5340 |
-| `international_mobile_phone_number` | 00535 110 4471, +535 351 9986, 00535 766 1781 |
-| `international_phone_number` | +5347 65 4116, 00535 510 7909, +5341 27 4280 |
-| `mobile_phone_number` | 05 902 8560, 05 196 0465, 05 054 1718 |
+| `international_home_work_phone_number` | +5345 11 6651, +5321 79 0937, 005324 74 2809 |
+| `international_mobile_phone_number` | 00535 285 6019, 00535 046 5054, +535 718 6238 |
+| `international_phone_number` | +5333 97 0860, 005331 17 8233, 00535 151 1348 |
+| `mobile_phone_number` | 05 730 5785, 05 103 0469, 05 953 0349 |
 | `mobile_phone_prefix` | 05 |
-| `phone_number` | 5352385619, 5321860740, (022) 78 2338 |
-| `phone_prefix` | 021, 031, 043 |
+| `phone_number` | (023) 01 4411, 00537 556 5684, 05 949 3318 |
+| `phone_prefix` | 042, 033, 032 |
 
 ## FFaker::PhoneNumberDA
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | +45 |
-| `home_work_phone_number` | 11348730, 57851030, 46995303 |
-| `international_home_work_phone_number` | +45 49422014, +45 41110556, +45 56843894 |
-| `international_mobile_phone_number` | +45 93318979, +45 68446655, +45 92695841 |
-| `international_phone_number` | +45 64691242, +45 19326383, +45 29762921 |
-| `mobile_phone_number` | 03513706, 93084127, 06386586 |
-| `phone_number` | 18704822, 16968851, 18342417 |
+| `home_work_phone_number` | 84466559, 26958416, 46912421 |
+| `international_home_work_phone_number` | +45 93263832, +45 97629210, +45 35137069 |
+| `international_mobile_phone_number` | +45 30841270, +45 63865861, +45 87048221 |
+| `international_phone_number` | +45 69688511, +45 83424179, +45 45151804 |
+| `mobile_phone_number` | 76533292, 65974841, 69906304 |
+| `phone_number` | 80142832, 56543112, 36266787 |
 
 ## FFaker::PhoneNumberDE
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | +49 |
-| `home_work_phone_number` | 035 1518047, 04533 2926597, 064 1699063 |
-| `international_home_work_phone_number` | +49 54 8014283, +49 7565 4311236, +49 4678 7736863 |
-| `international_mobile_phone_number` | +49 151 0162836, +49 165 5848243, +49 177 7561616 |
-| `international_phone_number` | +49 63 6672311, +49 81 5641574, +49 7812 3713329 |
-| `mobile_phone_number` | 0163 5033137, 0155 8610584, 0170 3049717 |
-| `mobile_prefix` | 0175, 0150, 0152 |
-| `phone_number` | 0202 4854050, 0219 0906433, 0641 1487988 |
-| `region_prefix` | 0232, 0971, 091 |
+| `home_work_phone_number` | 09863 4101628, 056 5584824, 06775 6161636 |
+| `international_home_work_phone_number` | +49 8311 6156415, +49 54 2812371, +49 7933 5033137 |
+| `international_mobile_phone_number` | +49 155 8610584, +49 170 3049717, +49 175 4020024 |
+| `international_phone_number` | +49 8854 0500519, +49 206 4334411, +49 6879 8885321 |
+| `mobile_phone_number` | 0171 1081245, 0176 9246526, 0159 2310291 |
+| `mobile_prefix` | 0151, 0169, 0154 |
+| `phone_number` | 058 4751635, 079 9753512, 0249 3205351 |
+| `region_prefix` | 086, 08076, 0877 |
 
 ## FFaker::PhoneNumberFR
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | +33, 0033 |
-| `home_work_phone_number` | 03 50 83 53 59, 09 39 67 94 79, 02 35 60 06 62 |
-| `international_home_work_phone_number` | +33 1 79 64 05 35, 0033 1 20 88 86 96, +332 16 99 01 52 |
-| `international_mobile_phone_number` | +336 33 59 34 86, 0033740448114, +337 74 34 07 82 |
-| `international_phone_number` | +333 52 64 73 67, +332 76 65 91 23, +33732272484 |
-| `mobile_phone_number` | 07 38 34 79 95, 07 82 13 95 91, 0784618873 |
-| `phone_number` | 03 87 37 79 73, 0211970198, 05 74 18 22 14 |
+| `home_work_phone_number` | 0581148347, 0534078233, 0964736758 |
+| `international_home_work_phone_number` | 0033 5 76 65 91 23, +33232272484, 0033 234799518 |
+| `international_mobile_phone_number` | +33 7 59 16 84 61, +336 32 98 73 77, +33 7 73 96 11 97 |
+| `international_phone_number` | 0033 724337418, +33 3 47 65 61 94, +33 623282856 |
+| `mobile_phone_number` | 0781071809, 07 73 67 63 96, 07 92 63 88 47 |
+| `phone_number` | 07 40 50 85 53, 05 36 11 44 02, 0261885040 |
 
 ## FFaker::PhoneNumberGB
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | +44 |
-| `home_work_phone_number` | 01386 656194, 0113 232 2328, 0113 056 2810 |
-| `international_home_work_phone_number` | +44 1386 180999, +44 1386 367639, +44 16977 63859 |
-| `international_mobile_phone_number` | +44 7826 3884791, +44 7940 5085537, +44 7624 6936114 |
-| `international_phone_number` | +44 121 022 6958, +44 1382 188504, +44 20 4178 4081 |
-| `mobile_phone_number` | 07624 2500337, 07390 1059531, 07319 1184014 |
-| `mobile_prefix` | 07347, 07457, 07820 |
-| `phone_number` | 0121 222 0416, 01204 335094, 0151 035 1522 |
-| `region_prefix` | 01865, 01204, 01382 |
+| `home_work_phone_number` | 0151 178 4081, 0121 250 0337, 029 2901 0595 |
+| `international_home_work_phone_number` | +44 116 191 9118, +44 121 301 4147, +44 113 204 7220 |
+| `international_mobile_phone_number` | +44 7624 1693350, +44 7624 9458351, +44 7722 8964120 |
+| `international_phone_number` | +44 1382 690125, +44 1386 457869, +44 121 205 5352 |
+| `mobile_phone_number` | 07516 6064817, 07142 3357110, 07717 9119843 |
+| `mobile_prefix` | 07742, 07550, 07791 |
+| `phone_number` | 0116 069 0724, 0151 441 5783, 020 8378 8900 |
+| `region_prefix` | 015396, 0116, 01382 |
 
 ## FFaker::PhoneNumberID
 
 | Method | Example |
 | ------ | ------- |
-| `home_phone_number` | 0729-2066901, 0716-7457869, 0646-2055352 |
-| `international_home_phone_number` | +62403-66064817, +62748-2335711, +62657-1791198 |
-| `international_mobile_phone_number` | +62877-35423505, +62811-72454415, +62886-78307378 |
-| `international_phone_number` | +62886-89003678, +62341-6554472, +62856-12255487 |
-| `mobile_phone_number` | 0811-30923030, 0877-70354802, 0899-91309576 |
-| `phone_number` | 0818-91614906, 0816-70977065, 0886-08169779 |
+| `home_phone_number` | 0518-60655447, 0776-1225548, 0763-30923030 |
+| `international_home_phone_number` | +62381-7035480, +62285-9130957, +62760-7916149 |
+| `international_mobile_phone_number` | +62856-65709770, +62886-08169779, +62886-74628206 |
+| `international_phone_number` | +62881-03514014, +62819-82093996, +62629-34032827 |
+| `mobile_phone_number` | 0881-14724403, 0882-36203993, 0851-91990128 |
+| `phone_number` | 0432-9100209, 0980-6363906, 0852-83435957 |
 
 ## FFaker::PhoneNumberIT
 
 | Method | Example |
 | ------ | ------- |
-| `home_phone_number` | 0039 0872 46282069, +39 0321 14014588, +39 0583 99606634 |
-| `mobile_phone_number` | +39344276147, +39 329373620, 0039 33893349199 |
-| `phone_number` | +39 082428429100, +39 348 963639, 0039 334 83435957 |
+| `home_phone_number` | 0039 0784 33832692, 0039 0942 33626828, +39 0935 761511 |
+| `mobile_phone_number` | +39333452754, +39 340 722570, +39337 64979635 |
+| `phone_number` | 0039 333 12264592, 0039 328 398631, 0039 0122302203 |
 
 ## FFaker::PhoneNumberJA
 
 | Method | Example |
 | ------ | ------- |
-| `home_phone_number` | 09496 3 3832, 0887 92 3233, 0547 82 8207 |
+| `home_phone_number` | 01374 6 3799, 0146 07 6648, 044 556 6601 |
 | `home_phone_number_format`(...) |  |
 | `home_phone_prefix` |  |
-| `international_home_phone_number` | +81 6 6151 1956, +81 566 27 5414, +81 995 70 9895 |
-| `international_mobile_phone_number` | +81 70 4979 6352, +81 90 2591 1226, +81 90 5922 3639 |
-| `international_phone_number` | +81 70 3154 8830, +81 70 2037 2637, +81 80 9266 4807 |
-| `mobile_phone_number` | 070 6481 5566, 070 0107 1128, 080 5029 2817 |
+| `international_home_phone_number` | +81 1267 7 1128, +81 95 502 9281, +81 9912 4 6095 |
+| `international_mobile_phone_number` | +81 70 4487 0932, +81 90 7785 9216, +81 80 3645 9980 |
+| `international_phone_number` | +81 838 27 5983, +81 465 12 1054, +81 270 52 4035 |
+| `mobile_phone_number` | 080 0652 3399, 090 3017 9020, 090 0401 4450 |
 | `mobile_phone_number_format` | 70 #### ####, 90 #### ####, 80 #### #### |
-| `mobile_prefix` | 80, 70, 90 |
-| `phone_number` | 070 4870 9320, 090 5921 6136, 095 998 0327 |
+| `mobile_prefix` | 90, 70, 80 |
+| `phone_number` | 080 6379 0392, 01654 1 2457, 070 8784 4382 |
 
 ## FFaker::PhoneNumberKR
 
 | Method | Example |
 | ------ | ------- |
 | `contry_code` | +82 |
-| `home_work_phone_number` | 051 8356 1121, 062 0546 5524, 063 3590 6523 |
-| `international_home_work_phone_number` | +82 33 9983 0179, +82 61 0204 0401, +82 41 4506 4761 |
-| `international_mobile_phone_number` | +82 10 2963 7903, +82 16 9233 1245, +82 19 7878 4438 |
-| `international_phone_number` | +82 11 7885 3487, +82 2 0268 4774, +82 32 8601 5733 |
-| `mobile_phone_number` | 011 5834 3618, 010 3364 9979, 010 3941 5530 |
-| `phone_number` | 019 0239 9484, 033 8398 0917, 010 7598 9003 |
+| `home_work_phone_number` | 031 7885 3487, 02 0268 4774, 032 8601 5733 |
+| `international_home_work_phone_number` | +82 64 5834 3618, +82 33 3649 9793, +82 64 5530 0239 |
+| `international_mobile_phone_number` | +82 11 4846 3839, +82 10 0917 9759, +82 19 8900 3613 |
+| `international_phone_number` | +82 42 0559 0003, +82 11 0817 7740, +82 2 5186 3089 |
+| `mobile_phone_number` | 010 7133 1124, 016 1712 2672, 011 2288 4557 |
+| `phone_number` | 016 3069 9967, 051 7872 9259, 054 6170 9228 |
 
 ## FFaker::PhoneNumberMX
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | +52 |
-| `home_work_phone_number` | 61 3505 5900, 03 6108 1777, 40 9051 8630 |
-| `international_home_work_phone_number` | +52 89 8713 3112, +52 41 7122 6725, +52 22 8845 5730 |
-| `international_mobile_phone_number` | +52 1 69 9967 6978, +52 1 72 9259 2617, +52 1 09 2282 4111 |
-| `international_phone_number` | +52 20 0643 9149, +52 1 57 3409 4714, +52 1 81 9423 9149 |
-| `mobile_phone_number` | 044 20 0147 1676, 044 63 2730 9907, 044 37 9006 0755 |
-| `phone_number` | 73 8257 0045, 044 90 1821 8648, 51 5818 6777 |
-| `toll_free_number` | 01 800 075 3348, 01 800 738 1209, 01 800 817 8598 |
+| `home_work_phone_number` | 24 1112 0064, 39 1498 5734, 09 4714 6819 |
+| `international_home_work_phone_number` | +52 42 3914 9200, +52 14 7167 6632, +52 73 0990 7379 |
+| `international_mobile_phone_number` | +52 1 00 6075 5073, +52 1 82 5700 4590, +52 1 18 2186 4825 |
+| `international_phone_number` | +52 58 1867 7707, +52 53 3487 3812, +52 1 98 1785 9828 |
+| `mobile_phone_number` | 044 61 0661 3115, 044 04 6479 7398, 044 79 7415 3539 |
+| `phone_number` | 044 54 4797 1979, 044 77 6870 1225, 60 2517 5472 |
+| `toll_free_number` | 01 800 355 3746, 01 800 535 6736, 01 800 409 5687 |
 
 ## FFaker::PhoneNumberNL
 
 | Method | Example |
 | ------ | ------- |
-| `home_work_phone_number` | 0174-610661, 0493-15 04 64, 0575-7398 79 |
-| `international_home_work_phone_number` | +31 575-153539, +31 521-4479 71, +31 13-777 6870 |
-| `international_mobile_phone_number` | +31 6 22 58 60 25, +31 6 75 47 23 55, +31 6 7465 3567 |
-| `international_phone_number` | +31 72-0956877, +31 493-83 36 95, +31 525-7144 22 |
-| `mobile_phone_number` | 0667924442, 0630472009, 06 676 176 97 |
-| `phone_number` | 06 48 03 69 17, 0632827667, 06 414 033 77 |
+| `home_work_phone_number` | 073-3128 336, 0475-59 31 71, 0416-220679 |
+| `international_home_work_phone_number` | +31 598-442430, +31 592-720096, +31 488-61 76 97 |
+| `international_mobile_phone_number` | +31 6 1480 3691, +31 6 77 83 28 27, +31 666734140 |
+| `international_phone_number` | +31 416-207882, +31 681659450, +31 222-2574 36 |
+| `mobile_phone_number` | 0627407340, 06 92 88 45 88, 06 003 483 70 |
+| `phone_number` | 06 432 431 73, 06 21 96 99 58, 0512-048761 |
 
 ## FFaker::PhoneNumberPL
 
 | Method | Example |
 | ------ | ------- |
-| `area_code` | 16, 62, 42 |
-| `home_work_phone_number` | 568240816, 179450908, 619257436 |
-| `international_home_work_phone_number` | +48 872740734, +48 959928845, +48 238003483 |
-| `international_mobile_phone_number` | +48 720764324, +48 571733521, +48 786995874 |
-| `international_phone_number` | +48 608761921, +48 141249208, +48 743732124 |
-| `mobile_phone_number` | 785354610, 509537766, 505990176 |
-| `mobile_phone_number_format` | 69#######, 78#######, 60####### |
-| `mobile_prefix` | 53, 72, 50 |
-| `phone_number` | 882163442, 848223076, 152470239 |
-| `phone_number_format` | 63#######, 56#######, 77####### |
+| `area_code` | 63, 61, 44 |
+| `home_work_phone_number` | 132124920, 678322373, 441249535 |
+| `international_home_work_phone_number` | +48 166100953, +48 557660599, +48 121766942 |
+| `international_mobile_phone_number` | +48 727021634, +48 794289822, +48 570760324 |
+| `international_phone_number` | +48 220239852, +48 231103981, +48 881065944 |
+| `mobile_phone_number` | 886403311, 660997870, 602467338 |
+| `mobile_phone_number_format` | 79#######, 57#######, 66####### |
+| `mobile_prefix` | 51, 79, 60 |
+| `phone_number` | 439763043, 414560125, 537008851 |
+| `phone_number_format` | 89#######, 75#######, 59####### |
 
 ## FFaker::PhoneNumberRU
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | 8 |
-| `home_work_phone_number` | 8 301 811-03-98, 8 421 161-06-59, 8 390 464-03-31 |
-| `home_work_phone_prefix` | 071, 474, 424 |
+| `home_work_phone_number` | 8 846 345-06-69, 8 345 016-47-14, 8 833 974-21-46 |
+| `home_work_phone_prefix` | 473, 091, 879 |
 | `international_country_code` | +7 |
-| `international_home_work_phone_number` | +7 426 997-87-04, +7 865 467-33-83, +7 388 514-19-76 |
-| `international_mobile_phone_number` | +7 968 304-34-45, +7 981 601-25-72, +7 908 008-85-13 |
-| `international_phone_number` | +7 927 345-06-69, +7 831 164-71-41, +7 994 742-14-64 |
-| `international_toll_free_number` | +7 800 438-09-55, +7 800 346-93-34, +7 800 820-52-61 |
-| `mobile_phone_number` | 8 958 472-13-72, 8 983 903-03-94, 8 963 993-50-80 |
-| `mobile_phone_prefix` | 900, 963, 915 |
-| `phone_number` | 8 950 027-52-42, 8 964 713-44-45, 8 820 331-44-45 |
-| `toll_free_number` | 8 800 546-11-39, 8 800 394-35-47, 8 800 617-52-29 |
+| `international_home_work_phone_number` | +7 498 380-95-53, +7 341 693-34-82, +7 820 052-61-14 |
+| `international_mobile_phone_number` | +7 924 213-72-09, +7 900 303-94-59, +7 994 350-80-05 |
+| `international_phone_number` | +7 962 027-52-42, +7 964 713-44-45, +7 820 331-44-45 |
+| `international_toll_free_number` | +7 800 546-11-39, +7 800 394-35-47, +7 800 617-52-29 |
+| `mobile_phone_number` | 8 961 007-04-33, 8 996 565-70-93, 8 905 717-49-60 |
+| `mobile_phone_prefix` | 908, 967, 999 |
+| `phone_number` | 8 914 614-20-88, 8 988 276-48-34, 8 416 030-52-49 |
+| `toll_free_number` | 8 800 771-41-20, 8 800 705-28-85, 8 800 188-13-06 |
 
 ## FFaker::PhoneNumberSE
 
 | Method | Example |
 | ------ | ------- |
-| `area_prefix` | 225, 222, 496 |
+| `area_prefix` | 564, 414, 321 |
 | `country_prefix` | 0046, +46 |
-| `home_work_phone_number` | 0534-34 12 70, 0695-61 58 43, 0500-280 09 |
-| `international_home_work_phone_number` | +46 (0)382-34 27 38, 0046 (0)611-06 35 24, 0046 (0)912-77 88 44 |
-| `international_mobile_phone_number` | 0046 (0)701-18 76 96, 0046 (0)706-68 63 07, 0046 (0)709-543035 |
-| `international_phone_number` | 0046 (0)457-440 10, +46 (0)457-54 96 82, 0046 (0)490-18 75 18 |
-| `mobile_phone_number` | 0760-791040, 0722-485238, 0735-90 56 33 |
-| `mobile_phone_number_format` | 74#-######, 72#-######, 76#-## ## ## |
-| `mobile_prefix` | 72, 74, 73 |
-| `phone_number` | 0645-94 09 09, 0766-62 02 18, 0730-18 70 73 |
-| `phone_number_format` | 474-## ## ##, 914-## ## ##, 580-### ## |
+| `home_work_phone_number` | 0591-430 35, 0457-440 10, 046-85 496 |
+| `international_home_work_phone_number` | +46 (0)471-91 86 18, 0046 (0)563-873 07, 0046 (0)380-40 17 92 |
+| `international_mobile_phone_number` | +46 (0)705-23 86 25, +46 (0)705-633199, +46 (0)767-175449 |
+| `international_phone_number` | +46 (0)560-09 09 43, 0046 (0)730-21 84 01, +46 (0)707-310281 |
+| `mobile_phone_number` | 0760-795577, 0722-037588, 0728-71 72 24 |
+| `mobile_phone_number_format` | 70#-## ## ##, 72#-######, 76#-## ## ## |
+| `mobile_prefix` | 76, 70, 73 |
+| `phone_number` | 0734-50 33 52, 0941-01 89 02, 0701-790389 |
+| `phone_number_format` | 414-### ##, 321-## ## ##, 54-## ## ## |
 
 ## FFaker::PhoneNumberSG
 
 | Method | Example |
 | ------ | ------- |
 | `country_code` | +65 |
-| `fixed_line_number` | 6133 0795, 6577 5776, 6612 0375 |
-| `international_toll_free_number` | 800 888 7187, 800 172 2450, 800 114 3302 |
-| `mobile_number` | 8922 4503, 8352 2660, 8189 0278 |
-| `mobile_or_pager_number` | 9179 0389, 9514 9345, 9565 3796 |
-| `phone_number` | 6092 5856, 6895 8963, 9103 1572 |
-| `premium_service_number` | 1900 486 0690, 1900 517 8242, 1900 063 9505 |
-| `toll_free_number` | 1800 762 3920, 1800 158 3908, 1800 361 7961 |
-| `voip_number` | 3147 7345, 3182 5693, 3594 3819 |
+| `fixed_line_number` | 6493 4556, 6537 9640, 6925 8560 |
+| `international_toll_free_number` | 800 895 8963, 800 210 3157, 800 248 6069 |
+| `mobile_number` | 8051 7824, 8206 3950, 8576 2392 |
+| `mobile_or_pager_number` | 9015 8390, 9836 1796, 9114 7734 |
+| `phone_number` | 8182 5693, 8943 8198, 6519 0348 |
+| `premium_service_number` | 1900 452 9952, 1900 834 0276, 1900 239 2510 |
+| `toll_free_number` | 1800 204 4887, 1800 088 9716, 1800 456 2969 |
+| `voip_number` | 3571 4455, 3856 7914, 3097 3683 |
 
 ## FFaker::PhoneNumberSN
 
 | Method | Example |
 | ------ | ------- |
-| `homework_number` | 33-845-19-03, 33-948-45-29, 33-952-83-40 |
+| `homework_number` | 33-866-87-32, 33-895-67-28, 33-969-34-60 |
 | `homework_phone_prefix` | 33 |
-| `mobile_number` | 77-762-39-25, 76-020-44-88, 77-088-97-16 |
-| `mobile_phone_prefix` | 70, 76, 77 |
-| `phone_number` | 33-896-95-71, 33-945-58-56, 76-140-97-36 |
-| `short_phone_number` | 834-66-87, 329-56-72, 869-34-60 |
+| `mobile_number` | 77-901-87-00, 77-154-10-57, 77-146-32-57 |
+| `mobile_phone_prefix` | 77, 76, 70 |
+| `phone_number` | 33-803-23-44, 33-972-20-32, 77-542-22-88 |
+| `short_phone_number` | 104-34-90, 298-80-54, 717-47-01 |
 
 ## FFaker::PhoneNumberTW
 
 | Method | Example |
 | ------ | ------- |
 | `contry_code` | +886 |
-| `home_work_phone_number` | (04) 9018-7001, (07) 410-5721, (05) 463-2570 |
-| `international_home_work_phone_number` | +886-6-203-2344, +886-4-1722-0329, +886-4-5422-2881 |
-| `international_mobile_phone_number` | +886-904-349-029, +886-988-054-717, +886-947-010-474 |
-| `international_phone_number` | +886-2-3941-6220, +886-5-586-7176, +886-958-656-258 |
-| `mobile_phone_number` | 0991-756-386, 0917-012-779, 0928-855-733 |
-| `phone_number` | (05) 137-5422, (05) 188-9920, 0981-065-167 |
+| `home_work_phone_number` | (02) 4743-8394, (08) 162-2073, (06) 586-7176 |
+| `international_home_work_phone_number` | +886-2-5865-6258, +886-3-175-6386, +886-3-701-2779 |
+| `international_mobile_phone_number` | +886-928-855-733, +886-931-375-422, +886-918-899-205 |
+| `international_phone_number` | +886-2-1065-1672, +886-5-244-3712, +886-4-6386-6017 |
+| `mobile_phone_number` | 0902-696-761, 0979-299-199, 0981-706-521 |
+| `phone_number` | 0960-086-020, (03) 020-5842, (06) 894-6129 |
 
 ## FFaker::PhoneNumberUA
 
 | Method | Example |
 | ------ | ------- |
-| `home_phone_number` | 052 244-3712, 036 638-6601, 057 026-9676 |
-| `international_home_phone_number` | +380 46 179-2991, +380 69 998-1706, +380 55 213-6008 |
-| `international_mobile_phone_number` | +380 95 020-2710, +380 66 058-4284, +380 97 946-1294 |
-| `mobile_phone_number` | 093 583-4871, 097 746-2727, 067 561-1976 |
-| `phone_number` | 097 684-5336, 099 078-3089, 096 701-2540 |
+| `home_phone_number` | 054 558-3487, 049 187-4627, 052 735-6119 |
+| `international_home_phone_number` | +380 38 686-8453, +380 34 650-7830, +380 64 897-7012 |
+| `international_mobile_phone_number` | +380 93 403-5061, +380 96 345-2100, +380 95 206-3079 |
+| `mobile_phone_number` | 099 879-3995, 098 593-9995, 067 595-7133 |
+| `phone_number` | 095 099-1159, 033 104-9117, 063 915-7012 |
 
 ## FFaker::Product
 
 | Method | Example |
 | ------ | ------- |
-| `brand` | Gennix, Bryntforge, Peckfunc |
+| `brand` | XDK, Trunce, JWL |
 | `letters`(...) |  |
-| `model` | Q-5539, M-2151, L-4520 |
-| `product` | Trone Electric Disc Tuner, Cofunc Audible Output Compressor, Lupod Disc Bracket |
-| `product_name` | Remote Ferrule, Disc Side System, Output Remote Filter |
+| `model` | K37, BL-2674, X77 |
+| `product` | Sirbalt Air Tuner, Pyrewood Audible Electric Controller, Afterfunc GPS Audible Filter |
+| `product_name` | Portable System, Digital GPS Bracket, Remote Tag Compressor |
 
 ## FFaker::SSN
 
 | Method | Example |
 | ------ | ------- |
-| `ssn` | 678-26-4450, 348-28-2098, 456-54-3722 |
+| `ssn` | 473-68-1923, 103-25-7001, 618-03-2659 |
 
 ## FFaker::SSNMX
 
 | Method | Example |
 | ------ | ------- |
-| `imss` | 1570125734-4, 2796597120-7, 3124609276-6 |
-| `imss_undashed` | 70785461375, 90682279341, 49183265808 |
-| `issste` | 9242622532-8, 7605346793-1, 9966494044-0 |
-| `issste_undashed` | 95379286925, 22376003378, 75633418315 |
-| `ssn` | 1125040208-4, 8831403252-6, 3549355394-2 |
-| `ssn_undashed` | 07312408102, 43298036230, 29209941847 |
+| `imss` | 6225328760-5, 3467931996-6, 4940440953-7 |
+| `imss_undashed` | 92869252237, 60033787563, 34183151125 |
+| `issste` | 0402084883-1, 4032526354-9, 3553942073-1 |
+| `issste_undashed` | 24081024329, 80362302920, 99418473492 |
+| `ssn` | 5243745444-1, 4942218341-8, 8444369331-5 |
+| `ssn_undashed` | 59865051140, 45127535773, 60929836424 |
 
 ## FFaker::SSNSE
 
 | Method | Example |
 | ------ | ------- |
-| `ssn` | 195103046007, 196403102425, 202112157666 |
+| `ssn` | 196403044478, 195901150597, 202406109563 |
 
 ## FFaker::SemVer
 
@@ -2681,10 +2681,10 @@
 
 | Method | Example |
 | ------ | ------- |
-| `specialties` | Performance Analysis, Prototype Prototyping, Modular Design, Resource Management, Firmware Architecture, Performance Metrics, Multi-tier Profiling, Firmware Methods, Global Methods |
-| `specialty` | Statistical Methods, Visual Architecture, Software Metrics |
-| `tech_skill` | SVN, Bootstrap, Mac |
-| `tech_skills` | SOAP, PHP, Cassandra, MySQL, CSS3, Django, LAMP, Struts, MySQL |
+| `specialties` | Multi-tier Metrics, Mental Research, Web Modularization, Software Design, Area Architecture, Template Optimization, Area Architecture, Global Architecture, Software Instruction |
+| `specialty` | Database Instruction, Firmware Metrics, Web Optimization |
+| `tech_skill` | Cassandra, HTML5, Django |
+| `tech_skills` | MongoDB, Angular.JS, Heroku, HTML5, Visio, Sinatra, YAML, PostgreSQL, Bootstrap |
 
 ## FFaker::Sport
 
@@ -2696,23 +2696,23 @@
 
 | Method | Example |
 | ------ | ------- |
-| `name` | Żeglarstwo, Polo, Łyżwiarstwo figurowe |
-| `summer` | Rzut oszczepem, Pięciobój nowoczesny, Skok wzwyż |
-| `winter` | Bobsleje, Curling, Łyżwiarstwo szybkie |
+| `name` | Krykiet, Badminton, Kajakarstwo regatowe |
+| `summer` | Hokej na trawie, Unihokej, Trójskok |
+| `winter` | Curling, Biegi narciarskie, Bobsleje |
 
 ## FFaker::SportRU
 
 | Method | Example |
 | ------ | ------- |
-| `name` | Регби, Футбол, Легкая атлетика |
-| `summer` | Гребной спорт, Синхронное плавание, Парусный спорт |
-| `winter` | Скелетон, Катание на ледяных глыбах, Лыжные гонки |
+| `name` | Бобслей, Бокс, Дзюдо |
+| `summer` | Гольф, Рыбалка, Легкая атлетика |
+| `winter` | Горнолыжный спорт, Керлинг, Санный спорт |
 
 ## FFaker::SportUS
 
 | Method | Example |
 | ------ | ------- |
-| `name` | Athletics, Marathon Swimming, Kickboxing |
+| `name` | Trampoline Gymnastics, Bodyboarding, Volleyball |
 
 ## FFaker::String
 
@@ -2725,108 +2725,108 @@
 | Method | Example |
 | ------ | ------- |
 | `between`(..., ...) |  |
-| `date` | 2024-01-31, 2022-12-06, 2023-08-16 |
-| `datetime` | 2022-01-15T13:51:00+00:00, 2026-07-07T02:29:00+00:00, 2025-06-10T03:19:00+00:00 |
-| `day_of_week` | Mon, Thu, Sun |
-| `month` | December, February, October |
+| `date` | 2024-12-13, 2026-12-30, 2022-03-16 |
+| `datetime` | 2024-12-11T18:48:00+00:00, 2026-06-24T12:06:00+00:00, 2022-01-30T18:55:00+00:00 |
+| `day_of_week` | Mon, Thu, Fri |
+| `month` | February, August, November |
 
 ## FFaker::Tweet
 
 | Method | Example |
 | ------ | ------- |
-| `body` | Rerum eligendi accusantium repellat at. Error culpa quis dolorum rem. Dolores facilis labore tempora vel architecto fuga molestiae. Minus., Eaque voluptatibus natus repellat doloribus ratione iusto perferendis veritatis. Cupiditate rem eaque deserunt facere ullam. Aliquid earum., Eveniet itaque sunt deserunt vero libero doloribus quidem quos. Doloremque modi a doloribus sequi odio ad illo corporis. Non tempora vero. |
-| `mention` | @herminia, @robin, @lorene_wiegand |
-| `mentions` | @emilio.gerlach @arlinda, @elena_cummings @coleman, @emil @andera |
-| `tags` | #christmas #bestoftheday, #follow #sun, #cat #girl |
-| `tweet` | Quod enim saepe quo non fugiat dignissimos repudiandae aliquid.., Praesentium eligendi., Rem animi in dicta voluptatem similique molestias.#baby #eyes |
+| `body` | Nesciunt dolor ex quidem in vitae. Rem ab non in voluptatem necessitatibus hic aliquid. Fuga vero pariatur eaque nobis. Tempore placeat., Quod enim saepe quo non fugiat dignissimos repudiandae aliquid. Assumenda quisquam quaerat id dolorum voluptates illum. Numquam nam., Totam perspiciatis iusto sunt quibusdam eos sapiente corrupti fuga. Dicta voluptatem natus quos doloremque molestiae. Nemo numquam quod. |
+| `mention` | @nikole, @vita, @altha |
+| `mentions` | @kimberlie_cartwright @basil, @thora @maile, @kiesha @argentina_balistreri |
+| `tags` | #fun #art, #girl #bestoftheday, #music #pretty |
+| `tweet` | Unde vero expedita distinctio laborum non beatae libero voluptatem. Modi perferendis libero vero., Repellendus asperiores debitis modi quaerat. Quaerat numquam exercitationem quam atque quae saepe illum..#like #school, Praesentium aspernatur.@jerilyn.mraz @osvaldo  |
 
 ## FFaker::UUID
 
 | Method | Example |
 | ------ | ------- |
-| `uuidv4` | 30b3d26b-93f9-4eff-aab0-414299ebc22e, 538f02d0-a702-4eca-96c8-292179568924, cffbb1f5-92d3-4dcc-98c9-9f5a33ecbbf8 |
-| `uuidv6` | 5480651f-bfac-622c-9b82-cb6c8d152d4e, 06a19158-97fb-6afa-8f51-d7da2cb45c6b, ca78078d-070c-6aa5-9b4a-67d2c5cef9f3 |
-| `uuidv7` | 103920e7-8ed9-77e8-a0f5-5025b0dcbb12, ce8d6106-9c8c-74b4-baaa-ffff5edc1816, a9a96248-d728-7ae4-a7a1-391c8cf047ca |
-| `uuidv8` | 3f23b500-60f2-8a0c-ba28-94d7261870cd, 78df9b39-dbc5-8188-8c4b-b5ea5ca4cef9, 8a7f4912-3310-8273-a3c5-68e242ebe388 |
+| `uuidv4` | ea830634-145b-4d34-8968-1461a647e2b3, 2a6c2e24-5f19-4adc-9112-8b24b1b99f69, 05272c0e-e383-4dbf-8bd4-e0a278ecfef4 |
+| `uuidv6` | 6a1e2e23-233c-6a05-aca8-5c95665657bc, d3cd4dab-c4c2-6635-8cc6-7e9955c354d1, 12b543bc-1aa6-64fb-a150-13ef8c3bbe83 |
+| `uuidv7` | 73328007-62ac-79b8-ba0a-e029de7de549, 2a343aaa-11f1-7f0a-a485-8dacd72ffe33, 35b2d79f-3340-7b1c-9256-f5c9c8b53a65 |
+| `uuidv8` | 4a68449a-4a67-83a5-8cdd-a91dd5c7ab0b, 3c8ee132-06cb-8154-90de-f1c3dc9b6f1c, 999b7a15-5541-8084-aad5-7a1d88ca1e7f |
 
 ## FFaker::Unit
 
 | Method | Example |
 | ------ | ------- |
 | `temperature_abbr` | C, F, K |
-| `temperature_name` | Celsius, Fahrenheit, Kelvin |
-| `time_abbr` | yr, d, ms |
-| `time_name` | Milliseconds, Minutes, Hours |
+| `temperature_name` | Celsius, Kelvin, Fahrenheit |
+| `time_abbr` | h, yr, m |
+| `time_name` | Years, Minutes, Seconds |
 
 ## FFaker::UnitEnglish
 
 | Method | Example |
 | ------ | ------- |
-| `area_abbr` | sq in, ac, sq yd |
-| `area_name` | square yard, section, township |
-| `length_abbr` | in, fur, ft |
-| `length_name` | yard, inch, furlong |
-| `liquid_abbr` | gi, fl oz, qt |
-| `liquid_name` | quart, pint, fluid ounce |
-| `mass_abbr` | cwt, oz, gr |
-| `mass_name` | ton, hundredweight, pounds |
-| `temperature_abbr` | C, F, K |
-| `temperature_name` | Kelvin, Fahrenheit, Celsius |
-| `time_abbr` | h, s, ms |
-| `time_name` | Seconds, Minutes, Years |
+| `area_abbr` | s, ac, sq in |
+| `area_name` | square foot, square inch, section |
+| `length_abbr` | mi, yd, in |
+| `length_name` | furlong, mile, foot |
+| `liquid_abbr` | gi, pt, fl oz |
+| `liquid_name` | gill, fluid ounce, quart |
+| `mass_abbr` | t, cwt, lb |
+| `mass_name` | hundredweight, ounces, grains |
+| `temperature_abbr` | F, K, C |
+| `temperature_name` | Fahrenheit, Kelvin, Celsius |
+| `time_abbr` | h, m, s |
+| `time_name` | Minutes, Milliseconds, Seconds |
 | `volume_abbr` | CY, CFT, CI |
-| `volume_name` | cubic yard, cubic inch, cubic foot |
+| `volume_name` | cubic inch, cubic foot, cubic yard |
 
 ## FFaker::UnitMetric
 
 | Method | Example |
 | ------ | ------- |
-| `area_abbr` | km, cm^2, m^2 |
-| `area_name` | centimeters squared, meters squared, kilometers |
+| `area_abbr` | ha, cm^2, km |
+| `area_name` | hectares, meters squared, centimeters squared |
 | `length_abbr` | km, m, mm |
-| `length_name` | meters, centimeters, millimeters |
+| `length_name` | centimeters, kilometers, meters |
 | `liquid_abbr` | L, ml |
-| `liquid_name` | milliliters, liters |
-| `mass_abbr` | g, kg, mt |
-| `mass_name` | gram, metric ton, kilogram |
+| `liquid_name` | liters, milliliters |
+| `mass_abbr` | kg, g, mt |
+| `mass_name` | kilogram, metric ton, gram |
 | `temperature_abbr` | F, C, K |
-| `temperature_name` | Celsius, Kelvin, Fahrenheit |
-| `time_abbr` | m, h, d |
-| `time_name` | Days, Hours, Seconds |
+| `temperature_name` | Fahrenheit, Celsius, Kelvin |
+| `time_abbr` | d, s, yr |
+| `time_name` | Seconds, Minutes, Hours |
 | `volume_abbr` | m^3, cm^3 |
-| `volume_name` |  cubic centimeters, cubic meters |
+| `volume_name` | cubic meters,  cubic centimeters |
 
 ## FFaker::Vehicle
 
 | Method | Example |
 | ------ | ------- |
-| `base_color` | forestgreen, fuchsia, deepskyblue |
-| `drivetrain` | FWD, AWD, RWD |
-| `engine_cylinders` | 2, 5, 8 |
-| `engine_displacement` | 5.8, 7.5, 5.9 |
-| `fuel_type` | Electric, Gas, Hydrogen Fuel Cell (FCV) |
-| `interior_upholstery` | Nylon Fabric, Leather, PVC |
-| `make` | Kia, Rolls-Royce, Land Rover |
-| `manufacturer_color` | pleasant dangerous darkkhaki, slate magnificent blueviolet, magnetic melodic powderblue |
-| `mfg_color` | magnificent slate mediumpurple, magnificent pretty gray, dangerous soft mediumturquoise |
-| `model` | Cutlass, RAV4, Avenger |
-| `transmission` | Automatic, Manual, Automated Manual |
-| `transmission_abbr` | MT, AM, AT |
-| `trim` | SE, SI, RS |
-| `vin` | Y1DDWREU3E6361812, NXFZBCL62HL326200, XZTC27D57HP900471 |
-| `year` | 1996, 1948, 1926 |
+| `base_color` | teal, coral, cyan |
+| `drivetrain` | 4WD, AWD, FWD |
+| `engine_cylinders` | 6, 5, 8 |
+| `engine_displacement` | 11.3, 7.0, 4.2 |
+| `fuel_type` | Gas, Electric, Hydrogen Fuel Cell (FCV) |
+| `interior_upholstery` | Nylon Fabric, Faux Vinyl, PVC |
+| `make` | Morgan, Peugeot, Land Rover |
+| `manufacturer_color` | magnetic vibrant lawngreen, weak calm mediumvioletred, mysterious dark moccasin |
+| `mfg_color` | magnificent magnetic orchid, slate tranquil oldlace, mysterious royal peru |
+| `model` | Cavalier, Santa Fe, Camaro |
+| `transmission` | Continuously Variable, Manual, Automatic |
+| `transmission_abbr` | AM, AT, MT |
+| `trim` | LT, ES, LS |
+| `vin` | NG4JF3U75WU522074, WM6ZR6HE11T248450, 4E59AVM86KA017870 |
+| `year` | 1937, 1945, 1913 |
 
 ## FFaker::Venue
 
 | Method | Example |
 | ------ | ------- |
-| `name` | Expo CenterNet de Argentina, Feria Internacional de Bilbao, Centro de Eventos Castillo Hidalgo |
+| `name` | Feria Internacional de Galicia, Fundacion de Ferias y Exposiciones de Lugo, Feria Internacional de Bilbao |
 
 ## FFaker::Youtube
 
 | Method | Example |
 | ------ | ------- |
-| `embed_url` | www.youtube.com/embed/gCYcHz2k5x0, www.youtube.com/embed/lWA2pjMjpBs, www.youtube.com/embed/ebXbLfLACGM |
-| `share_url` | youtu.be/rYEDA3JcQqw, youtu.be/DK_0jXPuIr0, youtu.be/yzTuBuRdAyA |
-| `url` | www.youtube.com/watch?v=9bZkp7q19f0, www.youtube.com/watch?v=8UVNT4wvIGY, www.youtube.com/watch?v=yzTuBuRdAyA |
-| `video_id` | CevxZvSJLk8, uelHwf8o7_U, QGJuMBdaqIw |
+| `embed_url` | www.youtube.com/embed/lp-EO5I60KA, www.youtube.com/embed/QGJuMBdaqIw, www.youtube.com/embed/9bZkp7q19f0 |
+| `share_url` | youtu.be/fLexgOxsZu0, youtu.be/YQHsXMglC9A, youtu.be/uO59tfQ2TbA |
+| `url` | www.youtube.com/watch?v=IcrbM1l_BoI, www.youtube.com/watch?v=uxpDa-c-4Mc, www.youtube.com/watch?v=7PCkvCPvDXk |
+| `video_id` | yzTuBuRdAyA, lp-EO5I60KA, fLexgOxsZu0 |
