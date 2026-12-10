@@ -27,13 +27,3 @@ Metrics/CyclomaticComplexity:
 # Configuration parameters: CountComments, CountAsOne, AllowedMethods, AllowedPatterns.
 Metrics/MethodLength:
   Max: 31
-
-# Offense count: 5
-# This cop supports safe autocorrection (--autocorrect).
-Style/RedundantInterpolationUnfreeze:
-  Exclude:
-    - 'lib/ffaker/address.rb'
-    - 'lib/ffaker/address_ua.rb'
-    - 'lib/ffaker/html_ipsum.rb'
-    - 'lib/ffaker/internet_se.rb'
-    - 'lib/ffaker/lorem_ua.rb'
