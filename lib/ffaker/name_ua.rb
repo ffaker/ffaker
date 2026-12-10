@@ -13,7 +13,7 @@ module FFaker
       %i[first_name_male],
       %i[first_name_female],
       %i[first_name_male middle_name_male],
-      %i[first_name_female middle_name_male],
+      %i[first_name_female middle_name_female],
       %i[last_name_male first_name_male],
       %i[last_name_female first_name_female],
       %i[last_name_male first_name_male middle_name_male],
