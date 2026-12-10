@@ -32,6 +32,8 @@ Metrics/AbcSize:
   AllowedPatterns:
     - 'test_'
 Naming/PredicateMethod:
-  Enabled: false
+  AllowedMethods:
+    - call
+    - boolean # FFaker::Boolean.boolean is public API
 Style/RedundantArgument:
   Enabled: false
