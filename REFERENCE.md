@@ -1147,10 +1147,10 @@
 
 | Method | Example |
 | ------ | ------- |
-| `backward` | 2026-02-13, 2026-09-28, 2026-08-12 |
+| `backward` | 2026-02-14, 2026-09-29, 2026-08-13 |
 | `between`(..., ...) |  |
-| `birthday` | 1968-05-14, 1991-03-18, 1999-04-30 |
-| `forward` | 2027-10-02, 2027-08-08, 2027-07-05 |
+| `birthday` | 1968-05-15, 1991-03-19, 1999-05-01 |
+| `forward` | 2027-10-03, 2027-08-09, 2027-07-06 |
 
 ## FFaker::Device
 
@@ -1448,7 +1448,7 @@
 | `blood_type` | B-, O+, A- |
 | `driver_license_category` | C1, B1, C3 |
 | `drivers_license` | 41638411, 337829894340, 94756900893 |
-| `expedition_date` | 2026-06-01, 2022-01-14, 2024-02-17 |
+| `expedition_date` | 2026-06-02, 2022-01-15, 2024-02-18 |
 | `gender` | Mujer, Hombre |
 | `id` | 49036345880, 71819075749, 931664695 |
 
@@ -1456,7 +1456,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `identity_number` | 110376-9880, 130676-957P, 270281-9685 |
+| `identity_number` | 120376-988M, 140676-957B, 280281-968T |
 
 ## FFaker::IdentificationIN
 
@@ -1483,10 +1483,10 @@
 
 | Method | Example |
 | ------ | ------- |
-| `curp` | POUH890922MCHYHN03, KINS780610MDGNKMF4, FOKP240221HNTRNW55 |
+| `curp` | POUH890923MCHYHN03, KINS780610MDGNKMF4, FOKP240222HNTRNW55 |
 | `rfc` | EW&amp;170829Y4W, G&amp;C200811NH8, HJD10071445N |
-| `rfc_persona_fisica` | WOOI771201FUE, KUGÑ120321PAX, SAZU820425WF5 |
-| `rfc_persona_moral` | ÑFU120803ADG, GSH8510045WC, R&amp;H211206GX8 |
+| `rfc_persona_fisica` | WOOI771201FUE, KUGÑ120322PAX, SAZU820426WF5 |
+| `rfc_persona_moral` | ÑFU120803ADG, GSH8510055WC, R&amp;H211206GX8 |
 
 ## FFaker::IdentificationPL
 
@@ -1507,7 +1507,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `file` | #&lt;File:0x000071565c6d6c20&gt;, #&lt;File:0x000071565c6d0e88&gt;, #&lt;File:0x000071565967b198&gt; |
+| `file` | #&lt;File:0x0000000123e2bfe8&gt;, #&lt;File:0x0000000123e262a0&gt;, #&lt;File:0x0000000123e20580&gt; |
 | `url` | https://dummyimage.com/300x300/7feaa8/2a4568.png?text=, https://dummyimage.com/300x300/677085/7d5d48.png?text=, https://dummyimage.com/300x300/773320/907eba.png?text= |
 
 ## FFaker::Internet
