@@ -32,10 +32,8 @@ module FFaker
     # @example
     #   FFaker::LoremFR.sentence #=> "Fût leurs mais oxymore headline."
     def sentence(word_count = 4)
-      s = words(word_count + rand(0..5))
-      s = s.join(' ')
-      s.capitalize!
-      "#{s}."
+      first_word, *last_words = words(word_count + rand(1..5))
+      "#{[first_word.capitalize, *last_words].join(' ')}."
     end
 
     alias phrase sentence
