@@ -10,7 +10,7 @@ ICONS = {
   warning: '❗'
 }.freeze
 
-UTILS_MODULES = %i[ArrayUtils ModuleUtils RandomUtils Random Version].freeze
+UTILS_MODULES = %i[ArrayUtils LoremUtils ModuleUtils RandomUtils Random Version].freeze
 UTILS_METHODS = %i[k underscore fetch_sample rand shuffle unique retry_until luhn_check].freeze
 
 # Get a list of sections
