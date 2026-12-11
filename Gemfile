@@ -20,4 +20,6 @@ end
 
 group :development, :test do
   gem 'minitest'
+  gem 'simplecov', require: false
+  gem 'simplecov-lcov', require: false
 end
