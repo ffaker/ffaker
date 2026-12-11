@@ -7,6 +7,8 @@ module FFaker
     extend self
 
     # @deprecated US sports name. Moved into {SportUS}
+    # @example
+    #   FFaker::Sport.name #=> "Sailing"
     def name
       warn '[name] is deprecated. For US sports please use the SportUS module'
       fetch_sample(NAMES)

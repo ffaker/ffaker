@@ -38,6 +38,9 @@ module FFaker
       # 12-17     Serial number (digits only)
       #
       # I, O and Q are NOT allowed. VIN_VALID_ALPHA has valid alpha characters.
+      #
+      # @example
+      #   FFaker::Vehicle::VIN.vin #=> "A41SLFKX3TL435577"
       def vin
         generated_vin = [world_manufacturer_identifier, vehicle_descriptor, '0', vehicle_identifier].join
 

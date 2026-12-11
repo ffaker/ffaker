@@ -24,6 +24,8 @@ module FFaker
 
     # generate a random phone number
     #
+    # @example
+    #   FFaker::PhoneNumberBR.phone_number #=> "3430041350"
     def phone_number
       rand(0..1).zero? ? home_work_phone_number : mobile_phone_number
     end
@@ -48,6 +50,8 @@ module FFaker
 
     # pick a random phone number with the international prefix code
     #
+    # @example
+    #   FFaker::PhoneNumberBR.international_phone_number #=> "+55325108-8631"
     def international_phone_number
       rand(0..1).zero? ? international_mobile_phone_number : international_home_work_phone_number
     end

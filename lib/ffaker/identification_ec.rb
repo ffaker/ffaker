@@ -8,6 +8,9 @@ module FFaker
 
     # https://medium.com/@bryansuarez/c%C3%B3mo-validar-c%C3%A9dula-y-ruc-en-ecuador-b62c5666186f
     # Cedula de Identificacion
+    #
+    # @example
+    #   FFaker::IdentificationEC.ci #=> "8723732619"
     def ci
       first_digits = ci_digits
       "#{first_digits}#{last_digit(first_digits)}"

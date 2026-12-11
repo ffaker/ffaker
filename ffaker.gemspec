@@ -25,13 +25,14 @@ Gem::Specification.new do |s|
   s.require_paths = %w[lib]
 
   s.rdoc_options = ['--charset=UTF-8']
-  s.extra_rdoc_files = %w[README.md LICENSE Changelog.md]
+  s.extra_rdoc_files = %w[README.md REFERENCE.md LICENSE Changelog.md]
 
-  s.files = `git ls-files lib`.split($INPUT_RECORD_SEPARATOR) + ['Changelog.md', 'LICENSE', 'README.md']
+  s.files = `git ls-files lib`.split($INPUT_RECORD_SEPARATOR) +
+            %w[.yardopts Changelog.md LICENSE README.md REFERENCE.md]
 
   s.metadata = {
     'changelog_uri' => 'https://github.com/ffaker/ffaker/blob/main/Changelog.md',
-    'documentation_uri' => 'https://github.com/ffaker/ffaker/blob/main/REFERENCE.md',
+    'documentation_uri' => 'https://gemdocs.org/gems/ffaker/latest',
     'rubygems_mfa_required' => 'true'
   }
 end

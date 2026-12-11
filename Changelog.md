@@ -1,6 +1,8 @@
 ## development
 
   - Add your change HERE
+  - Link the docs to the YARD API docs on gemdocs.org, and ship REFERENCE.md and .yardopts in the gem so it shows up there [@marocchino]
+  - Add YARD examples to the remaining generator methods [@marocchino]
 
 ## 2.27.0
   - Document the public API with YARD and add a `rake doc` task [@marocchino]

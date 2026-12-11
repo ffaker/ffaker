@@ -17,6 +17,8 @@ module FFaker
     # Return a prefix in MOBILE_OPERATORS_PREFIX
     # @see FFaker::PhoneNumberAU::MOBILE_OPERATORS_PREFIX
     #
+    # @example
+    #   FFaker::PhoneNumberAU.mobile_phone_prefix #=> "04"
     def mobile_phone_prefix
       fetch_sample(MOBILE_OPERATORS_PREFIX)
     end
@@ -24,6 +26,8 @@ module FFaker
     # Return a prefix in HOME_WORK_OPERATORS_PREFIX
     # @see FFaker::PhoneNumberAU::HOME_WORK_OPERATORS_PREFIX
     #
+    # @example
+    #   FFaker::PhoneNumberAU.home_work_phone_prefix #=> "07"
     def home_work_phone_prefix
       fetch_sample(HOME_WORK_OPERATORS_PREFIX)
     end
@@ -40,6 +44,8 @@ module FFaker
     # Generates a general phone number
     #  (0x) xxxx xxxx
     #
+    # @example
+    #   FFaker::PhoneNumberAU.home_work_phone_number #=> "(03) 4191 3063"
     def home_work_phone_number
       FFaker.numerify("(#{home_work_phone_prefix}) #### ####")
     end
@@ -47,11 +53,16 @@ module FFaker
     # Generates a mobile phone number
     # 04xx xxx xxx
     #
+    # @example
+    #   FFaker::PhoneNumberAU.mobile_phone_number #=> "0511 495 074"
     def mobile_phone_number
       FFaker.numerify("#{mobile_phone_prefix}## ### ###")
     end
 
     # generates mobile or home/work number
+    #
+    # @example
+    #   FFaker::PhoneNumberAU.phone_number #=> "0479 150 463"
     def phone_number
       case rand(0..1)
       when 0 then home_work_phone_number

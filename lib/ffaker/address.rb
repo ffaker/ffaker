@@ -11,6 +11,8 @@ module FFaker
     SEC_ADDR = ['Apt. ###', 'Suite ###'].freeze
 
     # @deprecated US specific address info. Moved into {AddressUS}
+    # @example
+    #   FFaker::Address.zip_code #=> "77372"
     def zip_code
       warn '[zip_code] is deprecated. For US addresses please use the AddressUS module'
       FFaker::AddressUS.zip_code
@@ -39,6 +41,8 @@ module FFaker
     end
     # end US deprecation
 
+    # @example
+    #   FFaker::Address.city_prefix #=> "East"
     def city_prefix
       fetch_sample(CITY_PREFIXES)
     end
@@ -119,6 +123,9 @@ module FFaker
 
     # @deprecated UK specific address info. Moved into {AddressUK}
     # UK Variants
+    #
+    # @example
+    #   FFaker::Address.uk_county #=> "Cleveland"
     def uk_county
       warn '[uk_county] is deprecated. For UK addresses please use the AddressUK module'
       FFaker::AddressUK.county
@@ -147,6 +154,8 @@ module FFaker
     end
     # end UK deprecation
 
+    # @example
+    #   FFaker::Address.neighborhood #=> "North Norridge"
     def neighborhood
       fetch_sample(NEIGHBORHOOD)
     end

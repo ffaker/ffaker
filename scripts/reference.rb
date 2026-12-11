@@ -65,7 +65,8 @@ sections = faker_modules.map do |mod|
   lines = []
 
   methods = faker_methods(mod)
-  lines << "## #{mod}"
+  # Explicit anchor: YARD names heading ids differently from GitHub.
+  lines.push("<a id=\"#{mod.to_s.downcase.delete(':')}\"></a>", '', "## #{mod}")
   lines << ''
   lines << '| Method | Example |'
   lines << '| ------ | ------- |'

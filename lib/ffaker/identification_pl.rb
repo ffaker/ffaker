@@ -14,6 +14,9 @@ module FFaker
 
     # Polish national identification number
     # https://en.wikipedia.org/wiki/PESEL
+    #
+    # @example
+    #   FFaker::IdentificationPL.pesel #=> "48903004512"
     def pesel
       date = generate_valid_pesel_date
       birthdate = pesel_birthdate(date)
@@ -24,6 +27,9 @@ module FFaker
 
     # Polish identity card number
     # https://en.wikipedia.org/wiki/Polish_identity_card
+    #
+    # @example
+    #   FFaker::IdentificationPL.identity_card #=> "OQZ705650"
     def identity_card
       letter_part = FFaker.letterify('???').upcase
       number_part = FFaker.numerify('#####')
@@ -35,6 +41,9 @@ module FFaker
 
     # Polish driver's licence number
     # https://en.wikipedia.org/wiki/Driving_licence_in_Poland
+    #
+    # @example
+    #   FFaker::IdentificationPL.drivers_license #=> "44637/87/9657"
     def drivers_license
       FFaker.numerify('#####/##/####')
     end

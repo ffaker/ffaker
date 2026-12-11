@@ -12,6 +12,9 @@ module FFaker
 
     # http://es.wikipedia.org/wiki/Registro_Federal_de_Contribuyentes_(M%C3%A9xico)
     # Registro Federal de Contribuyentes (R.F.C.) para persona física
+    #
+    # @example
+    #   FFaker::IdentificationMX.rfc_persona_fisica #=> "ZADP1002250NP"
     def rfc_persona_fisica
       consonants_n = CONSONANTS + ['Ñ']
       [
@@ -25,6 +28,9 @@ module FFaker
 
     # http://es.wikipedia.org/wiki/Registro_Federal_de_Contribuyentes_(M%C3%A9xico)
     # Registro Federal de Contribuyentes (R.F.C.) para persona moral
+    #
+    # @example
+    #   FFaker::IdentificationMX.rfc_persona_moral #=> "EQN040726OF2"
     def rfc_persona_moral
       consonants_n_amp = CONSONANTS + ['Ñ', '&']
       all_letters = consonants_n_amp + VOWELS
@@ -33,12 +39,18 @@ module FFaker
 
     # http://es.wikipedia.org/wiki/Registro_Federal_de_Contribuyentes_(M%C3%A9xico)
     # Registro Federal de Contribuyentes (R.F.C.)
+    #
+    # @example
+    #   FFaker::IdentificationMX.rfc #=> "LHA011103753"
     def rfc
       fetch_sample([rfc_persona_moral, rfc_persona_fisica])
     end
 
     # http://es.wikipedia.org/wiki/Clave_%C3%9Anica_de_Registro_de_Poblaci%C3%B3n
     # Clave Única de Registro de Población
+    #
+    # @example
+    #   FFaker::IdentificationMX.curp #=> "LUGA170912MQTHDXZ9"
     def curp
       all_letters = CONSONANTS + VOWELS
       hm = %w[H M]

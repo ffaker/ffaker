@@ -13,6 +13,10 @@ module FFaker
     PREFIXES = %w[Sr. Sra. Srita. C.].freeze
 
     # Full name according to gender and prefix, possibly with middle_name
+    #
+    # @example
+    #   FFaker::NameMX.full_name              #=> "Joel Hyatt Lindgren"
+    #   FFaker::NameMX.full_name(:male, true) #=> "C. Eugenio Mosciski Huels"
     def full_name(gender = :any, prefix = false)
       if prefix
         full_name_prefix(gender)
@@ -22,6 +26,9 @@ module FFaker
     end
 
     # Full name with prefix according to gender, possibly with middle_name
+    #
+    # @example
+    #   FFaker::NameMX.full_name_prefix #=> "Sr. Israel Emanuel Mante Mayert"
     def full_name_prefix(gender = :any)
       case gender
       when :any
@@ -36,6 +43,9 @@ module FFaker
     end
 
     # Full name with no prefix according to gender, possibly with middle_name
+    #
+    # @example
+    #   FFaker::NameMX.full_name_no_prefix #=> "Pánfilo Samuel Buckridge Gorczany"
     def full_name_no_prefix(gender = :any)
       case gender
       when :any
@@ -50,6 +60,9 @@ module FFaker
     end
 
     # Male first name and possibly middle name
+    #
+    # @example
+    #   FFaker::NameMX.male_name #=> "Fausto"
     def male_name
       case rand(0..8)
       when 0, 5 then "#{first_name(:male)} #{middle_name(:male)}"
@@ -58,6 +71,9 @@ module FFaker
     end
 
     # Female first name and possibly middle name
+    #
+    # @example
+    #   FFaker::NameMX.female_name #=> "Itzel"
     def female_name
       case rand(0..8)
       when 0, 5 then "#{first_name(:female)} #{middle_name(:female)}"
@@ -66,6 +82,10 @@ module FFaker
     end
 
     # A single name according to gender parameter
+    #
+    # @example
+    #   FFaker::NameMX.name          #=> "Josué"
+    #   FFaker::NameMX.name(:female) #=> "Adelina"
     def name(gender = :any)
       case gender
       when :any then rand(0..1).zero? ? name(:male) : name(:female)
@@ -78,6 +98,9 @@ module FFaker
     alias first_name name
 
     # Father's and mother's last name
+    #
+    # @example
+    #   FFaker::NameMX.paternal_last_names #=> "Stiedemann Blanda"
     def paternal_last_names
       "#{last_name} #{last_name}"
     end

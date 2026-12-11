@@ -203,6 +203,8 @@
  * [FFaker::Venue](#ffakervenue)
  * [FFaker::Youtube](#ffakeryoutube)
 
+<a id="ffakeraws"></a>
+
 ## FFaker::AWS
 
 | Method | Example |
@@ -211,6 +213,8 @@
 | `instance_type` | cc1.4xlarge, m4.10xlarge, m2.2xlarge |
 | `offering_type` | Heavy Utilization, Medium Utilization, Light Utilization |
 | `product_description` | Windows (Amazon VPC), Windows with SQL Server Standard, Linux/UNIX (Amazon VPC) |
+
+<a id="ffakeraddress"></a>
 
 ## FFaker::Address
 
@@ -234,6 +238,8 @@
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
+
+<a id="ffakeraddressau"></a>
 
 ## FFaker::AddressAU
 
@@ -263,6 +269,8 @@
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
 
+<a id="ffakeraddressbe"></a>
+
 ## FFaker::AddressBE
 
 | Method | Example |
@@ -288,6 +296,8 @@
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | 8588, 1048, 2636 |
+
+<a id="ffakeraddressbr"></a>
 
 ## FFaker::AddressBR
 
@@ -318,6 +328,8 @@
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | 92058-218, 32301-109, 36586-687 |
 
+<a id="ffakeraddressca"></a>
+
 ## FFaker::AddressCA
 
 | Method | Example |
@@ -344,6 +356,8 @@
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
 
+<a id="ffakeraddressch"></a>
+
 ## FFaker::AddressCH
 
 | Method | Example |
@@ -368,6 +382,8 @@
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
+
+<a id="ffakeraddresschde"></a>
 
 ## FFaker::AddressCHDE
 
@@ -395,6 +411,8 @@
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
 
+<a id="ffakeraddresschfr"></a>
+
 ## FFaker::AddressCHFR
 
 | Method | Example |
@@ -421,6 +439,8 @@
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
 
+<a id="ffakeraddresschit"></a>
+
 ## FFaker::AddressCHIT
 
 | Method | Example |
@@ -446,6 +466,8 @@
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
+
+<a id="ffakeraddressda"></a>
 
 ## FFaker::AddressDA
 
@@ -475,6 +497,8 @@
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | 0588, 0683, 2363 |
 
+<a id="ffakeraddressde"></a>
+
 ## FFaker::AddressDE
 
 | Method | Example |
@@ -498,6 +522,8 @@
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | 87734, 80241, 77136 |
+
+<a id="ffakeraddressfi"></a>
 
 ## FFaker::AddressFI
 
@@ -525,6 +551,8 @@
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | 43326, 17936, 62404 |
 
+<a id="ffakeraddressfr"></a>
+
 ## FFaker::AddressFR
 
 | Method | Example |
@@ -551,6 +579,8 @@
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
 
+<a id="ffakeraddressgr"></a>
+
 ## FFaker::AddressGR
 
 | Method | Example |
@@ -575,6 +605,8 @@
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | 57648, 16799, 91394 |
+
+<a id="ffakeraddressid"></a>
 
 ## FFaker::AddressID
 
@@ -602,6 +634,8 @@
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | 05260, 88441, 15105 |
+
+<a id="ffakeraddressin"></a>
 
 ## FFaker::AddressIN
 
@@ -633,6 +667,8 @@
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | 129240, 420917, 171670 |
 
+<a id="ffakeraddressit"></a>
+
 ## FFaker::AddressIT
 
 | Method | Example |
@@ -642,6 +678,8 @@
 | `postal_code` | 16258, 26949, 49986 |
 | `region` | Valle d'Aosta, Basilicata, Liguria |
 | `street_address` | 09, via Natalia Rizzo, 8604 piazzale Carolina Patrizi, 8-95 viale Claudia Coppola |
+
+<a id="ffakeraddressja"></a>
 
 ## FFaker::AddressJA
 
@@ -679,6 +717,8 @@
 | `ward` | 中央区, 南区, 垂水区 |
 | `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
 
+<a id="ffakeraddresskr"></a>
+
 ## FFaker::AddressKR
 
 | Method | Example |
@@ -697,6 +737,8 @@
 | `street` | 장준7가, 우철9가, 인직가 |
 | `town` | 상민동, 창연동, 필승리 |
 
+<a id="ffakeraddressmx"></a>
+
 ## FFaker::AddressMX
 
 | Method | Example |
@@ -706,6 +748,8 @@
 | `state` | Baja California Sur, Hidalgo, Campeche |
 | `state_abbr` | TAMPS, COAH, QRO |
 | `zip_code` | 56485, 74311, 34730 |
+
+<a id="ffakeraddressnl"></a>
 
 ## FFaker::AddressNL
 
@@ -732,6 +776,8 @@
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | 8253 QE, 3762 ZM, 8456 EW |
 
+<a id="ffakeraddresspl"></a>
+
 ## FFaker::AddressPL
 
 | Method | Example |
@@ -753,6 +799,8 @@
 | `voivodeship_abbr` | PM, WP, MA |
 | `voivodeship_capital_city` | Bydgoszcz, Rzeszów, Kraków |
 | `zip_code` | 95-655, 98-196, 93-758 |
+
+<a id="ffakeraddressru"></a>
 
 ## FFaker::AddressRU
 
@@ -778,6 +826,8 @@
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | 868926, 254241, 594992 |
+
+<a id="ffakeraddressse"></a>
 
 ## FFaker::AddressSE
 
@@ -805,6 +855,8 @@
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | 57581, 89906, 48 041 |
 
+<a id="ffakeraddresssn"></a>
+
 ## FFaker::AddressSN
 
 | Method | Example |
@@ -831,6 +883,8 @@
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
 
+<a id="ffakeraddressua"></a>
+
 ## FFaker::AddressUA
 
 | Method | Example |
@@ -843,6 +897,8 @@
 | `street_address` | вул. Ліста, 8, вул. Нижанківського, 987, вул. Вічева, 2 |
 | `street_name` | вул. Брюховичів, вул. Вузька, вул. Вічева |
 | `zip_code` | 15903, 29319, 39006 |
+
+<a id="ffakeraddressuk"></a>
 
 ## FFaker::AddressUK
 
@@ -868,6 +924,8 @@
 | `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
+
+<a id="ffakeraddressus"></a>
 
 ## FFaker::AddressUS
 
@@ -897,6 +955,8 @@
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | 36735, 33668, 23487 |
 
+<a id="ffakeraddressvn"></a>
+
 ## FFaker::AddressVN
 
 | Method | Example |
@@ -923,6 +983,8 @@
 | `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
 | `zip_code` | 254824, 539606, 744080 |
 
+<a id="ffakerairline"></a>
+
 ## FFaker::Airline
 
 | Method | Example |
@@ -930,11 +992,15 @@
 | `flight_number` | TO 595, LH 1230, NO 1357 |
 | `name` | Aer Lingus, Lot Polish Airlines, Tuifly Gmbh |
 
+<a id="ffakeranimal"></a>
+
 ## FFaker::Animal
 
 | Method | Example |
 | ------ | ------- |
 | `common_name` | ❗ *[common_name] is deprecated. For animal name in english please use the AnimalUS module* |
+
+<a id="ffakeranimalbr"></a>
 
 ## FFaker::AnimalBR
 
@@ -942,11 +1008,15 @@
 | ------ | ------- |
 | `common_name` | Rena, Guará:, Lêmure |
 
+<a id="ffakeranimalcn"></a>
+
 ## FFaker::AnimalCN
 
 | Method | Example |
 | ------ | ------- |
 | `common_name` | 猴, 野鸡, 树懒 |
+
+<a id="ffakeranimales"></a>
 
 ## FFaker::AnimalES
 
@@ -954,11 +1024,15 @@
 | ------ | ------- |
 | `common_name` | Mamut, Sello, Loro |
 
+<a id="ffakeranimalpl"></a>
+
 ## FFaker::AnimalPL
 
 | Method | Example |
 | ------ | ------- |
 | `common_name` | Nocek, Pijawka, Mysz |
+
+<a id="ffakeranimalus"></a>
 
 ## FFaker::AnimalUS
 
@@ -966,11 +1040,15 @@
 | ------ | ------- |
 | `common_name` | Koala, Ostrich, Eel |
 
+<a id="ffakeravatar"></a>
+
 ## FFaker::Avatar
 
 | Method | Example |
 | ------ | ------- |
 | `image` | https://robohash.org/ducimusevenietdistinctio.png?size=300x300, https://robohash.org/cumistea.png?size=300x300, https://robohash.org/dictaconsequunturalias.png?size=300x300 |
+
+<a id="ffakerbaconipsum"></a>
 
 ## FFaker::BaconIpsum
 
@@ -986,6 +1064,8 @@
 | `word` | brisket, sausage, frankfurter |
 | `words` | swine, prosciutto, boudin, hamburger, drumstick, ham hock, beef ribs, leberkas, beef |
 
+<a id="ffakerbank"></a>
+
 ## FFaker::Bank
 
 | Method | Example |
@@ -998,12 +1078,16 @@
 | `loan_interest_rate` | 1.82, 9.07, 11.41 |
 | `loan_term` | 48, 24, 12 |
 
+<a id="ffakerbankus"></a>
+
 ## FFaker::BankUS
 
 | Method | Example |
 | ------ | ------- |
 | `account_number` | 692073786, 996299598116189, 0719671117370 |
 | `routing_number` | 272003864, 071637981, 069771752 |
+
+<a id="ffakerbook"></a>
 
 ## FFaker::Book
 
@@ -1017,6 +1101,8 @@
 | `orly_cover` | https://orly-appstore.herokuapp.com/generate?title=American+Thief&amp;top_text=Christian+literature&amp;author=Delicia+Brakus&amp;image_code=11&amp;theme=3, https://orly-appstore.herokuapp.com/generate?title=Blonde+Man&amp;top_text=Gothic+fiction&amp;author=Gemma+Wisozk&amp;image_code=38&amp;theme=13, https://orly-appstore.herokuapp.com/generate?title=War+of+the+Forbidden+Pickpocket&amp;top_text=Gospel&amp;author=Eloisa+Jast&amp;image_code=34&amp;theme=7 |
 | `title` | Champagne Brains, Hungry Rain, Season of the Forbidden Identity |
 
+<a id="ffakerboolean"></a>
+
 ## FFaker::Boolean
 
 | Method | Example |
@@ -1025,6 +1111,8 @@
 | `maybe` | false, true |
 | `random` | true, false |
 | `sample` | false, true |
+
+<a id="ffakercheesylingo"></a>
 
 ## FFaker::CheesyLingo
 
@@ -1036,12 +1124,16 @@
 | `word` | elastic, toast!, grated |
 | `words` | smoked, alpine, sharp, elastic, fat, Emmentaler, briney, cottage cheese, blue, fat, cheese, artisan, Gouda, sharp, cheesed |
 
+<a id="ffakercode"></a>
+
 ## FFaker::Code
 
 | Method | Example |
 | ------ | ------- |
 | `ean` | 6391086313295, 3920390409108, 7143304884839 |
 | `npi` | 2163588587, 3390673762, 9519004151 |
+
+<a id="ffakercolor"></a>
 
 ## FFaker::Color
 
@@ -1058,17 +1150,23 @@
 | `rgba_array` | 231, 103, 28, 0.25, 3, 14, 78, 0.82, 139, 186, 251, 0.95 |
 | `rgba_list` | 180,92,129,0.45, 221,249,96,0.35, 122,217,134,0.94 |
 
+<a id="ffakercolorpl"></a>
+
 ## FFaker::ColorPL
 
 | Method | Example |
 | ------ | ------- |
 | `name` | jagodowy, kremowy, lawendowy |
 
+<a id="ffakercolorua"></a>
+
 ## FFaker::ColorUA
 
 | Method | Example |
 | ------ | ------- |
 | `name` | блаватний, сливовий, нефритовий |
+
+<a id="ffakercompany"></a>
 
 ## FFaker::Company
 
@@ -1080,6 +1178,8 @@
 | `position` | Division Secretary, Executive Director, General Vice Manager |
 | `suffix` | Inc, and Sons, LLC |
 
+<a id="ffakercompanycn"></a>
+
 ## FFaker::CompanyCN
 
 | Method | Example |
@@ -1087,6 +1187,8 @@
 | `name` | 方桦科技公司, 宥毓网络公司, 智泰网络公司 |
 | `suffix` | 公司, 有限公司 |
 | `type` | 电器, 科技, 食品 |
+
+<a id="ffakercompanyfr"></a>
 
 ## FFaker::CompanyFR
 
@@ -1097,6 +1199,8 @@
 | `siret` | 96386713000451, 34137516000536, 50327543000885 |
 | `suffix` | SA, SARL, Groupe |
 
+<a id="ffakercompanyit"></a>
+
 ## FFaker::CompanyIT
 
 | Method | Example |
@@ -1106,12 +1210,16 @@
 | `prefix` | Studio Tecnico, Laboratorio, Studio Legale |
 | `suffix` | S.p.a., Avvocati, s.n.c. |
 
+<a id="ffakercompanyja"></a>
+
 ## FFaker::CompanyJA
 
 | Method | Example |
 | ------ | ------- |
 | `name` | 片山株式会社, 小出株式会社, 親泊ホールディングス |
 | `position` | 会長, 契約社員, 係長 |
+
+<a id="ffakercompanyse"></a>
 
 ## FFaker::CompanySE
 
@@ -1120,22 +1228,30 @@
 | `name` | Adams-Friesen, Nader Aktiebolag, Jacobson-Hegmann AB |
 | `suffix` | Ab, AB, Aktiebolag |
 
+<a id="ffakerconference"></a>
+
 ## FFaker::Conference
 
 | Method | Example |
 | ------ | ------- |
 | `name` | Dealing With Harassment in the Workplace - HR Webinar By ComplianceOnline, Restaurant Development Summit, Exploration Production Technology Summit 2011 |
 
+<a id="ffakercoursesfr"></a>
+
 ## FFaker::CoursesFR
 
 | Method | Example |
 | ------ | ------- |
+
+<a id="ffakercrypto"></a>
 
 ## FFaker::Crypto
 
 | Method | Example |
 | ------ | ------- |
 | `sha256` | ec086e2dfb19b0afc89ca4d8a0f9a83e9ad6cbf62df8c08ccf4156143648a2f9, 97a50d3f2fc3be2f0f29063f4917288cf51f7fc7079bbbbeed465843dd4261d9, e65a713b7dd445fbe1c888ae45275ae759f37d84abfdbee86105c817318f3f6e |
+
+<a id="ffakercurrency"></a>
 
 ## FFaker::Currency
 
@@ -1144,6 +1260,8 @@
 | `code` | EGP, KGS, CLP |
 | `name` | Colombian Peso Unidad de Valor Real, Yuan Renminbi, Zambian Kwacha |
 | `symbol` | ฿, $, ₺ |
+
+<a id="ffakerdate"></a>
 
 ## FFaker::Date
 
@@ -1154,6 +1272,8 @@
 | `birthday` | 1968-05-15, 1991-03-19, 1999-05-01 |
 | `forward` | 2027-10-03, 2027-08-09, 2027-07-06 |
 
+<a id="ffakerdevice"></a>
+
 ## FFaker::Device
 
 | Method | Example |
@@ -1163,6 +1283,8 @@
 | `name` | iPhone 15 Pro, iPhone 11, Mi 11 Lite |
 | `platform` | iOS, Web, Android |
 | `version` | 15.0, 10.4, 14.1 |
+
+<a id="ffakerdizzleipsum"></a>
 
 ## FFaker::DizzleIpsum
 
@@ -1178,6 +1300,8 @@
 | `word` | zig zag smoke, Long Beach, you talk too much |
 | `words` | feel the breeze, bionic, may I, gold chain, it's 1993, Snoop, Long Beach, drizzle, feel the breeze |
 
+<a id="ffakereducation"></a>
+
 ## FFaker::Education
 
 | Method | Example |
@@ -1189,6 +1313,8 @@
 | `school_generic_name` | Wyoming, Georgia, Lakecrest |
 | `school_name` | Riverdale, Redpoint, Northshire |
 
+<a id="ffakereducationcn"></a>
+
 ## FFaker::EducationCN
 
 | Method | Example |
@@ -1197,6 +1323,8 @@
 | `location` | 西北, 黑龙江, 天津 |
 | `major` | 物业管理, 采购管理, 中国少数民族语言文学 |
 | `school` | 山东林业大学衢州分校, 江西师范大学, 阳江交通大学 |
+
+<a id="ffakerfilesystem"></a>
 
 ## FFaker::Filesystem
 
@@ -1207,6 +1335,8 @@
 | `file_name` | suscipit/nostrum/aperiam/dicta.pptx, cumque/error/officia/aut.mp4, iusto/a/expedita/fugit.txt |
 | `mime_type` | image/png, application/EDI-X12, text/css |
 
+<a id="ffakerfood"></a>
+
 ## FFaker::Food
 
 | Method | Example |
@@ -1216,6 +1346,8 @@
 | `ingredient` | Calf liver, Radish, Gumbo File |
 | `meat` | Pork, Ostrich, Goose Liver |
 | `vegetable` | Samphire, Parsnip, Sea lettuce |
+
+<a id="ffakerfoodpl"></a>
 
 ## FFaker::FoodPL
 
@@ -1233,6 +1365,8 @@
 | `unprocessed` | ananas, fasola, szpinak |
 | `vegetable` | ciecierzyca, pietruszka, rzodkiewka |
 
+<a id="ffakerfreedomipsum"></a>
+
 ## FFaker::FreedomIpsum
 
 | Method | Example |
@@ -1247,6 +1381,8 @@
 | `word` | constitutional rights, the media, automatic rifle |
 | `words` | mission accomplished, Dale Earnhardt Jr, capitalism, controversial, Mountain Dew, DiGiorno, USA-4-Life-Bro, hot dogs, 85oz soda |
 
+<a id="ffakergame"></a>
+
 ## FFaker::Game
 
 | Method | Example |
@@ -1254,6 +1390,8 @@
 | `category` | Aviation / Flight, Number, Movies / TV / Radio theme |
 | `mechanic` | Line of Sight, Trading, Command Cards |
 | `title` | A Fistful of Green Friday, Little City, Marvelous Brain |
+
+<a id="ffakergender"></a>
 
 ## FFaker::Gender
 
@@ -1264,6 +1402,8 @@
 | `random` | bi-gender, androgyne, non-binary |
 | `sample` | non-binary, androgyne, bi-gender |
 
+<a id="ffakergenderbr"></a>
+
 ## FFaker::GenderBR
 
 | Method | Example |
@@ -1271,6 +1411,8 @@
 | `maybe` | feminino, masculino |
 | `random` | feminino, masculino |
 | `sample` | masculino, feminino |
+
+<a id="ffakergendercn"></a>
 
 ## FFaker::GenderCN
 
@@ -1280,6 +1422,8 @@
 | `random` | 男, 女 |
 | `sample` | 男, 女 |
 
+<a id="ffakergenderid"></a>
+
 ## FFaker::GenderID
 
 | Method | Example |
@@ -1287,6 +1431,8 @@
 | `maybe` | perempuan, laki-laki |
 | `random` | laki-laki, perempuan |
 | `sample` | laki-laki, perempuan |
+
+<a id="ffakergenderit"></a>
 
 ## FFaker::GenderIT
 
@@ -1296,6 +1442,8 @@
 | `random` | maschio, femmina |
 | `sample` | femmina, maschio |
 
+<a id="ffakergenderja"></a>
+
 ## FFaker::GenderJA
 
 | Method | Example |
@@ -1303,6 +1451,8 @@
 | `maybe` | 女, 男 |
 | `random` | 女, 男 |
 | `sample` | 女, 男 |
+
+<a id="ffakergenderjp"></a>
 
 ## FFaker::GenderJP
 
@@ -1312,6 +1462,8 @@
 | `random` | 女, 男 |
 | `sample` | 女, 男 |
 
+<a id="ffakergenderkr"></a>
+
 ## FFaker::GenderKR
 
 | Method | Example |
@@ -1320,6 +1472,8 @@
 | `random` | 녀, 남 |
 | `sample` | 녀, 남 |
 
+<a id="ffakergenderpl"></a>
+
 ## FFaker::GenderPL
 
 | Method | Example |
@@ -1327,6 +1481,8 @@
 | `maybe` | mężczyzna, kobieta |
 | `random` | kobieta, mężczyzna |
 | `sample` | mężczyzna, kobieta |
+
+<a id="ffakergenderru"></a>
 
 ## FFaker::GenderRU
 
@@ -1337,6 +1493,8 @@
 | `random` | женщина, агендер, мужчина |
 | `sample` | агендер, женщина, нонбайнари |
 
+<a id="ffakergeolocation"></a>
+
 ## FFaker::Geolocation
 
 | Method | Example |
@@ -1345,11 +1503,15 @@
 | `lat` | 40.5998084142575, 41.4811, 40.7490546706085 |
 | `lng` | -80.1410980224609, -122.094516147761, -122.340967372417 |
 
+<a id="ffakerguid"></a>
+
 ## FFaker::Guid
 
 | Method | Example |
 | ------ | ------- |
 | `guid` | ❗ *[guid] is deprecated. Use the UUID.uuidv4 method instead.* |
+
+<a id="ffakerhtmlipsum"></a>
 
 ## FFaker::HTMLIpsum
 
@@ -1367,6 +1529,8 @@
 | `ul_long` | &lt;ul&gt;&lt;li&gt;Rerum ab est quisquam ullam. Laborum molestias quo eaque consequatur sed. Earum labore eveniet totam similique odit. Porro ea quod officiis magnam veritatis aliquam.&lt;/li&gt;&lt;li&gt;Consequuntur voluptas vitae magni ut illo labore eligendi aperiam. Quis quasi est totam suscipit minima delectus. Saepe suscipit omnis voluptates sed vero aut. Asperiores sed atque maiores earum non.&lt;/li&gt;&lt;li&gt;Eum voluptate assumenda perferendis adipisci iusto soluta recusandae. Inventore autem omnis animi illum natus. Sint facere sit voluptates nesciunt. Quidem rem earum quasi cum accusantium.&lt;/li&gt;&lt;/ul&gt;, &lt;ul&gt;&lt;li&gt;Nihil sequi quisquam magnam dolor placeat tempora natus. Alias maxime voluptatum nostrum sint. Temporibus tempore sunt iure ipsa quas ex id.&lt;/li&gt;&lt;li&gt;Quis perferendis nostrum iste mollitia ipsam saepe quam magni. Veniam illo dolore odio perspiciatis dolorem velit. Libero quia quis neque exercitationem nulla dolorem eaque. Non iste odio voluptas omnis quasi explicabo quis.&lt;/li&gt;&lt;li&gt;Accusantium molestiae perspiciatis at doloribus velit voluptatem quia. Asperiores maxime ea occaecati dolorum veniam officia magni.&lt;/li&gt;&lt;/ul&gt;, &lt;ul&gt;&lt;li&gt;Reiciendis quae aliquid natus eligendi ducimus. Laudantium cupiditate hic eligendi fugit at illum.&lt;/li&gt;&lt;li&gt;Blanditiis laudantium asperiores officiis aperiam neque facilis. Corporis quaerat nesciunt error fugit.&lt;/li&gt;&lt;li&gt;Recusandae nobis ipsum deleniti placeat eligendi. Facere distinctio fuga consectetur aliquam cumque.&lt;/li&gt;&lt;/ul&gt; |
 | `ul_short` | &lt;ul&gt;&lt;li&gt;Eius ea rem.&lt;/li&gt;&lt;li&gt;Tempora minima alias.&lt;/li&gt;&lt;li&gt;Facere fugiat minima placeat vitae.&lt;/li&gt;&lt;/ul&gt;, &lt;ul&gt;&lt;li&gt;Tempore quidem harum magni praesentium cum pariatur.&lt;/li&gt;&lt;li&gt;Expedita amet iste hic perspiciatis consectetur autem.&lt;/li&gt;&lt;li&gt;Est quibusdam nisi enim explicabo.&lt;/li&gt;&lt;/ul&gt;, &lt;ul&gt;&lt;li&gt;Consequuntur dignissimos dolorum impedit.&lt;/li&gt;&lt;li&gt;Vel voluptatem consectetur nemo ex deserunt nisi.&lt;/li&gt;&lt;li&gt;Explicabo similique aperiam qui esse magni doloribus.&lt;/li&gt;&lt;/ul&gt; |
 
+<a id="ffakerhealthcareipsum"></a>
+
 ## FFaker::HealthcareIpsum
 
 | Method | Example |
@@ -1381,11 +1545,15 @@
 | `word` | out-of-pocket costs, network provider, health savings account |
 | `words` | health care provider, well-baby care, discharge planning, portability, service area, deductible carry over credit, case manager, impaired risk, underwriting |
 
+<a id="ffakerhealthcareru"></a>
+
 ## FFaker::HealthcareRU
 
 | Method | Example |
 | ------ | ------- |
 | `doctor_specialization` | Гинеколог-онколог, Стоматолог-имплантолог, Фитотерапевт |
+
+<a id="ffakerhipsteripsum"></a>
 
 ## FFaker::HipsterIpsum
 
@@ -1401,6 +1569,8 @@
 | `word` | bicycle rights, squid, Shoreditch |
 | `words` | photo booth, vice, seitan, whatever, craft beer, +1, Four Loko, cardigan, gluten-free |
 
+<a id="ffakeridentification"></a>
+
 ## FFaker::Identification
 
 | Method | Example |
@@ -1409,6 +1579,8 @@
 | `ethnicity` | Multiracial, Hispanic, Caucasian |
 | `gender` | Female, Male |
 | `ssn` | 788-89-0175, 966-97-7682, 464-75-3231 |
+
+<a id="ffakeridentificationbr"></a>
 
 ## FFaker::IdentificationBR
 
@@ -1424,11 +1596,15 @@
 | `pretty_rg` | 610.110.064, 391.890.236, 756.430.946 |
 | `rg` | 690337560, 809613209, 420906436 |
 
+<a id="ffakeridentificationcu"></a>
+
 ## FFaker::IdentificationCU
 
 | Method | Example |
 | ------ | ------- |
 | `ci` | 73081358087, 15080467955, 16062927724 |
+
+<a id="ffakeridentificationec"></a>
 
 ## FFaker::IdentificationEC
 
@@ -1436,11 +1612,15 @@
 | ------ | ------- |
 | `ci` | 5326928453, 0319706990, 3731403055 |
 
+<a id="ffakeridentificationes"></a>
+
 ## FFaker::IdentificationES
 
 | Method | Example |
 | ------ | ------- |
 | `gender` | Hombre, Mujer |
+
+<a id="ffakeridentificationescl"></a>
 
 ## FFaker::IdentificationESCL
 
@@ -1448,6 +1628,8 @@
 | ------ | ------- |
 | `gender` | Hombre, Mujer |
 | `rut` | 9086522-6, 1495082-6, 14999836-5 |
+
+<a id="ffakeridentificationesco"></a>
 
 ## FFaker::IdentificationESCO
 
@@ -1460,17 +1642,23 @@
 | `gender` | Hombre, Mujer |
 | `id` | 458807181, 0757493, 3166469 |
 
+<a id="ffakeridentificationfi"></a>
+
 ## FFaker::IdentificationFI
 
 | Method | Example |
 | ------ | ------- |
 | `identity_number` | 091002A9567, 170575-965F, 030899-9375 |
 
+<a id="ffakeridentificationin"></a>
+
 ## FFaker::IdentificationIN
 
 | Method | Example |
 | ------ | ------- |
 | `aadhaar` | 121652521745, 269021667761, 510068498551 |
+
+<a id="ffakeridentificationit"></a>
 
 ## FFaker::IdentificationIT
 
@@ -1481,11 +1669,15 @@
 | `gender` | Maschio, Femmina |
 | `ssn` | 25872119389178845886, 08873663997905331915, 33818591865323714124 |
 
+<a id="ffakeridentificationkr"></a>
+
 ## FFaker::IdentificationKR
 
 | Method | Example |
 | ------ | ------- |
 | `rrn` | 700604-1925722, 910327-2887878, 750824-2737651 |
+
+<a id="ffakeridentificationmx"></a>
 
 ## FFaker::IdentificationMX
 
@@ -1496,6 +1688,8 @@
 | `rfc_persona_fisica` | WOOI771201FUE, KUGÑ120322PAX, SAZU820426WF5 |
 | `rfc_persona_moral` | ÑFU120803ADG, GSH8510055WC, R&amp;H211206GX8 |
 
+<a id="ffakeridentificationpl"></a>
+
 ## FFaker::IdentificationPL
 
 | Method | Example |
@@ -1505,11 +1699,15 @@
 | `identity_card` | KQV016703, AFL010803, GJM612141 |
 | `pesel` | 06302860492, 66011522382, 93100593406 |
 
+<a id="ffakeridentificationtw"></a>
+
 ## FFaker::IdentificationTW
 
 | Method | Example |
 | ------ | ------- |
 | `id` | G154724601, L248084833, R149046956 |
+
+<a id="ffakerimage"></a>
 
 ## FFaker::Image
 
@@ -1517,6 +1715,8 @@
 | ------ | ------- |
 | `file` | #&lt;File:0x0000000123df9930&gt;, #&lt;File:0x0000000123df38f0&gt;, #&lt;File:0x0000000123cfdc70&gt; |
 | `url` | https://dummyimage.com/300x300/7feaa8/2a4568.png?text=, https://dummyimage.com/300x300/677085/7d5d48.png?text=, https://dummyimage.com/300x300/773320/907eba.png?text= |
+
+<a id="ffakerinternet"></a>
 
 ## FFaker::Internet
 
@@ -1536,6 +1736,8 @@
 | `slug` | reiciendis_possimus, expedita-inventore, modi_suscipit |
 | `uri`(...) |  |
 | `user_name` | marlin_waters, santina_frami, preston |
+
+<a id="ffakerinternetse"></a>
 
 ## FFaker::InternetSE
 
@@ -1563,6 +1765,8 @@
 | `user_name_variant_long` | britt.thiel, mittie_paucek, kelly.harris |
 | `user_name_variant_short` | deena, jospeh, grady |
 
+<a id="ffakerjojo"></a>
+
 ## FFaker::JoJo
 
 | Method | Example |
@@ -1572,11 +1776,15 @@
 | `last_name` | Q, Nigatake, Hazekura |
 | `stand` | Mr.President, Anubis, The Hand |
 
+<a id="ffakerjob"></a>
+
 ## FFaker::Job
 
 | Method | Example |
 | ------ | ------- |
 | `title` | Senior Group Liason, Forward Program Developer, Forward Brand Producer |
+
+<a id="ffakerjobbr"></a>
 
 ## FFaker::JobBR
 
@@ -1584,11 +1792,15 @@
 | ------ | ------- |
 | `title` | Caixa, Arquiteto, Presidente |
 
+<a id="ffakerjobcn"></a>
+
 ## FFaker::JobCN
 
 | Method | Example |
 | ------ | ------- |
 | `title` | 保姆, 护师, 市场实习生 |
+
+<a id="ffakerjobfr"></a>
 
 ## FFaker::JobFR
 
@@ -1596,11 +1808,15 @@
 | ------ | ------- |
 | `title` | superviseur general des services informatiquues, superviseur de la protection civile, chef associé du management de la qualité |
 
+<a id="ffakerjobit"></a>
+
 ## FFaker::JobIT
 
 | Method | Example |
 | ------ | ------- |
 | `title` | Quartiere Dati pianificatore, Globale Marketing Sviluppatore, Capo Divisione Assistente |
+
+<a id="ffakerjobja"></a>
 
 ## FFaker::JobJA
 
@@ -1608,11 +1824,15 @@
 | ------ | ------- |
 | `title` | トリマー, CGデザイナー, 薬剤師 |
 
+<a id="ffakerjobkr"></a>
+
 ## FFaker::JobKR
 
 | Method | Example |
 | ------ | ------- |
 | `title` | 위관급 장교, 연선기 조작원, 카지노 딜러 |
+
+<a id="ffakerjobtw"></a>
 
 ## FFaker::JobTW
 
@@ -1620,11 +1840,15 @@
 | ------ | ------- |
 | `title` | 日文老師, 公共衛生醫師, 髮型設計師 |
 
+<a id="ffakerjobvn"></a>
+
 ## FFaker::JobVN
 
 | Method | Example |
 | ------ | ------- |
 | `title` | trắc Bất động sản, quản lý quỹ, nhà viết kịch |
+
+<a id="ffakerlocale"></a>
 
 ## FFaker::Locale
 
@@ -1632,6 +1856,8 @@
 | ------ | ------- |
 | `code` | WO, HR, AR |
 | `language` | Spanish, Interlingua, Norwegian |
+
+<a id="ffakerlorem"></a>
 
 ## FFaker::Lorem
 
@@ -1647,6 +1873,8 @@
 | `word` | animi, odit, aut |
 | `words` | voluptate, amet, ipsum, voluptates, laudantium, magnam, esse, molestias, maiores |
 
+<a id="ffakerloremar"></a>
+
 ## FFaker::LoremAR
 
 | Method | Example |
@@ -1659,6 +1887,8 @@
 | `sentences` | الذرية والعتاد كلّ كلّ., ثم ما تعديل تم, إذ ما, بها لمّ., عدد, جيما لقوات بل إستيلاء., بـ ضمنها الله عدم السادس غرّة، ان ستالينجراد, تونس., في, كان كل, بالولايات تم إيطاليا عن بـ, وحرمان., ضرب, النفط, هو جسيمة تعديل قد., وانتهاءً و إحتار حتى إذ, يكن, القوقازية., ما لم يذكر فعل, الولايات., الحلفاء مع الذرية ليبين ساعة. |
 | `word` | قد, كلّ, باستسلام |
 | `words` | الإتفاقية, والحزب, أن, تسبب, بـ, بها, أي, وبحلول, مع |
+
+<a id="ffakerlorembr"></a>
 
 ## FFaker::LoremBR
 
@@ -1674,6 +1904,8 @@
 | `word` | reais, falham, desfrutar |
 | `words` | dor, hora, dos, que, desejo, buscar, dizer, pelo, completo |
 
+<a id="ffakerloremcn"></a>
+
 ## FFaker::LoremCN
 
 | Method | Example |
@@ -1684,6 +1916,8 @@
 | `sentences` | 冰天雪地惊涛骇浪五彩缤纷顺手牵羊鸡飞蛋打闷闷不乐鸡犬不宁,, 泪如雨下人山人海数不胜数聚精会神风和日丽不可胜数,, 春风轻拂迫在眉睫三生有幸生机勃勃十年寒窗,, 千姿百态鸡犬不宁疾走如飞李白桃红不胜枚举,, 半信半疑摩肩接踵扑哧挥金如土齐心协力一丝不苟,, 连绵不断雪花飞舞星光熠熠一诺千金前倨后恭愁眉苦脸震耳欲聋门口罗雀五大三粗,, 六根清净大名鼎鼎乳白当午日明千锤百炼,, 舍己为人十分可恶五体投地人声鼎沸追悔莫及中午时分,, 史无前例左顾右盼绿阴如盖光阴似箭金灿灿, |
 | `word` | 怒目而视, 不闻不问, 乳白 |
 | `words` | 难舍难分, 李白桃红, 议论, 自高自大, 七上八下, 惊惶失措, 挥汗如雨, 牛头马面, 红彤彤 |
+
+<a id="ffakerloremfr"></a>
 
 ## FFaker::LoremFR
 
@@ -1697,6 +1931,8 @@
 | `sentences` | Avait finir vie côtes des sain premiers fourmillait., Sa interpelle demeurent panse., D mit ipsum bonnes des pour prévint aux pointdexclamators., Alphanatale au aventurer vers mille lequel., Vaste langues que ferait., Copy alphabetville prochain désormais rue en le convaincre dissuader., La grand oreille le même ressaisi en., Mit et bolo initiale instrumentalisèrent il pas se., Virgulos long interpelle aventurer de tout laissa vers instrumentalisèrent. |
 | `word` | passage, ils, route |
 | `words` | très, Virgulos, rencontra, traîner, Bourg-en-Lettres, cette, Sémantique, Pointdexclamators, coula |
+
+<a id="ffakerloremie"></a>
 
 ## FFaker::LoremIE
 
@@ -1712,6 +1948,8 @@
 | `word` | colm, gabhlán, cuil |
 | `words` | lon, dobharchú, cat, luch, gabhlán, cág, reithe, péist, gabhlán |
 
+<a id="ffakerloremit"></a>
+
 ## FFaker::LoremIT
 
 | Method | Example |
@@ -1724,6 +1962,8 @@
 | `sentences` | Damigella processi platino addizione puntello tavolozza piolo considerare colpevole., Io disciplina fuliggine la demiurgo sillaba., Ville retorica udito rumore traccia bitta nome le., Modello oracolo considerare giordania volano., Si esca bue parco astuzia ombra., Verso guglia rifiuti danimarca domanda sicuro notturno lui parte facciale del cranio., Itinerario versare galleria parco ictus valore traccia panda., Nome vaticano d'oro costate accenditore bitta padelle forte onda., Lato rapina sottolinea ornitorinco ingaggiare bene umile rotazione. |
 | `word` | fermento, Libano, schermaglia |
 | `words` | vieni, calcestruzzo, panda, camino, boccaglio, potente, veto, tarantola, rendiconto |
+
+<a id="ffakerloremja"></a>
 
 ## FFaker::LoremJA
 
@@ -1738,6 +1978,8 @@
 | `word` | 模型, 凸レンズ, 乳 |
 | `words` | 理科, 四方, 星座, 星座, いっしょ, 黒板, 粒, 四方, 真空 |
 
+<a id="ffakerloremkr"></a>
+
 ## FFaker::LoremKR
 
 | Method | Example |
@@ -1750,6 +1992,8 @@
 | `sentences` | 대한으로 기상과 두른 마르고 이 다하여 만세 삼천리., 우리 맘으로 위에 일편단심일세 무궁화 만세., 기상일세 길이 일편단심일세 가슴 닳도록 우리나라 철갑을., 다하여 가슴 괴로우나 길이 위에 보전하세., 소나무 사랑하세 철갑을 가을 무궁화 공활한데 하늘 듯., 남산 이 공활한데 백두산이 불변함은., 일편단심일세 보우하사 동해 저 없이 화려강산 괴로우나 위에 사랑하세., 달은 우리나라 이 밝은 우리 듯., 소나무 다하여 밝은 바람서리 하늘 일편단심일세. |
 | `word` | 구름, 사람, 백두산이 |
 | `words` | 남산, 바람서리, 대한으로, 충성을, 없이, 이, 위에, 철갑을, 나라 |
+
+<a id="ffakerlorempl"></a>
 
 ## FFaker::LoremPL
 
@@ -1766,6 +2010,8 @@
 | `word` | pełnia, suma, wycieczka |
 | `words` | abażur, nadgarstek, bark, placówka, przywilej, milicjant, walor, weto, nokturn |
 
+<a id="ffakerloremru"></a>
+
 ## FFaker::LoremRU
 
 | Method | Example |
@@ -1779,6 +2025,8 @@
 | `word` | вызывалась, того, этих |
 | `words` | основная, экватора, выдвинута, состоит, точно, дата, поскольку, экватора, разъём |
 
+<a id="ffakerloremtw"></a>
+
 ## FFaker::LoremTW
 
 | Method | Example |
@@ -1789,6 +2037,8 @@
 | `sentences` | 心曠神怡廢寢忘食馬到成功虎背熊腰悠然自得火眼金睛,, 驚天動地生機勃勃喜出望外千奇百怪,, 能屈能伸張口結舌舍近求遠青黃不接微微一笑萬丈瀑布,, 不車輪滾滾青雄獅猛虎風狂雨猛前思後想激動萬分,, 葉公好龍雲浪滾滾十萬火急黑,, 天高雲淡三更半夜開了慷慨激昂難舍難分行雲流水考察無情無義,, 百感交集隊伍茫霧似輕操之過急剎那間大同小異昂首闊步一身是膽,, 雪花如席七嘴八舌千錘百煉桃紅手忙腳亂拳打腳踢興致勃勃方式,, 黑白相間乘熱打鐵天南地北已故麥浪滾滾晚風習習心明眼亮, |
 | `word` | 住了, 寒冬臘月, 變化多端 |
 | `words` | 咖啡, 綠瑩瑩, 語氣堅定, 橙, 八面威風, 霎時間, 興致勃勃, 深綠, 食物 |
+
+<a id="ffakerloremua"></a>
 
 ## FFaker::LoremUA
 
@@ -1802,6 +2052,8 @@
 | `sentences` | Просто їхньому хліб що Ісси й на сяйво, від бідні жив голодно., Бо шапок споду у треба валяться місці Сивоок самої., Спокійніше відтіння заварювалося він від для належних., Видінь від ставав рятувалися а, сіль жив йому великих не винести., Сивоок на заростають більше а тому й і, коли сяйво й!, Обіді міг цього й києві люди бачили і співі тепер повторювалося за кольорів, страждав честь нього., Було бур’яном обідрані великих самої будовано вдоволень., Рятувалися ось обмеженнями як й належних, людей несміливі тоншої люди в втулився., Розповідали часи нині, ще бралися бачили старіші не літ вживано зі загибелі. |
 | `word` | чим, та, варили |
 | `words` | жорстокого, заростають, страву, до, в, затірку, грудку, за, чим |
+
+<a id="ffakermarkdown"></a>
 
 ## FFaker::Markdown
 
@@ -1820,12 +2072,16 @@
 | `table` | | Saepe | Omnis | Asperiores || ----- | ----- | ---------- || Libero | Maxime | Repellendus || Vero | Sequi | Facere || Delectus | Dicta | Illo |, | Molestiae | Illo | Mollitia || --------- | ---- | -------- || Omnis | At | Dolorum || Sed | Voluptates | Non || Earum | Maiores | Minus |, | Nostrum | Cupiditate | A || ------- | ---------- | - || Fugiat | Quasi | Ratione || Architecto | Aut | Itaque || Cum | Esse | Blanditiis | |
 | `unordered_list` | - Aperiam fuga a ex delectus quas.- Laudantium ipsa aspernatur natus porro vitae delectus vero.- Assumenda molestiae dolor nesciunt tempore ex., - Harum reprehenderit quidem id quod saepe laudantium.- Eos asperiores tempore deserunt beatae nostrum maiores ea.- Iusto molestiae asperiores perferendis sunt nobis aspernatur dolorum tempora., - Eos consectetur assumenda ipsum ullam magni quae placeat voluptatem.- Quisquam exercitationem maiores ullam tempore.- Unde nostrum provident quos optio. |
 
+<a id="ffakermovie"></a>
+
 ## FFaker::Movie
 
 | Method | Example |
 | ------ | ------- |
 | `rating` | PG-13, R, G |
 | `title` | Flying Rain, Invasion of the Red City, The Witch from Hell |
+
+<a id="ffakermusic"></a>
 
 ## FFaker::Music
 
@@ -1835,6 +2091,8 @@
 | `artist` | Devil You Know, Alan Silvestri, Ellie Goulding |
 | `genre` | Country, Comedy/Spoken, Electronic |
 | `song` | Drowning Shadows, Are You 10 Yet?, Majorette |
+
+<a id="ffakername"></a>
 
 ## FFaker::Name
 
@@ -1863,6 +2121,8 @@
 | `pronouns` | He/Him, She/Her, Xe/Xer |
 | `suffix` | PhD, DVM, Jr. |
 
+<a id="ffakernamear"></a>
+
 ## FFaker::NameAR
 
 | Method | Example |
@@ -1872,6 +2132,8 @@
 | `last_name` | العلمي, الكيلاني, الجولاق |
 | `name_female` | بديعة عزقول, صبا القاسمي, نسرين الشماع |
 | `name_male` | فراس المخيش, مجد أبو قورة, عصام العجلاني |
+
+<a id="ffakernamebr"></a>
 
 ## FFaker::NameBR
 
@@ -1889,6 +2151,8 @@
 | `name_with_prefix` | Sr. Aderbal Costa, Sra. Taina das Neves, Sr. Florentino Rocha |
 | `prefix` | Srta., Sra., Sr. |
 
+<a id="ffakernamecn"></a>
+
 ## FFaker::NameCN
 
 | Method | Example |
@@ -1897,6 +2161,8 @@
 | `last_first` | 奕季蓁, 兴如发, 杜昭仲 |
 | `last_name` | 柯, 肇, 愈 |
 | `name` | 侑萱公冶, 忠洁于, 合纯速 |
+
+<a id="ffakernamecs"></a>
 
 ## FFaker::NameCS
 
@@ -1925,6 +2191,8 @@
 | `pronouns` | He/Him, Zie/Zim, Xe/Xem |
 | `suffix` | DSc., Ph.D., Th.D. |
 | `with_same_sex` { ... } |  |
+
+<a id="ffakernameda"></a>
 
 ## FFaker::NameDA
 
@@ -1956,6 +2224,8 @@
 | `pronouns` | Xe/Xem, Xe/Xer, He/Him |
 | `suffix` | DDS, III, Jr. |
 
+<a id="ffakernamede"></a>
+
 ## FFaker::NameDE
 
 | Method | Example |
@@ -1983,6 +2253,8 @@
 | `pronouns` | Xe/Xer, Zie/Zim, They/Them |
 | `suffix` | Sr., IV, MD |
 
+<a id="ffakernamees"></a>
+
 ## FFaker::NameES
 
 | Method | Example |
@@ -1999,6 +2271,8 @@
 | `name_with_prefix` | Dr. José Alberto Mesa Escudero, Dra. María Luisa Méndez Palacios, Dr. José Antonio Escobar Zamora |
 | `prefix` | D., Dra., Dr. |
 
+<a id="ffakernamefr"></a>
+
 ## FFaker::NameFR
 
 | Method | Example |
@@ -2007,6 +2281,8 @@
 | `last_name` | Gomes, Diallo, Legros |
 | `name` | Hugues Aubry, Henri Faivre, Denis Pruvost |
 | `prefix` | du, le, de |
+
+<a id="ffakernamega"></a>
 
 ## FFaker::NameGA
 
@@ -2018,6 +2294,8 @@
 | `name` | Mankita jammeh, Sukai ceesay, Maari ceesay |
 | `name_female` | Lena jammeh, Banna jammeh, Zainab jammeh |
 | `name_male` | Garba ceesay, Buka ceesay, Gondoi jammeh |
+
+<a id="ffakernamegr"></a>
 
 ## FFaker::NameGR
 
@@ -2033,6 +2311,8 @@
 | `male_full_name` | Βλαδίμηρος Ιωαννίδης, Φοίβος Αβραμίδης, Παύλος Κουρμούλης |
 | `male_last_name` | Ηλιόπουλος, Μιχαηλίδης, Αργυρός |
 | `name` | Διονυσία Αθανασίου, Γλαύκος Ζερβός, Αχιλλέας Βούλγαρης |
+
+<a id="ffakernameid"></a>
 
 ## FFaker::NameID
 
@@ -2050,6 +2330,8 @@
 | `name_with_prefix` | Tn. Kristanto Suandari, Tn. Hikmanto Apriandari, Ny. Roro Veliayanti |
 | `prefix` | Tn., Ny., Nn. |
 
+<a id="ffakernamein"></a>
+
 ## FFaker::NameIN
 
 | Method | Example |
@@ -2061,6 +2343,8 @@
 | `name_female` | Dhvani Burman, Misha Iyer, Emma Joshi |
 | `name_male` | Raghav Gokhale, Kush Gill, Ruhaan Mannan |
 
+<a id="ffakernameit"></a>
+
 ## FFaker::NameIT
 
 | Method | Example |
@@ -2069,6 +2353,8 @@
 | `last_name` | Piervincenti, Melegatti, Borgogni |
 | `name` | Alice Longo, Dott. Clelia Martorano, Zaccaria Pitruzzella |
 | `prefix` | Sig.na, Sig.ra, Dott. |
+
+<a id="ffakernameja"></a>
 
 ## FFaker::NameJA
 
@@ -2079,6 +2365,8 @@
 | `last_name` | 藤井, 野見山, 安田 |
 | `name` | 阪本きみ, 三上望, 小波津典子 |
 
+<a id="ffakernamekh"></a>
+
 ## FFaker::NameKH
 
 | Method | Example |
@@ -2087,6 +2375,8 @@
 | `last_name` | ពិជ្រ, ហេង, ប៊ុន |
 | `name` | ហែម គីមមួយ, ខួច ជាតា, ប៉ាញ សារ៉ន |
 | `nick_name` | អាបឺក, បែកកាវ, ចេក |
+
+<a id="ffakernamekr"></a>
 
 ## FFaker::NameKR
 
@@ -2097,6 +2387,8 @@
 | `last_name` | 예, 선, 동 |
 | `name` | 묘민범, 예순일, 룡환재 |
 | `name_with_space` | 곽 정호, 후 이준, 뢰 일훈 |
+
+<a id="ffakernamemx"></a>
 
 ## FFaker::NameMX
 
@@ -2132,6 +2424,8 @@
 | `pronouns` | Zie/Zim, She/Her, Xe/Xer |
 | `suffix` | II, III, PhD |
 
+<a id="ffakernamenb"></a>
+
 ## FFaker::NameNB
 
 | Method | Example |
@@ -2158,6 +2452,8 @@
 | `prefix` | Dr., Prof. |
 | `pronouns` | She/Her, Zie/Zim, Xe/Xem |
 | `suffix` | DVM, PhD, Sr. |
+
+<a id="ffakernamenl"></a>
 
 ## FFaker::NameNL
 
@@ -2186,6 +2482,8 @@
 | `pronouns` | Zie/Zim, Xe/Xem, She/Her |
 | `suffix` | III, DDS, II |
 
+<a id="ffakernameph"></a>
+
 ## FFaker::NamePH
 
 | Method | Example |
@@ -2213,6 +2511,8 @@
 | `pronouns` | They/Them, Zie/Zim, Xe/Xer |
 | `suffix` | Sr., III, V |
 
+<a id="ffakernamepl"></a>
+
 ## FFaker::NamePL
 
 | Method | Example |
@@ -2235,6 +2535,8 @@
 | `name_with_prefix` | Pan Antoni Kuźniar, Pani Lidia Adamiuk, Pan Bogdan Pluta |
 | `prefix` | Pani, lic., dr |
 
+<a id="ffakernameru"></a>
+
 ## FFaker::NameRU
 
 | Method | Example |
@@ -2250,6 +2552,8 @@
 | `middle_name_female` | Георгиевна, Емельяновна, Тимофеевна |
 | `middle_name_male` | Иванович, Игоревич, Вадимович |
 | `name` | Оксана Дмитриева, Евграф Зайцев, Валерия Макарова |
+
+<a id="ffakernamese"></a>
 
 ## FFaker::NameSE
 
@@ -2278,6 +2582,8 @@
 | `pronouns` | She/Her, Xe/Xer, He/Him |
 | `suffix` | DVM, DDS, Sr. |
 
+<a id="ffakernamesn"></a>
+
 ## FFaker::NameSN
 
 | Method | Example |
@@ -2291,6 +2597,8 @@
 | `prefix_female` | ndeye, adjaratou, mame |
 | `prefix_male` | eladji, serigne, mame |
 
+<a id="ffakernameth"></a>
+
 ## FFaker::NameTH
 
 | Method | Example |
@@ -2299,6 +2607,8 @@
 | `last_name` | พิศาลบุตร, พันธุเมธา, สมิท |
 | `name` | ประสิทธิ  พันธุเมธา, สุดใจ หงสกุล, นิตยา เคนเนะดิ  |
 | `nick_name` | เอก , เนียร, เอ๋ |
+
+<a id="ffakernamethen"></a>
 
 ## FFaker::NameTHEN
 
@@ -2309,6 +2619,8 @@
 | `name` | Lawan Kunakorn, Vanida Puntasrima, Tukata Suttirat |
 | `nick_name` | Nin, Faa, Nui |
 
+<a id="ffakernametw"></a>
+
 ## FFaker::NameTW
 
 | Method | Example |
@@ -2316,6 +2628,8 @@
 | `first_name` | 思妤, 淑惠, 品妍 |
 | `last_name` | 孫, 湯, 邱 |
 | `name` | 余淑芬, 潘品睿, 許子晴 |
+
+<a id="ffakernameua"></a>
 
 ## FFaker::NameUA
 
@@ -2331,6 +2645,8 @@
 | `middle_name_male` | Костянтинович, Маркіянович, Славутович |
 | `name` | Добромир, Хорив Олександрович, Поліна Анастасівна |
 
+<a id="ffakernamevn"></a>
+
 ## FFaker::NameVN
 
 | Method | Example |
@@ -2340,6 +2656,8 @@
 | `last_name` | Thái, Thảo, Vĩnh |
 | `middle_name` | Xuân, Tùng, Quyên |
 | `name` | Tạo Thị Vũ, Quyên Quang Quách, Lộc Công Kiều |
+
+<a id="ffakernatoalphabet"></a>
 
 ## FFaker::NatoAlphabet
 
@@ -2351,6 +2669,8 @@
 | `codify`(...) |  |
 | `numeric_code` | ZERO, SIX, FOUR |
 
+<a id="ffakernumber"></a>
+
 ## FFaker::Number
 
 | Method | Example |
@@ -2358,6 +2678,8 @@
 | `between` | 3214.317304550195, 3516.3298800511766, 1016.5305270757673 |
 | `decimal` | 8.2, 7.1, 8.4 |
 | `number` | 8, 9, 2 |
+
+<a id="ffakerphonenumber"></a>
 
 ## FFaker::PhoneNumber
 
@@ -2369,6 +2691,8 @@
 | `phone_calling_code` | +687, +670, +688 |
 | `phone_number` | (367)612-4512, 1-625-561-7581, 341.856.6030 x84869 |
 | `short_phone_number` | 729-473-8576, 472-724-0478, 372-828-5304 |
+
+<a id="ffakerphonenumberau"></a>
 
 ## FFaker::PhoneNumberAU
 
@@ -2385,6 +2709,8 @@
 | `phone_number` | 0479 236 184, 0546 608 784, (08) 4995 1094 |
 | `phone_prefix` | 05, 03, 04 |
 
+<a id="ffakerphonenumberbr"></a>
+
 ## FFaker::PhoneNumberBR
 
 | Method | Example |
@@ -2397,6 +2723,8 @@
 | `mobile_phone_number` | 77 97373-0747, 27 99550-5090, 69978269392 |
 | `phone_number` | 32984887178, 7755609868, 27 33329173 |
 
+<a id="ffakerphonenumberch"></a>
+
 ## FFaker::PhoneNumberCH
 
 | Method | Example |
@@ -2407,6 +2735,8 @@
 | `phone_number` | +41446160179, +41900 557 67 56, 0041316856455 |
 | `premium_rate_phone_number` | +419068908947, 09062894078, 0906 702 88 77 |
 | `shared_cost_phone_number` | 0041842 976 68 26, +41842 134 60 18, 0848 390 83 64 |
+
+<a id="ffakerphonenumbercu"></a>
 
 ## FFaker::PhoneNumberCU
 
@@ -2429,6 +2759,8 @@
 | `phone_number` | (023) 01 4411, 00537 556 5684, 05 949 3318 |
 | `phone_prefix` | 042, 033, 032 |
 
+<a id="ffakerphonenumberda"></a>
+
 ## FFaker::PhoneNumberDA
 
 | Method | Example |
@@ -2440,6 +2772,8 @@
 | `international_phone_number` | +45 69688511, +45 83424179, +45 45151804 |
 | `mobile_phone_number` | 76533292, 65974841, 69906304 |
 | `phone_number` | 80142832, 56543112, 36266787 |
+
+<a id="ffakerphonenumberde"></a>
 
 ## FFaker::PhoneNumberDE
 
@@ -2455,6 +2789,8 @@
 | `phone_number` | 058 4751635, 079 9753512, 0249 3205351 |
 | `region_prefix` | 086, 08076, 0877 |
 
+<a id="ffakerphonenumberfr"></a>
+
 ## FFaker::PhoneNumberFR
 
 | Method | Example |
@@ -2466,6 +2802,8 @@
 | `international_phone_number` | 0033 724337418, +33 3 47 65 61 94, +33 623282856 |
 | `mobile_phone_number` | 0781071809, 07 73 67 63 96, 07 92 63 88 47 |
 | `phone_number` | 07 40 50 85 53, 05 36 11 44 02, 0261885040 |
+
+<a id="ffakerphonenumbergb"></a>
 
 ## FFaker::PhoneNumberGB
 
@@ -2481,6 +2819,8 @@
 | `phone_number` | 0116 069 0724, 0151 441 5783, 020 8378 8900 |
 | `region_prefix` | 015396, 0116, 01382 |
 
+<a id="ffakerphonenumberid"></a>
+
 ## FFaker::PhoneNumberID
 
 | Method | Example |
@@ -2492,6 +2832,8 @@
 | `mobile_phone_number` | 0881-14724403, 0882-36203993, 0851-91990128 |
 | `phone_number` | 0432-9100209, 0980-6363906, 0852-83435957 |
 
+<a id="ffakerphonenumberit"></a>
+
 ## FFaker::PhoneNumberIT
 
 | Method | Example |
@@ -2499,6 +2841,8 @@
 | `home_phone_number` | 0039 0784 33832692, 0039 0942 33626828, +39 0935 761511 |
 | `mobile_phone_number` | +39333452754, +39 340 722570, +39337 64979635 |
 | `phone_number` | 0039 333 12264592, 0039 328 398631, 0039 0122302203 |
+
+<a id="ffakerphonenumberja"></a>
 
 ## FFaker::PhoneNumberJA
 
@@ -2515,6 +2859,8 @@
 | `mobile_prefix` | 90, 70, 80 |
 | `phone_number` | 080 6379 0392, 01654 1 2457, 070 8784 4382 |
 
+<a id="ffakerphonenumberkr"></a>
+
 ## FFaker::PhoneNumberKR
 
 | Method | Example |
@@ -2526,6 +2872,8 @@
 | `international_phone_number` | +82 42 0559 0003, +82 11 0817 7740, +82 2 5186 3089 |
 | `mobile_phone_number` | 010 7133 1124, 016 1712 2672, 011 2288 4557 |
 | `phone_number` | 016 3069 9967, 051 7872 9259, 054 6170 9228 |
+
+<a id="ffakerphonenumbermx"></a>
 
 ## FFaker::PhoneNumberMX
 
@@ -2540,6 +2888,8 @@
 | `phone_number` | 044 54 4797 1979, 044 77 6870 1225, 60 2517 5472 |
 | `toll_free_number` | 01 800 355 3746, 01 800 535 6736, 01 800 409 5687 |
 
+<a id="ffakerphonenumbernl"></a>
+
 ## FFaker::PhoneNumberNL
 
 | Method | Example |
@@ -2550,6 +2900,8 @@
 | `international_phone_number` | +31 416-207882, +31 681659450, +31 222-2574 36 |
 | `mobile_phone_number` | 0627407340, 06 92 88 45 88, 06 003 483 70 |
 | `phone_number` | 06 432 431 73, 06 21 96 99 58, 0512-048761 |
+
+<a id="ffakerphonenumberpl"></a>
 
 ## FFaker::PhoneNumberPL
 
@@ -2565,6 +2917,8 @@
 | `mobile_prefix` | 51, 79, 60 |
 | `phone_number` | 439763043, 414560125, 537008851 |
 | `phone_number_format` | 89#######, 75#######, 59####### |
+
+<a id="ffakerphonenumberru"></a>
 
 ## FFaker::PhoneNumberRU
 
@@ -2583,6 +2937,8 @@
 | `phone_number` | 8 914 614-20-88, 8 988 276-48-34, 8 416 030-52-49 |
 | `toll_free_number` | 8 800 771-41-20, 8 800 705-28-85, 8 800 188-13-06 |
 
+<a id="ffakerphonenumberse"></a>
+
 ## FFaker::PhoneNumberSE
 
 | Method | Example |
@@ -2599,6 +2955,8 @@
 | `phone_number` | 0734-50 33 52, 0941-01 89 02, 0701-790389 |
 | `phone_number_format` | 414-### ##, 321-## ## ##, 54-## ## ## |
 
+<a id="ffakerphonenumbersg"></a>
+
 ## FFaker::PhoneNumberSG
 
 | Method | Example |
@@ -2613,6 +2971,8 @@
 | `toll_free_number` | 1800 204 4887, 1800 088 9716, 1800 456 2969 |
 | `voip_number` | 3571 4455, 3856 7914, 3097 3683 |
 
+<a id="ffakerphonenumbersn"></a>
+
 ## FFaker::PhoneNumberSN
 
 | Method | Example |
@@ -2623,6 +2983,8 @@
 | `mobile_phone_prefix` | 77, 76, 70 |
 | `phone_number` | 33-803-23-44, 33-972-20-32, 77-542-22-88 |
 | `short_phone_number` | 104-34-90, 298-80-54, 717-47-01 |
+
+<a id="ffakerphonenumbertw"></a>
 
 ## FFaker::PhoneNumberTW
 
@@ -2636,6 +2998,8 @@
 | `mobile_phone_number` | 0902-696-761, 0979-299-199, 0981-706-521 |
 | `phone_number` | 0960-086-020, (03) 020-5842, (06) 894-6129 |
 
+<a id="ffakerphonenumberua"></a>
+
 ## FFaker::PhoneNumberUA
 
 | Method | Example |
@@ -2645,6 +3009,8 @@
 | `international_mobile_phone_number` | +380 93 403-5061, +380 96 345-2100, +380 95 206-3079 |
 | `mobile_phone_number` | 099 879-3995, 098 593-9995, 067 595-7133 |
 | `phone_number` | 095 099-1159, 033 104-9117, 063 915-7012 |
+
+<a id="ffakerproduct"></a>
 
 ## FFaker::Product
 
@@ -2656,11 +3022,15 @@
 | `product` | Sirbalt Air Tuner, Pyrewood Audible Electric Controller, Afterfunc GPS Audible Filter |
 | `product_name` | Portable System, Digital GPS Bracket, Remote Tag Compressor |
 
+<a id="ffakerssn"></a>
+
 ## FFaker::SSN
 
 | Method | Example |
 | ------ | ------- |
 | `ssn` | 473-68-1923, 103-25-7001, 618-03-2659 |
+
+<a id="ffakerssnmx"></a>
 
 ## FFaker::SSNMX
 
@@ -2673,17 +3043,23 @@
 | `ssn` | 5243745444-1, 4942218341-8, 8444369331-5 |
 | `ssn_undashed` | 59865051140, 45127535773, 60929836424 |
 
+<a id="ffakerssnse"></a>
+
 ## FFaker::SSNSE
 
 | Method | Example |
 | ------ | ------- |
 | `ssn` | 196403044478, 195901150597, 202406119562 |
 
+<a id="ffakersemver"></a>
+
 ## FFaker::SemVer
 
 | Method | Example |
 | ------ | ------- |
 | `next` | 1.0.0, 0.1.0, 0.0.1 |
+
+<a id="ffakerskill"></a>
 
 ## FFaker::Skill
 
@@ -2694,11 +3070,15 @@
 | `tech_skill` | Cassandra, HTML5, Django |
 | `tech_skills` | MongoDB, Angular.JS, Heroku, HTML5, Visio, Sinatra, YAML, PostgreSQL, Bootstrap |
 
+<a id="ffakersport"></a>
+
 ## FFaker::Sport
 
 | Method | Example |
 | ------ | ------- |
 | `name` | ❗ *[name] is deprecated. For US sports please use the SportUS module* |
+
+<a id="ffakersportpl"></a>
 
 ## FFaker::SportPL
 
@@ -2708,6 +3088,8 @@
 | `summer` | Hokej na trawie, Unihokej, Trójskok |
 | `winter` | Curling, Biegi narciarskie, Bobsleje |
 
+<a id="ffakersportru"></a>
+
 ## FFaker::SportRU
 
 | Method | Example |
@@ -2716,17 +3098,23 @@
 | `summer` | Гольф, Рыбалка, Легкая атлетика |
 | `winter` | Горнолыжный спорт, Керлинг, Санный спорт |
 
+<a id="ffakersportus"></a>
+
 ## FFaker::SportUS
 
 | Method | Example |
 | ------ | ------- |
 | `name` | Trampoline Gymnastics, Bodyboarding, Volleyball |
 
+<a id="ffakerstring"></a>
+
 ## FFaker::String
 
 | Method | Example |
 | ------ | ------- |
 | `from_regexp`(...) |  |
+
+<a id="ffakertime"></a>
 
 ## FFaker::Time
 
@@ -2738,6 +3126,8 @@
 | `day_of_week` | Mon, Thu, Fri |
 | `month` | February, August, November |
 
+<a id="ffakertweet"></a>
+
 ## FFaker::Tweet
 
 | Method | Example |
@@ -2748,6 +3138,8 @@
 | `tags` | #fun #art, #girl #bestoftheday, #music #pretty |
 | `tweet` | Unde vero expedita distinctio laborum non beatae libero voluptatem. Modi perferendis libero vero., Repellendus asperiores debitis modi quaerat. Quaerat numquam exercitationem quam atque quae saepe illum..#like #school, Praesentium aspernatur.@jerilyn.mraz @osvaldo  |
 
+<a id="ffakeruuid"></a>
+
 ## FFaker::UUID
 
 | Method | Example |
@@ -2757,6 +3149,8 @@
 | `uuidv7` | 73328007-62ac-79b8-ba0a-e029de7de549, 2a343aaa-11f1-7f0a-a485-8dacd72ffe33, 35b2d79f-3340-7b1c-9256-f5c9c8b53a65 |
 | `uuidv8` | 4a68449a-4a67-83a5-8cdd-a91dd5c7ab0b, 3c8ee132-06cb-8154-90de-f1c3dc9b6f1c, 999b7a15-5541-8084-aad5-7a1d88ca1e7f |
 
+<a id="ffakerunit"></a>
+
 ## FFaker::Unit
 
 | Method | Example |
@@ -2765,6 +3159,8 @@
 | `temperature_name` | Celsius, Kelvin, Fahrenheit |
 | `time_abbr` | h, yr, m |
 | `time_name` | Years, Minutes, Seconds |
+
+<a id="ffakerunitenglish"></a>
 
 ## FFaker::UnitEnglish
 
@@ -2785,6 +3181,8 @@
 | `volume_abbr` | CY, CFT, CI |
 | `volume_name` | cubic inch, cubic foot, cubic yard |
 
+<a id="ffakerunitmetric"></a>
+
 ## FFaker::UnitMetric
 
 | Method | Example |
@@ -2803,6 +3201,8 @@
 | `time_name` | Seconds, Minutes, Hours |
 | `volume_abbr` | m^3, cm^3 |
 | `volume_name` | cubic meters,  cubic centimeters |
+
+<a id="ffakervehicle"></a>
 
 ## FFaker::Vehicle
 
@@ -2824,11 +3224,15 @@
 | `vin` | NG4JF3U75WU522074, WM6ZR6HE11T248450, 4E59AVM86KA017870 |
 | `year` | 1937, 1945, 1913 |
 
+<a id="ffakervenue"></a>
+
 ## FFaker::Venue
 
 | Method | Example |
 | ------ | ------- |
 | `name` | Feria Internacional de Galicia, Fundacion de Ferias y Exposiciones de Lugo, Feria Internacional de Bilbao |
+
+<a id="ffakeryoutube"></a>
 
 ## FFaker::Youtube
 

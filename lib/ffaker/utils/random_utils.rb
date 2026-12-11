@@ -7,6 +7,11 @@ module FFaker
   module RandomUtils
     # Returns a random number from the internal Random Number Generator. Can be
     # used in place of `rand` or `Kernel.rand`.
+    #
+    # @example
+    #   FFaker::Name.rand       #=> 0.9124
+    #   FFaker::Name.rand(10)   #=> 0
+    #   FFaker::Name.rand(1..6) #=> 4
     def rand(max = nil)
       FFaker::Random.rand(max)
     end
@@ -17,6 +22,10 @@ module FFaker
     # * Returns one random item from `list`.
     # * Pass `count: n` as a keyword argument, where `n` is an integer, to
     # return *n* items from `list`
+    #
+    # @example
+    #   FFaker::Name.fetch_sample(%w[a b c d])           #=> "c"
+    #   FFaker::Name.fetch_sample(%w[a b c d], count: 2) #=> ["b", "c"]
     def fetch_sample(list, count: nil)
       if count
         list.sample(count, random: FFaker::Random)
@@ -30,6 +39,9 @@ module FFaker
     # Performs the same action as `Array#shuffle` (returns a randomly-reordered
     # copy of `list`) except that it uses the internal Random Number Generator
     # so that the results are deterministic.
+    #
+    # @example
+    #   FFaker::Name.shuffle([1, 2, 3]) #=> [3, 1, 2]
     def shuffle(list)
       list.shuffle(random: FFaker::Random)
     end

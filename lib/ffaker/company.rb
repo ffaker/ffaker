@@ -34,12 +34,18 @@ module FFaker
 
     # Generate a buzzword-laden catch phrase.
     # Wordlist from http://www.1728.com/buzzword.htm
+    #
+    # @example
+    #   FFaker::Company.catch_phrase #=> "Public-key upward-trending firmware"
     def catch_phrase
       "#{fetch_sample(CATCH_PRE)} #{fetch_sample(CATCH_MID)} #{fetch_sample(CATCH_POS)}"
     end
 
     # When a straight answer won't do, BS to the rescue!
     # Wordlist from http://dack.com/web/bullshit.html
+    #
+    # @example
+    #   FFaker::Company.bs #=> "expedite frictionless paradigms"
     def bs
       "#{fetch_sample(BS_PRE)} #{fetch_sample(BS_MID)} #{fetch_sample(BS_POS)}"
     end

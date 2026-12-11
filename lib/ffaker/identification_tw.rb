@@ -13,6 +13,9 @@ module FFaker
 
     # Identity Card Number
     # https://en.wikipedia.org/wiki/National_identification_card_(Taiwan)#Identity_card_number
+    #
+    # @example
+    #   FFaker::IdentificationTW.id #=> "Q122528574"
     def id
       letter = FFaker.letterify('?')
       code = AREA_CODE[letter.to_sym]

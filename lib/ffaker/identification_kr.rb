@@ -13,6 +13,9 @@ module FFaker
 
     # Resident Registration Number
     # http://ko.wikipedia.org/wiki/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%88%ED%98%B8
+    #
+    # @example
+    #   FFaker::IdentificationKR.rrn #=> "891018-1958559"
     def rrn
       birth = fetch_sample(::Date.new(1970, 1, 1)..::Date.new(1999, 12, 31)).strftime('%y%m%d')
       sex = fetch_sample([1, 2])

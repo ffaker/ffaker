@@ -29,6 +29,9 @@ module FFaker
     # Returns an email address of an online disposable email service
     # (like tempinbox.com). you can really send an email to these
     # addresses an access it by going to the service web pages.
+    #
+    # @example
+    #   FFaker::InternetSE.disposable_email #=> "ernestinemina@suremail.info"
     def disposable_email(name = nil)
       "#{user_name(name)}@#{fetch_sample(DISPOSABLE_HOSTS)}"
     end
@@ -44,11 +47,18 @@ module FFaker
     end
 
     # Used to fake login names were dot is not allowed
+    #
+    # @example
+    #   FFaker::InternetSE.login_user_name #=> "ellsworth_walker"
     def login_user_name
       user_name.tr('.', '')
     end
 
     # Mostly used for email creation
+    #
+    # @example
+    #   FFaker::InternetSE.user_name                  #=> "jonathon"
+    #   FFaker::InternetSE.user_name('Anna Svensson') #=> "svensson.anna"
     def user_name(name = nil)
       return user_name_from_name(name) if name
 

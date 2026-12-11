@@ -11,6 +11,8 @@ module FFaker
     #
     # http://en.wikipedia.org/wiki/Social_Security_number
     #
+    # @example
+    #   FFaker::SSN.ssn #=> "363-50-2510"
     def ssn
       first_group  = fetch_sample([*1..665, *667..899])
       second_group = rand(1..99)

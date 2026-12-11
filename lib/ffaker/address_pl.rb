@@ -11,6 +11,10 @@ module FFaker
     SQUARE_PREFIXES = %w[bulwar pasaż plac skwer zaułek].freeze
 
     # Full Polish address with country name in French (according to Universal Postal Union).
+    #
+    # @example
+    #   FFaker::AddressPL.full_address             #=> "bulwar Wileński 161 21-543 Wrocław"
+    #   FFaker::AddressPL.full_address(true, true) #=> "plac im. Więźniów Oświęcimia 70/117 77-150 Olsztyn POLOGNE"
     def full_address(include_country = false, include_secondary = false)
       address = "#{street_address(include_secondary)} #{postal_code} #{city}"
       address = "#{address} POLOGNE" if include_country
@@ -58,6 +62,9 @@ module FFaker
     end
 
     # A voivodeship is an administrative area in Poland - a Polish equivalent of state.
+    #
+    # @example
+    #   FFaker::AddressPL.voivodeship #=> "opolskie"
     def voivodeship
       fetch_sample(VOIVODESHIP)
     end
@@ -92,10 +99,14 @@ module FFaker
       fetch_sample(CITY)
     end
 
+    # @example
+    #   FFaker::AddressPL.building_number #=> 158
     def building_number # :nodoc:
       rand(1..199)
     end
 
+    # @example
+    #   FFaker::AddressPL.secondary_number #=> "/171"
     def secondary_number # :nodoc:
       case rand(0..1)
       when 0 then " m. #{building_number}"

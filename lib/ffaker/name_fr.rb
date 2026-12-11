@@ -11,6 +11,8 @@ module FFaker
 
     # randomized? (FRENCH)  prefix!
     #
+    # @example
+    #   FFaker::NameFR.prefix #=> "le"
     def prefix
       fetch_sample(PREFIX)
     end

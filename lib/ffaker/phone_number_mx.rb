@@ -9,6 +9,8 @@ module FFaker
     # Generates a general phone number
     #  xx xxxx xxxx
     #
+    # @example
+    #   FFaker::PhoneNumberMX.home_work_phone_number #=> "82 0964 6582"
     def home_work_phone_number
       FFaker.numerify('## #### ####')
     end
@@ -16,11 +18,16 @@ module FFaker
     # Generates a mobile phone number
     # 044 xx xxxx xxxx
     #
+    # @example
+    #   FFaker::PhoneNumberMX.mobile_phone_number #=> "044 22 5834 6268"
     def mobile_phone_number
       FFaker.numerify('044 ## #### ####')
     end
 
     # generates mobile or home/work number
+    #
+    # @example
+    #   FFaker::PhoneNumberMX.phone_number #=> "044 74 3931 2644"
     def phone_number
       case rand(0..1)
       when 0 then home_work_phone_number
@@ -70,6 +77,8 @@ module FFaker
     # Generates a toll-free number
     #  01 800 xxx xxxx
     #
+    # @example
+    #   FFaker::PhoneNumberMX.toll_free_number #=> "01 800 956 3014"
     def toll_free_number
       FFaker.numerify('01 800 ### ####')
     end

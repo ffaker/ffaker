@@ -7,6 +7,10 @@ module FFaker
     extend self
 
     # Mobile prefixes are in the 071xx, 073xx, 074xx, 075xx, 07624, 077xx, 078xx and 079xx ranges
+    #
+    # @example
+    #   FFaker::PhoneNumberGB.mobile_prefix        #=> "07560"
+    #   FFaker::PhoneNumberGB.mobile_prefix(false) #=> "7725"
     def mobile_prefix(leading_zero = true)
       mobile_prefix = fetch_sample(%w[71 73 74 75 7624 77 78 79])
       mobile_prefix += FFaker.numerify('##') unless mobile_prefix.length == 4

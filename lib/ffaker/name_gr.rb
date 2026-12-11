@@ -7,6 +7,10 @@ module FFaker
     extend self
 
     # Random full name (male or female). Arguments :male, :female, :any
+    #
+    # @example
+    #   FFaker::NameGR.full_name          #=> "Χαρίτων Ευταξίας"
+    #   FFaker::NameGR.full_name(:female) #=> "Ελευθερία Αθανασίου"
     def full_name(gender = :any)
       case gender
       when :any then rand(0..1).zero? ? male_full_name : female_full_name
@@ -18,6 +22,9 @@ module FFaker
     alias name full_name
 
     # Random last name (male or female)
+    #
+    # @example
+    #   FFaker::NameGR.last_name #=> "Ελευθεροπούλου"
     def last_name
       case rand(0..1)
       when 0 then male_last_name
@@ -26,6 +33,9 @@ module FFaker
     end
 
     # Random first name (male or female)
+    #
+    # @example
+    #   FFaker::NameGR.first_name #=> "Νικόλαος"
     def first_name
       case rand(0..1)
       when 0 then male_first_name

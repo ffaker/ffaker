@@ -10,6 +10,8 @@ module FFaker
 
     # randomized? (ITALIAN)  prefix!
     #
+    # @example
+    #   FFaker::NameIT.prefix #=> "Prof.ssa"
     def prefix
       fetch_sample(PREFIX)
     end

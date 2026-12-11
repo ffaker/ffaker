@@ -21,6 +21,9 @@ module FFaker
     # birth date, so the date portion is always a real calendar date.
     # Birth dates are generated between 1900-01-01 and today, so the 19th
     # century digit (9) is never produced.
+    #
+    # @example
+    #   FFaker::IdentificationCU.ci #=> "32011258486"
     def ci
       birth_date = fetch_sample(::Date.new(1900, 1, 1)..::Date.today)
 

@@ -43,6 +43,8 @@ module FFaker
     # Calculated using the algorithm at https://it.wikipedia.org/wiki/Partita_IVA
     # to return a valid Partita IVA (Italian VAT number)
     # @return a valid Italian VAT number (Partita IVA)
+    # @example
+    #   FFaker::CompanyIT.partita_iva #=> "25501100777"
     def partita_iva
       matricola = Array.new(7) { rand(0..9) }
       office_code = fetch_sample(PIVA_OFFICE_CODES)
