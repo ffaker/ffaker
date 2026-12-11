@@ -42,4 +42,8 @@ class TestFakerIdentificationFI < Minitest::Test
 
     assert_match(male_match_regex, @tester.identity_number(gender: 'male'))
   end
+
+  def test_identity_number_for_19th_century
+    assert_match(/\A010199\+/, @tester.identity_number(birthday: Date.civil(1899, 1, 1)))
+  end
 end

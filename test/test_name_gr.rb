@@ -73,4 +73,21 @@ class TestFakerNameGR < Minitest::Test
     assert_includes @tester::FEMALE_LAST_NAMES, names[1]
     assert_deterministic { @tester.full_name(:female) }
   end
+
+  def test_full_name_any
+    all_first = @tester::MALE_FIRST_NAMES + @tester::FEMALE_FIRST_NAMES
+    all_last = @tester::MALE_LAST_NAMES + @tester::FEMALE_LAST_NAMES
+
+    10.times do
+      first, last = @tester.full_name.split
+
+      assert_includes all_first, first
+      assert_includes all_last, last
+    end
+    assert_deterministic { @tester.full_name }
+  end
+
+  def test_full_name_invalid_gender
+    assert_raises(ArgumentError) { @tester.full_name(:other) }
+  end
 end

@@ -56,4 +56,30 @@ class TestPhoneNumberGB < Minitest::Test
     assert_match(/\A\+44 [1-9][0-9]{1,4} /, number) # starts with country and region codes
     assert_match(/\A\+44[0-9]{10}\z/, number.gsub(/\s/, '')) # remainder is 10 digits
   end
+
+  def test_phone_number
+    number = @tester.phone_number
+
+    assert_match(/\A0[1-9][0-9]{1,4} /, number)
+    assert_match(/\A0[0-9]{10}\z/, number.gsub(/\s/, ''))
+    assert_deterministic { @tester.phone_number }
+  end
+
+  def test_international_phone_number
+    number = @tester.international_phone_number
+
+    assert_match(/\A\+44 [1-9][0-9]{1,4} /, number)
+    assert_match(/\A\+44[0-9]{10}\z/, number.gsub(/\s/, ''))
+    assert_deterministic { @tester.international_phone_number }
+  end
+
+  def test_home_work_phone_number_for_every_region
+    %w[20 29 113 116 121 151 1382 1386 1865 1204 15396 16977].each do |region|
+      assert_match(/\A[0-9]{10}\z/, "#{region}#{@tester.send(:subscriber_number_for, region)}".gsub(/\s/, ''))
+    end
+  end
+
+  def test_subscriber_number_for_unknown_region
+    assert_raises(RuntimeError) { @tester.send(:subscriber_number_for, '999') }
+  end
 end

@@ -76,4 +76,11 @@ class TestUniqueUtils < Minitest::Test
   def test_generates_unique_numbers
     assert_kind_of(Integer, FFaker::Number.unique.number(digits: 1))
   end
+
+  def test_responds_to_generator_methods
+    unique_object = FFaker::UniqueUtils.new(FFaker::Name, 10)
+
+    assert_respond_to unique_object, :name
+    refute_respond_to unique_object, :not_a_generator_method
+  end
 end

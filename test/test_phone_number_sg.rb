@@ -49,4 +49,8 @@ class TestPhoneNumberSG < Minitest::Test
       assert_match(/\A[689]\d{3}\s\d{4}\z/, @tester.phone_number)
     end
   end
+
+  def test_country_code
+    assert_equal '+65', @tester.country_code
+  end
 end

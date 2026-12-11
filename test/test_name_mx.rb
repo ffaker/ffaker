@@ -193,4 +193,21 @@ class TestFakerNameMX < Minitest::Test
       flunk 'Invalid Name'
     end
   end
+
+  def test_full_name_with_prefix
+    assert_includes @tester::MALE_PREFIXES, @tester.full_name(:male, true).split.first
+    assert_includes @tester::FEMALE_PREFIXES, @tester.full_name(:female, true).split.first
+    assert_deterministic { @tester.full_name(:any, true) }
+  end
+
+  def test_full_name_prefix_by_gender
+    assert_includes @tester::MALE_PREFIXES, @tester.full_name_prefix(:male).split.first
+    assert_includes @tester::FEMALE_PREFIXES, @tester.full_name_prefix(:female).split.first
+  end
+
+  def test_invalid_gender
+    assert_raises(ArgumentError) { @tester.full_name_prefix(:other) }
+    assert_raises(ArgumentError) { @tester.full_name_no_prefix(:other) }
+    assert_raises(ArgumentError) { @tester.first_name(:other) }
+  end
 end

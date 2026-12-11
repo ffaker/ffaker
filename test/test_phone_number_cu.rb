@@ -84,4 +84,15 @@ class TestPhoneNumberCU < Minitest::Test
                    FFaker::PhoneNumberCU.e164_phone_number)
     end
   end
+
+  def test_phone_number
+    general = /((05|\(07\)) \d{3}|\(0\d{2}\) \d{2}) \d{4}/
+    international = /(00|\+)53((5|7) \d{3}|\d{2} \d{2}) \d{4}/
+    e164 = /53\d{8}/
+
+    10.times do
+      assert_match(/\A(?:#{general}|#{international}|#{e164})\z/, @tester.phone_number)
+    end
+    assert_deterministic { @tester.phone_number }
+  end
 end

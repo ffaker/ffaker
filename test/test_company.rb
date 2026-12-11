@@ -29,4 +29,15 @@ class TestCompany < Minitest::Test
   def test_suffix
     assert_includes @tester::SUFFIXES, @tester.suffix
   end
+
+  def test_position
+    10.times do
+      words = @tester.position.split
+      positions = @tester::POSITION_PREFIXES + @tester::POSITION_AREAS + @tester::POSITIONS
+
+      assert_includes @tester::POSITIONS, words.last
+      words.each { |word| assert_includes positions, word }
+    end
+    assert_deterministic { @tester.position }
+  end
 end

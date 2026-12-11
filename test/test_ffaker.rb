@@ -38,4 +38,14 @@ class TestFFaker < Minitest::Test
     assert_match(/[a-z]{3}\d{3}/, FFaker.bothify(['???###', '???###']))
     assert_deterministic { FFaker.bothify(['???###', '???###']) }
   end
+
+  def test_hexify
+    assert_match(/\A[0-9A-F]{4} [0-9A-F]{4}\z/, FFaker.hexify('#### ####'))
+    assert_deterministic { FFaker.hexify('#### ####') }
+  end
+
+  def test_hexify_with_array
+    assert_match(/\A[0-9A-F]{4}\z/, FFaker.hexify(['####', '####']))
+    assert_deterministic { FFaker.hexify(['####', '####']) }
+  end
 end

@@ -107,4 +107,23 @@ class TestFakerTime < Minitest::Test
 
     assert_instance_of Time, time
   end
+
+  def test_datetime_series
+    series = @tester.datetime(series: [1, 2, 3])
+
+    assert_equal 4, series.size
+    series.each { |time| assert_instance_of DateTime, time }
+    series.each_cons(2) { |earlier, later| assert_operator earlier, :<=, later }
+    assert_deterministic { @tester.datetime(series: [1, 2, 3]) }
+  end
+
+  def test_convert_to_time_time
+    time = ::Time.now
+
+    assert_same time, @tester.send(:convert_to_time, time)
+  end
+
+  def test_convert_to_time_unsupported
+    assert_raises(RuntimeError) { @tester.send(:convert_to_time, 42) }
+  end
 end
