@@ -121,4 +121,9 @@ class TestString < Minitest::Test
     assert(samples.any? { |s| s.chars.uniq.size > 1 })
     assert_match(/\A[A-Z]{10}\z/, samples.first)
   end
+
+  # Escapes the generator does not know, such as \h, produce nothing.
+  def test_unsupported_escape
+    assert_equal 'ab', FS.from_regexp(/a\hb/)
+  end
 end

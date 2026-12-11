@@ -106,4 +106,34 @@ class TestAddress < Minitest::Test
   def test_time_zone
     assert_includes FFaker::Address::TIME_ZONE, FFaker::Address.time_zone
   end
+
+  def test_deprecated_us_state
+    assert_output(nil, /deprecated/) do
+      assert_includes FFaker::AddressUS::STATE, FFaker::Address.us_state
+    end
+  end
+
+  def test_deprecated_us_state_abbr
+    assert_output(nil, /deprecated/) do
+      assert_includes FFaker::AddressUS::STATE_ABBR, FFaker::Address.us_state_abbr
+    end
+  end
+
+  def test_deprecated_uk_county
+    assert_output(nil, /deprecated/) do
+      assert_includes FFaker::AddressUK::COUNTY, FFaker::Address.uk_county
+    end
+  end
+
+  def test_deprecated_uk_country
+    assert_output(nil, /deprecated/) do
+      assert_includes FFaker::AddressUK::COUNTRY, FFaker::Address.uk_country
+    end
+  end
+
+  def test_deprecated_uk_postcode
+    assert_output(nil, /deprecated/) do
+      assert_match(/\A[A-Z]{1,2}\d[A-Z\d]? \d[A-Z]{2}\z/, FFaker::Address.uk_postcode)
+    end
+  end
 end

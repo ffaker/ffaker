@@ -49,4 +49,9 @@ class TestLoremRU < Minitest::Test
       assert_match(SENTENCE_MATCHER, paragraph)
     end
   end
+
+  def test_capitalize_russian
+    assert_equal 'Привет', @tester.send(:capitalize_russian, 'привет')
+    assert_equal 'Привет', @tester.send(:capitalize_russian, 'Привет')
+  end
 end

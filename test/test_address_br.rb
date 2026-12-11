@@ -49,4 +49,13 @@ class TestAddressBR < Minitest::Test
   def test_full_address
     assert_match(/\A[\p{Alpha}\d, -]+\z/, FFaker::AddressBR.full_address)
   end
+
+  def test_full_address_with_complement
+    parts = FFaker::AddressBR.full_address(with_complement: true).split(', ')
+
+    assert_equal 7, parts.size
+    assert_match(/\A(?:Apartamento \d{3}|Casa Térrea|Fundos)\z/, parts[2])
+    assert_equal 'Brazil', parts.last
+    assert_deterministic { FFaker::AddressBR.full_address(with_complement: true) }
+  end
 end

@@ -30,4 +30,11 @@ class TestIdentificationMX < Minitest::Test
 
     assert_match(re, FFaker::IdentificationMX.curp)
   end
+
+  def test_rfc
+    re = /\A[a-zñÑ&]{3,4}\d{2}[0-1][0-9][0-3][0-9][a-z0-9]{3}\z/i
+
+    10.times { assert_match(re, FFaker::IdentificationMX.rfc) }
+    assert_deterministic { FFaker::IdentificationMX.rfc }
+  end
 end

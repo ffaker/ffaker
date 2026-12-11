@@ -55,4 +55,9 @@ class TestAddressININ < Minitest::Test
   def test_in_time_zone
     assert_equal 'Asia/Kolkata', FFaker::AddressIN.time_zone
   end
+
+  def test_city
+    assert_includes FFaker::AddressIN::CITY, FFaker::AddressIN.city
+    assert_deterministic { FFaker::AddressIN.city }
+  end
 end

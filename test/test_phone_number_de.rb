@@ -50,4 +50,14 @@ class TestPhoneNumberDE < Minitest::Test
   def test_international_home_work_phone_number
     assert_match(/^\+49 [2-9]{1}[0-9]{1,3} [0-9]{7}$/, FFaker::PhoneNumberDE.international_home_work_phone_number)
   end
+
+  def test_phone_number
+    assert_match(/^0[2-9]{1}[0-9]{1,3} [0-9]{7}$/, @tester.phone_number)
+    assert_deterministic { @tester.phone_number }
+  end
+
+  def test_international_phone_number
+    assert_match(/^\+49 [2-9]{1}[0-9]{1,3} [0-9]{7}$/, @tester.international_phone_number)
+    assert_deterministic { @tester.international_phone_number }
+  end
 end

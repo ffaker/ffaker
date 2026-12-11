@@ -25,4 +25,9 @@ class TestFakerNameCN < Minitest::Test
   def test_last_name
     assert_match(/\A.{1,5}\z/, @tester.last_name)
   end
+
+  def test_last_first
+    assert_match(/\A.{2,}\z/, @tester.last_first)
+    assert_deterministic { @tester.last_first }
+  end
 end
