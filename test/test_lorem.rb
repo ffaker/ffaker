@@ -20,6 +20,15 @@ class TestLorem < Minitest::Test
     100.times { assert_match(/\A\S+( \S+)*\.\z/, FFaker::Lorem.sentence(0)) }
   end
 
+  # Modules such as HipsterIpsum include Lorem with word lists that hold
+  # proper nouns, so sentence must only capitalize the first word.
+  def test_sentence_keeps_the_case_of_later_words
+    generator = Object.new.extend(FFaker::ModuleUtils, FFaker::Lorem)
+    generator.define_singleton_method(:words) { |_count| ['yr', 'Cosby Sweater'] }
+
+    assert_equal 'Yr Cosby Sweater.', generator.sentence
+  end
+
   def test_phrase
     assert_match(/[ a-z]+/, FFaker::Lorem.phrase)
   end
