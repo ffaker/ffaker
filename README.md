@@ -1,10 +1,11 @@
-[![Build Status](https://github.com/ffaker/ffaker/workflows/Test/badge.svg)](https://github.com/ffaker/ffaker/actions?query=workflow%3ATest)
-[![Maintainability](https://qlty.sh/gh/ffaker/projects/ffaker/maintainability.svg)](https://qlty.sh/gh/ffaker/projects/ffaker)
 # ffaker
 
-[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/ffaker/ffaker?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![Build Status](https://github.com/ffaker/ffaker/workflows/Test/badge.svg)](https://github.com/ffaker/ffaker/actions?query=workflow%3ATest)
+[![Maintainability](https://qlty.sh/gh/ffaker/projects/ffaker/maintainability.svg)](https://qlty.sh/gh/ffaker/projects/ffaker)
 
-[ffaker](http://rubygems.org/gems/ffaker) is a rewrite of [faker](http://rubygems.org/gems/faker).
+[ffaker](https://rubygems.org/gems/ffaker) is a rewrite of [faker](https://rubygems.org/gems/faker).
+
+Requires Ruby 3.3 or later.
 
 ## Usage
 
@@ -29,9 +30,9 @@ and then
 
     require 'ffaker'
 
-### Rails
+### Bundler / Rails
 
-1. If using rails then add the gem to your development and test environments:
+Add the gem to your development and test groups:
 
 ```ruby
 group :development, :test do
@@ -39,7 +40,11 @@ group :development, :test do
 end
 ```
 
-2. and then run `bundle install` in your terminal/BASH/command line.
+and run `bundle install`, or do both in one step:
+
+```sh
+bundle add ffaker --group development,test
+```
 
 ## Why ffaker?
 
@@ -55,6 +60,10 @@ through the generous contributions of people all over the world.
 
 Hopefully some day faker and ffaker will join forces!
 
+## Questions and bug reports
+
+Please open an [issue on GitHub](https://github.com/ffaker/ffaker/issues).
+
 ## Contributors
 
 A lot of people have contributed to ffaker. Check [this list](https://github.com/ffaker/ffaker/graphs/contributors).
@@ -63,14 +72,13 @@ If you want to add new modules or localization data, use one of the
 [directories for data files](https://github.com/ffaker/ffaker/tree/main/lib/ffaker/data)
 (or create a new one!).
 
-**const_missing** is
-[overridden](https://github.com/ffaker/ffaker/blob/main/lib/ffaker/utils/module_utils.rb#L9)
-for Faker modules, so if you try to use a constant that is not defined
-in the module, the
-[override](https://github.com/ffaker/ffaker/blob/main/lib/ffaker/utils/module_utils.rb#L9)
-will look for a data file matching the name of the constant. E.G.: the
-first time someone accesses `FFaker::Name::FIRST_NAMES`, a const of that
-name will be set with data from `ffaker/data/name/first_names`.
+`const_missing` is
+[overridden](https://github.com/ffaker/ffaker/blob/main/lib/ffaker/utils/module_utils.rb)
+for FFaker modules, so if you try to use a constant that is not defined
+in the module, the override will look for a data file matching the name of
+the constant. E.g.: the first time someone accesses `FFaker::Name::LAST_NAMES`,
+a const of that name will be set with data from `lib/ffaker/data/name/last_names`
+(one value per line).
 
 ## Using the same random seed as your tests
 
@@ -122,20 +130,25 @@ FFaker::Name.retry_until(limit: 100) { |str| str.include?(' ') }.name
 * Fork the project.
 * Make your feature addition or bug fix.
 * Add tests for it. This is important so I don't break it in a future version unintentionally.
-   * To run all the tests: `rake test`
-   * To run a single test: `rake test TEST=test/test_lorem_br.rb`
-* Commit, do not mess with rakefile, version, or history.
-  (if you want to have your own version, that is fine but bump version in a commit by itself I can ignore when I pull)
-* Send me a pull request. Bonus points for topic branches.
+   * To run all the tests: `bundle exec rake test`
+   * To run a single test: `bundle exec rake test TEST=test/test_lorem_br.rb`
+   * To lint: `bundle exec rake rubocop`
+* Add a line describing your change under `## development` in `Changelog.md`.
+* Do not bump the version or edit `REFERENCE.md`: the version is bumped on release
+  and `REFERENCE.md` is regenerated automatically on `main`.
+* Send a pull request. Bonus points for topic branches.
 
 ## Release
 
-* Bump version in `lib/version.rb`.
-* Update `Changelog.md`.
-* Tag with `v<major>.<minor>.<patch>`.
-* Push it.
+* Bump version in `lib/ffaker/version.rb`.
+* In `Changelog.md`, rename `## development` to the new version and add a fresh `## development` section.
+* Run `bundle exec rake release` on `main`. It builds the gem, commits, tags
+  `v<major>.<minor>.<patch>` and pushes; the tag triggers the
+  [Publish workflow](.github/workflows/publish.yml), which pushes the gem to RubyGems.
 
 ## Copyright
 
-Copyright (c) 2013 Emmanuel Oga. See LICENSE for details.
+Copyright (c) 2013 Emmanuel Oga\
 Copyright (c) 2007 Benjamin Curtis
+
+See [LICENSE](LICENSE) for details (MIT).
