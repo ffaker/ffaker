@@ -1683,10 +1683,10 @@
 
 | Method | Example |
 | ------ | ------- |
-| `curp` | POUH890923MCHYHN03, KINS780610MDGNKMF4, FOKP240222HNTRNW55 |
-| `rfc` | EW&amp;170829Y4W, G&amp;C200812NH8, HJD10071445N |
-| `rfc_persona_fisica` | WOOI771201FUE, KUGÑ120322PAX, SAZU820426WF5 |
-| `rfc_persona_moral` | ÑFU120803ADG, GSH8510055WC, R&amp;H211206GX8 |
+| `curp` | POUH890922MCHYHN03, KINS780610MDGNKMF4, FOKP240222HNTRNW55 |
+| `rfc` | EW&amp;170829Y4W, G&amp;C200811NH8, HJD10071445N |
+| `rfc_persona_fisica` | WOOI771201FUE, KUGÑ120322PAX, SAZU820425WF5 |
+| `rfc_persona_moral` | ÑFU120803ADG, GSH8510045WC, R&amp;H211206GX8 |
 
 <a id="ffakeridentificationpl"></a>
 
@@ -1713,7 +1713,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `file` | #&lt;File:0x0000000123df9930&gt;, #&lt;File:0x0000000123df38f0&gt;, #&lt;File:0x0000000123cfdc70&gt; |
+| `file` | #&lt;File:0x000073a3a3610f70&gt;, #&lt;File:0x000073a3a05bb4d8&gt;, #&lt;File:0x000073a3a05b5b50&gt; |
 | `url` | https://dummyimage.com/300x300/7feaa8/2a4568.png?text=, https://dummyimage.com/300x300/677085/7d5d48.png?text=, https://dummyimage.com/300x300/773320/907eba.png?text= |
 
 <a id="ffakerinternet"></a>
@@ -3049,7 +3049,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `ssn` | 196403044478, 195901150597, 202406119562 |
+| `ssn` | 196403044478, 195901150597, 202406109563 |
 
 <a id="ffakersemver"></a>
 
