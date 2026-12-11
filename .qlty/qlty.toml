@@ -20,17 +20,3 @@ mode = "comment"
 [[source]]
 name = "default"
 default = true
-
-# Locale variants of a generator repeat the same small methods on purpose:
-# each module reads its own data files and keeps its own YARD docs and
-# examples, which a shared mixin would lose.
-[[triage]]
-match.rules = ["qlty:similar-code"]
-match.file_patterns = [
-  "lib/ffaker/lorem*.rb",
-  "lib/ffaker/name_*.rb",
-  "lib/ffaker/aws.rb",
-  "lib/ffaker/jo_jo.rb",
-  "lib/ffaker/music.rb",
-]
-set.ignored = true
