@@ -20,7 +20,15 @@ def faker_modules
     .reject { |const| UTILS_MODULES.include?(const) }
     .select { |const| FFaker.const_get(const).instance_of?(Module) }
     .sort
-    .map { |const| FFaker.const_get(const) }
+    .flat_map { |const| generator_modules(FFaker.const_get(const)) }
+end
+
+# A namespace such as CoursesFR has no methods of its own, so list the
+# generators nested in it instead.
+def generator_modules(mod)
+  return [mod] if mod.singleton_class.include?(FFaker::ModuleUtils)
+
+  mod.constants.sort.map { |const| mod.const_get(const) }.select { |const| const.instance_of?(Module) }
 end
 
 # Returns faker methods for a given module
