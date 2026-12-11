@@ -20,7 +20,8 @@ class TestLoremBR < Minitest::Test
 
   def test_sentence
     assert_match(WORDS, FFaker::LoremBR.sentence)
-    100.times { FFaker::LoremBR.sentence 0 } # must not raise
+    # One in five calls to sentence(0) gives a single word, which must not end in " ."
+    100.times { assert_match(/\A\S+( \S+)*\.\z/, FFaker::LoremBR.sentence(0)) }
   end
 
   def test_phrase
