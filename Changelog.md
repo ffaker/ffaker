@@ -1,6 +1,7 @@
 ## development
 
   - Add your change HERE
+  - Only capitalize the first word of `LoremAR`, `LoremFR` and `LoremIT` sentences, like `Lorem` [@marocchino]
   - Link the docs to the YARD API docs on gemdocs.org, and ship REFERENCE.md and .yardopts in the gem so it shows up there [@marocchino]
   - Add YARD examples to the remaining generator methods [@marocchino]
 
