@@ -36,7 +36,7 @@ jobs:
           matrix.ruby == '4.0' &&
           (github.event_name == 'push' ||
            github.event.pull_request.head.repo.full_name == github.repository)
-        uses: qlty-sh/qlty-action/coverage@v2
+        uses: qltysh/qlty-action/coverage@v2
         with:
           token: ${{ secrets.QLTY_COVERAGE_TOKEN }}
           files: coverage/lcov.info
