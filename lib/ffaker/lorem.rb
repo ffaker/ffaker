@@ -43,7 +43,8 @@ module FFaker
     # @example
     #   FFaker::Lorem.sentence #=> "Deleniti iure praesentium quas minus officia."
     def sentence(word_count = 4)
-      "#{words(word_count + rand(1..5)).join(' ').capitalize}."
+      first_word, *last_words = words(word_count + rand(1..5))
+      "#{[first_word.capitalize, *last_words].join(' ')}."
     end
 
     alias phrase sentence
