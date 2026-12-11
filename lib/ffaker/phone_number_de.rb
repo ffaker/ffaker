@@ -7,6 +7,10 @@ module FFaker
     extend self
 
     # Mobile prefixes are in the 015x, 016x, 017x ranges
+    #
+    # @example
+    #   FFaker::PhoneNumberDE.mobile_prefix        #=> "0172"
+    #   FFaker::PhoneNumberDE.mobile_prefix(false) #=> "179"
     def mobile_prefix(leading_zero = true)
       mobile_prefix = "1#{rand(5..7)}#{rand(0..9)}"
       mobile_prefix = "0#{mobile_prefix}" if leading_zero
@@ -14,6 +18,10 @@ module FFaker
     end
 
     # Region prefixes are in range 02..09 with length of 3 to 5 digits
+    #
+    # @example
+    #   FFaker::PhoneNumberDE.region_prefix        #=> "0860"
+    #   FFaker::PhoneNumberDE.region_prefix(false) #=> "224"
     def region_prefix(leading_zero = true)
       region_prefix = rand(2..9).to_s + FFaker.numerify('#' * rand(1..3)).to_s
       region_prefix = "0#{region_prefix}" if leading_zero

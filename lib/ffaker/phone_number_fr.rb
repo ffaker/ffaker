@@ -36,6 +36,10 @@ module FFaker
     end
 
     # generates mobile or home/work number
+    #
+    # @example
+    #   FFaker::PhoneNumberFR.phone_number                #=> "06 07 90 15 58"
+    #   FFaker::PhoneNumberFR.phone_number(spaces: false) #=> "0410031568"
     def phone_number(spaces: true)
       rand(0..1).zero? ? home_work_phone_number(spaces:) : mobile_phone_number(spaces:)
     end

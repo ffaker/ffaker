@@ -121,11 +121,20 @@ module FFaker
   # in order to provide deterministic repeatability.
   module Random
     # Returns the current RNG seed.
+    #
+    # @example
+    #   FFaker::Random.seed #=> 1234
     def self.seed
       @seed ||= ::Random.new_seed
     end
 
     # Sets the RNG seed and creates a new internal RNG.
+    #
+    # @example Repeatable results
+    #   FFaker::Random.seed = 1234
+    #   FFaker::Name.first_name #=> "Natacha"
+    #   FFaker::Random.seed = 1234
+    #   FFaker::Name.first_name #=> "Natacha"
     def self.seed=(new_seed)
       @seed = new_seed
       reset!
@@ -133,11 +142,21 @@ module FFaker
     end
 
     # Reset the RNG back to its initial state.
+    #
+    # @example
+    #   FFaker::Random.seed = 1234
+    #   FFaker::Name.first_name #=> "Natacha"
+    #   FFaker::Random.reset!
+    #   FFaker::Name.first_name #=> "Natacha"
     def self.reset!
       @rng = new_rng
     end
 
     # Returns a random number using an RNG with a known seed.
+    #
+    # @example
+    #   FFaker::Random.rand     #=> 0.1915
+    #   FFaker::Random.rand(10) #=> 6
     def self.rand(max = nil)
       return rng.rand(max) if max
 
@@ -145,11 +164,17 @@ module FFaker
     end
 
     # Returns the current Random object.
+    #
+    # @example
+    #   FFaker::Random.rng #=> #<Random:0x000000012a3b4c5d>
     def self.rng
       @rng ||= new_rng
     end
 
     # Returns a new Random object instantiated with #seed.
+    #
+    # @example
+    #   FFaker::Random.new_rng #=> #<Random:0x000000012a3b4c5e>
     def self.new_rng
       ::Random.new(seed)
     end

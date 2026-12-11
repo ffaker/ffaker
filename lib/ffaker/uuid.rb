@@ -17,6 +17,9 @@ module FFaker
 
     # > UUID version 4 is meant for generating UUIDs from truly-random or
     # > pseudo-random numbers.
+    #
+    # @example
+    #   FFaker::UUID.uuidv4 #=> "6d7b18e2-caf2-4109-a057-fe18ae7fdba9"
     def uuidv4
       uuid = 0
       # random_a
@@ -48,6 +51,9 @@ module FFaker
     # > reordered for improved DB locality. It is expected that UUIDv6 will
     # > primarily be used in contexts where UUIDv1 is used. Systems that do not
     # > involve legacy UUIDv1 SHOULD use UUIDv7 instead.
+    #
+    # @example
+    #   FFaker::UUID.uuidv6 #=> "906badcc-e338-6bb3-86e1-645e6cae744b"
     def uuidv6
       timestamp = rand(2**60)
 
@@ -83,6 +89,9 @@ module FFaker
     # > number of milliseconds since midnight 1 Jan 1970 UTC, leap seconds
     # > excluded. UUIDv7 generally has improved entropy characteristics over
     # > UUIDv1 Section 5.1 or UUIDv6 Section 5.6.
+    #
+    # @example
+    #   FFaker::UUID.uuidv7 #=> "c31f3f25-ce7c-7e8e-8685-c28b0c8b899b"
     def uuidv7
       timestamp = rand(2**48)
 
@@ -123,6 +132,9 @@ module FFaker
     # >
     # > [...] To be clear: UUIDv8 is not a replacement for UUIDv4 Section 5.4
     # > where all 122 extra bits are filled with random data.
+    #
+    # @example
+    #   FFaker::UUID.uuidv8 #=> "c6858221-44a2-8697-b53e-a1b2391203fc"
     def uuidv8
       uuid = 0
       # custom_a

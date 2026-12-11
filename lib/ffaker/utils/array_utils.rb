@@ -27,6 +27,8 @@ module FFaker
     # @param num [Integer] Number of elements.
     # @return [Array]
     # @deprecated Use {RandomUtils#fetch_sample} with count: instead.
+    # @example
+    #   FFaker::ArrayUtils.random_pick(%w[a b c d], 2) #=> ["d", "a"]
     def self.random_pick(array, num)
       warn '[ArrayUtils.random_pick] is deprecated. Please use the ModuleUtils#fetch_sample method'
       fetch_sample(array, count: num)
@@ -37,6 +39,8 @@ module FFaker
     # @param array [Array] The array to pick from.
     # @return [Object]
     # @deprecated Use {RandomUtils#fetch_sample} instead.
+    # @example
+    #   FFaker::ArrayUtils.rand(%w[a b c d]) #=> "b"
     def self.rand(array)
       warn '[ArrayUtils.rand] is deprecated. Please use the ModuleUtils#fetch_sample method'
       fetch_sample(array)
@@ -46,6 +50,8 @@ module FFaker
     #
     # @param array [Array] The array to freeze.
     # @return [Array]
+    # @example
+    #   FFaker::ArrayUtils.freeze_all(%w[a b]).frozen? #=> true
     def self.freeze_all(array)
       array.each(&:freeze)
       array.freeze
@@ -67,6 +73,8 @@ module FFaker
     # @param num [Integer] Number of elements.
     # @return [Array]
     # @deprecated Use {RandomUtils#fetch_sample} with count: instead.
+    # @example
+    #   %w[a b c d].extend(FFaker::ArrayUtils).random_pick(2) #=> ["d", "b"]
     def random_pick(num)
       warn '[ArrayUtils#random_pick] is deprecated. Please use the ModuleUtils#fetch_sample method'
       ArrayUtils.random_pick(self, num)
@@ -76,6 +84,8 @@ module FFaker
     #
     # @return [Object]
     # @deprecated Use {RandomUtils#fetch_sample} instead.
+    # @example
+    #   %w[a b c d].extend(FFaker::ArrayUtils).rand #=> "a"
     def rand
       warn '[ArrayUtils#rand] is deprecated. Please use the ModuleUtils#fetch_sample method'
       ArrayUtils.rand(self)
@@ -84,6 +94,8 @@ module FFaker
     # Freezes every element of this array, then the array itself.
     #
     # @return [Array]
+    # @example
+    #   %w[a b].extend(FFaker::ArrayUtils).freeze_all.frozen? #=> true
     def freeze_all
       ArrayUtils.freeze_all(self)
     end
@@ -91,6 +103,8 @@ module FFaker
     # Returns a shuffled copy of this array, using {FFaker::Random}.
     #
     # @return [Array]
+    # @example
+    #   [1, 2, 3].extend(FFaker::ArrayUtils).shuffle #=> [1, 3, 2]
     def shuffle
       ArrayUtils.shuffle(self)
     end

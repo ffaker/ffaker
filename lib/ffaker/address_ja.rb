@@ -30,11 +30,17 @@ module FFaker
     end
 
     # 愛知県名古屋市中区錦3丁目24番4号
+    #
+    # @example
+    #   FFaker::AddressJA.designated_city_address #=> "556-6396 宮崎県韮崎市佐伯区桑名市2丁目6番9号"
     def designated_city_address
       fetch_sample([designated_city_line])
     end
 
     # 東京都千代田区永田町2丁目2番1号
+    #
+    # @example
+    #   FFaker::AddressJA.tokyo_ward_address #=> "732-0766 東京都中野区鶴岡市5丁目5番9号"
     def tokyo_ward_address
       fetch_sample([tokyo_ward_line])
     end

@@ -11,6 +11,8 @@ module FFaker
     # and bits 64-65 must be 0b10.
     #
     # @deprecated Often generates invalid UUIDs. Use {UUID} instead.
+    # @example
+    #   FFaker::Guid.guid #=> "6419E370-EDC3-49F6-8E7E-D0CDF5402071"
     def guid
       warn '[guid] is deprecated. Use the UUID.uuidv4 method instead.'
       FFaker::UUID.uuidv4.upcase

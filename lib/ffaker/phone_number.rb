@@ -74,6 +74,10 @@ module FFaker
 
     # IMEI format: AA-BBBBBB-CCCCCC-D
     # (reporting body identifier, random digits, serial number, Luhn check digit)
+    #
+    # @example
+    #   FFaker::PhoneNumber.imei          #=> "449073078095383"
+    #   FFaker::PhoneNumber.imei(123_456) #=> "353019151234567"
     def imei(serial_number = nil)
       serial_number ||= rand(0...1_000_000)
       digits = fetch_sample(IMEI_RBI_CODES).chars.map(&:to_i)

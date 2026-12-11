@@ -16,6 +16,10 @@ module FFaker
 
     # Generates a random full name for a given gender (random by default).
     # Acceptable gender values: :random, :female, :male
+    #
+    # @example
+    #   FFaker::NamePL.name          #=> "Tobiasz Woźniak"
+    #   FFaker::NamePL.name(:female) #=> "Marta Malczewska"
     def name(gender = :random)
       name_for_gender(:full_name, gender)
     end
@@ -35,12 +39,20 @@ module FFaker
 
     # Generates a random last name for a given gender (random by default).
     # Acceptable gender values: :random, :female, :male
+    #
+    # @example
+    #   FFaker::NamePL.last_name          #=> "Krauze"
+    #   FFaker::NamePL.last_name(:female) #=> "Zarzecka"
     def last_name(gender = :random)
       name_for_gender(:last_name, gender)
     end
 
     # Generates a random first name for a given gender (random by default).
     # Acceptable gender values: :random, :female, :male
+    #
+    # @example
+    #   FFaker::NamePL.first_name        #=> "Oliwia"
+    #   FFaker::NamePL.first_name(:male) #=> "Edward"
     def first_name(gender = :random)
       name_for_gender(:first_name, gender)
     end

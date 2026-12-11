@@ -11,6 +11,12 @@ module FFaker
     # num_mentions:   How many mentions (default: (skewed (20% 1-2))
     # reply:          Add reply? (default: (random 10%)
     # body_length:    Target length (rand(20..140)) (will be <= target)
+    #
+    # @example
+    #   FFaker::Tweet.tweet
+    #   #=> "Adipisci asperiores ipsa sunt eum quis atque corrupti esse. Cum ipsam.#pretty #lol #photo"
+    #   FFaker::Tweet.tweet(num_hashtags: 1, body_length: 40)
+    #   #=> "@cathy_pacocha Voluptatem reiciendis dolor fugit.@evie #fashion"
     def tweet(args = {})
       options = default_tweet_options.merge(args)
 

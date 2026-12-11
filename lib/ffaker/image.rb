@@ -13,6 +13,10 @@ module FFaker
     SUPPORTED_FORMATS = %w[png jpg jpeg gif].freeze
 
     ## `*args` for old format support, it will be removed with deprecation
+    #
+    # @example
+    #   FFaker::Image.url                                             #=> "https://dummyimage.com/300x300/24287a/a19d11.png?text="
+    #   FFaker::Image.url(size: '200x100', format: 'jpg', text: 'Hi') #=> "https://dummyimage.com/200x100/604c15/9a923f.jpg?text=Hi"
     # rubocop:disable-next Metrics/ParameterLists
     def url(*args, size: '300x300', format: 'png', bg_color: :random, text_color: :random, text: nil)
       size, format, bg_color, text_color, text =
@@ -29,6 +33,12 @@ module FFaker
     end
 
     ## `*args` for old format support, it will be removed with deprecation
+    #
+    # Downloads the image from {#url} into a temporary file.
+    #
+    # @example
+    #   FFaker::Image.file                  #=> #<File:/tmp/ffaker_image20261211-1234-abcd>
+    #   FFaker::Image.file(size: '100x100') #=> #<File:/tmp/ffaker_image20261211-1234-efgh>
     # rubocop:disable-next Metrics/ParameterLists
     def file(*args, size: '300x300', format: 'png', bg_color: :random, text_color: :random, text: nil)
       size, format, bg_color, text_color, text =

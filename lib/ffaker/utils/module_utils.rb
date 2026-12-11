@@ -65,13 +65,30 @@ module FFaker
       FFaker::UniqueUtils.add_instance(self, max_retries)
     end
 
+    # A proxy that keeps generating values until the block returns true.
+    #
+    # @param limit [Integer] Attempts per call before giving up.
+    # @yieldparam value [Object] A generated value.
+    # @yieldreturn [Boolean] Whether to accept the value.
+    # @return [RetryUtils]
+    # @raise [ArgumentError] if no block is given.
+    # @example
+    #   FFaker::Name.retry_until { |name| name.size > 6 }.first_name #=> "Chantay"
+    #   FFaker::Name.retry_until(limit: 10) { |name| name.include?(' ') }.name #=> "Lisa Kunde"
+    # @see RetryUtils
     def retry_until(limit: 100, &condition)
       raise ArgumentError, 'A block is required' unless condition
 
       FFaker::RetryUtils.new(self, condition, limit)
     end
 
-    # http://en.wikipedia.org/wiki/Luhn_algorithm
+    # The Luhn check digit for a string of digits.
+    #
+    # @param number [String] The digits, without the check digit.
+    # @return [String] A single digit.
+    # @example
+    #   FFaker::Name.luhn_check('7992739871') #=> "3"
+    # @see http://en.wikipedia.org/wiki/Luhn_algorithm
     def luhn_check(number)
       sum = number.chars
                   .map(&:to_i)

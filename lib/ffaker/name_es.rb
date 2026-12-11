@@ -13,6 +13,9 @@ module FFaker
     FIRST_NAMES = (FIRST_NAMES_FEMALE + FIRST_NAMES_MALE).freeze
 
     # In Spain we use two surnames: The father's and the mother's
+    #
+    # @example
+    #   FFaker::NameES.name #=> "Adriana Ibáñez Acosta"
     def name
       "#{first_name} #{last_name} #{last_name}"
     end

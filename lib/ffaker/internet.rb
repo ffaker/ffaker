@@ -30,6 +30,10 @@ module FFaker
     # returns an email address of an online disposable email service (like tempinbox.com).
     # you can really send an email to these addresses an access it by going to the
     # service web pages.
+    #
+    # @example
+    #   FFaker::Internet.disposable_email               #=> "octavio_schamberger@mailinator.com"
+    #   FFaker::Internet.disposable_email('Lisa Kunde') #=> "lisa.kunde@mailinator.com"
     def disposable_email(name = nil)
       [user_name(name), fetch_sample(DISPOSABLE_HOSTS)].join('@')
     end
