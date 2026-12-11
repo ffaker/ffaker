@@ -43,10 +43,7 @@ module FFaker
     # @example
     #   FFaker::LoremBR.sentence #=> "Não distinguir conseqüências repudiados os."
     def sentence(word_count = 4)
-      first_word, *last_words = words(word_count + rand(1..5))
-      return "#{first_word.capitalize} #{last_words.join(' ')}." if last_words
-
-      first_word.capitalize
+      "#{words(word_count + rand(1..5)).join(' ').capitalize}."
     end
 
     alias phrase sentence
