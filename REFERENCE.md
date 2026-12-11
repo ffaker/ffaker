@@ -55,7 +55,8 @@
  * [FFaker::CompanyJA](#ffakercompanyja)
  * [FFaker::CompanySE](#ffakercompanyse)
  * [FFaker::Conference](#ffakerconference)
- * [FFaker::CoursesFR](#ffakercoursesfr)
+ * [FFaker::CoursesFR::Mathematiques](#ffakercoursesfrmathematiques)
+ * [FFaker::CoursesFR::Philosophie](#ffakercoursesfrphilosophie)
  * [FFaker::Crypto](#ffakercrypto)
  * [FFaker::Currency](#ffakercurrency)
  * [FFaker::Date](#ffakerdate)
@@ -1236,12 +1237,21 @@
 | ------ | ------- |
 | `name` | Dealing With Harassment in the Workplace - HR Webinar By ComplianceOnline, Restaurant Development Summit, Exploration Production Technology Summit 2011 |
 
-<a id="ffakercoursesfr"></a>
+<a id="ffakercoursesfrmathematiques"></a>
 
-## FFaker::CoursesFR
+## FFaker::CoursesFR::Mathematiques
 
 | Method | Example |
 | ------ | ------- |
+| `lesson` | TRIANGLE RECTANGLE, APPLICATIONS LINEAIRES, LES TRIANGLES |
+
+<a id="ffakercoursesfrphilosophie"></a>
+
+## FFaker::CoursesFR::Philosophie
+
+| Method | Example |
+| ------ | ------- |
+| `lesson` | Le travail, Fonctions et significations de l’œuvre d’art., Les typologies de science |
 
 <a id="ffakercrypto"></a>
 
@@ -1249,7 +1259,7 @@
 
 | Method | Example |
 | ------ | ------- |
-| `sha256` | ec086e2dfb19b0afc89ca4d8a0f9a83e9ad6cbf62df8c08ccf4156143648a2f9, 97a50d3f2fc3be2f0f29063f4917288cf51f7fc7079bbbbeed465843dd4261d9, e65a713b7dd445fbe1c888ae45275ae759f37d84abfdbee86105c817318f3f6e |
+| `sha256` | 2ebb09d787b78de5cae7c7fc3a549c64ef59ebd09709daa5107f15ba17faf657, 1d7556481808036b07363a062242dcee7d00eeb63efb4b2deef462b4aafa6198, e1936abb72c424de0bcf668e1a42db44efcdc81e5d0e95f738df266eef2f893e |
 
 <a id="ffakercurrency"></a>
 
@@ -1257,9 +1267,9 @@
 
 | Method | Example |
 | ------ | ------- |
-| `code` | EGP, KGS, CLP |
-| `name` | Colombian Peso Unidad de Valor Real, Yuan Renminbi, Zambian Kwacha |
-| `symbol` | ฿, $, ₺ |
+| `code` | CNY, ZMK, DOP |
+| `name` | North Korean Won, CFP Franc, Somali Shilling |
+| `symbol` | $, ฿, ₺ |
 
 <a id="ffakerdate"></a>
 
