@@ -1,0 +1,22 @@
+# Qlty configuration: https://docs.qlty.sh/qlty-toml
+config_version = "0"
+
+exclude_patterns = [
+  "lib/ffaker/data/**",
+  "REFERENCE.md",
+  "coverage/**",
+  "doc/**",
+  "pkg/**",
+  "vendor/**",
+]
+
+test_patterns = [
+  "test/**",
+]
+
+[smells]
+mode = "comment"
+
+[[source]]
+name = "default"
+default = true

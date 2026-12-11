@@ -29,3 +29,14 @@ jobs:
           ruby-version: ${{ matrix.ruby }}
           bundler-cache: true # 'bundle install' and cache
       - run: bundle exec rake test
+      # Secrets are not available to pull requests from forks, so upload
+      # only from one Ruby version and only when the token can be read.
+      - name: Upload coverage to Qlty
+        if: >-
+          matrix.ruby == '4.0' &&
+          (github.event_name == 'push' ||
+           github.event.pull_request.head.repo.full_name == github.repository)
+        uses: qltysh/qlty-action/coverage@v2
+        with:
+          token: ${{ secrets.QLTY_COVERAGE_TOKEN }}
+          files: coverage/lcov.info
