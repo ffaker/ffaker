@@ -79,7 +79,7 @@ module FFaker
     # @example
     #   FFaker::Internet.domain_name #=> "price.com"
     def domain_name
-      [domain_word, domain_suffix].join('.')
+      [domain_word, domain_suffix, 'test'].join('.')
     end
 
     # The second-level part of a domain name, built from a company name.
